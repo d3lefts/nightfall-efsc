@@ -1,0 +1,82 @@
+version: "v0.4"
+project:
+  name: "Effective Finite Structural Classification"
+  description: >-
+    Explicit number-field finite structural classification of arbitrarily
+    powered polynomial systems, including the all-exponents versus eventual
+    coprime-injectivity collision dichotomy, exact finite Laurent chart
+    catalogue, support-preserving finite alphabet, periodicity and powered
+    affine closure.
+  authors: ["Devin J. Wright"]
+  license: "Apache-2.0"
+  responsible_maintainers: ["Devin J. Wright"]
+classification:
+  arxiv: ["math.NT", "math.AG"]
+  msc2020: ["11J25", "11D61", "14G05", "03B35"]
+sources:
+  - title: "NIGHTFALL Effective Finite Structural Classification, frozen development"
+    authors: ["Devin J. Wright"]
+    id: "https://github.com/d3lefts/d3lefts/tree/main/research/nightfall/efsc-source-20261220/effective-finite-structural-classification/certification"
+    type: "formalization"
+    relationship: formalizes
+    note: "Frozen source commit 40045c3e6acd1e98e42f5d22d1fd866ee3ee4382; successful historical CI job 156030041283."
+  - title: "abc, Riemann, Vojta and related theorems, in Lean 4"
+    type: formalization
+    id: "https://github.com/lsernau/abc-lean/tree/6b1a33c1a32933e35fb9584b09ac00f74f4eea16"
+    relationship: background
+    license: "Apache-2.0"
+    note: "Substantive external arithmetic dependency: effective power-sum lower bound, Witt vanishing range and height combinations. Upstream NOTICE credits Anthropic PBC and the Alpoge et al. release. The exact 603-module transitive closure is vendored with only module-system port changes."
+related_formalizations:
+  - id: "https://github.com/lsernau/abc-lean/tree/6b1a33c1a32933e35fb9584b09ac00f74f4eea16"
+    relationship: builds-on
+    note: "Used as an arithmetic dependency, not independently reproduced mathematics."
+status:
+  scope: >-
+    Two independent endpoints: exact original computable growth cutoff for
+    the collision dichotomy and the finite Laurent chart classification
+    with geometric catalogue membership, periodicity, finite alphabet,
+    powered closure and dichotomy. The catalogue family is existentially
+    quantified and its solution witness is the original executable producer;
+    Comparator does not directly compare the producer's algorithm identity.
+    The module-system conversion and wrappers await clean target preflight.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "ChatGPT multi-agent research workflow"
+      tool_setup: "Lean, Mathlib, exact source Git blob checks, historical clean CI, independently readable Challenge and separate Solution."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "subscription-based"
+        hardware: "cloud computer and GitHub Actions"
+      prompting_notes: "Develop and verify EFSC and preserve the exact original frozen proof; prepare the independent mathematical statement for registry checks."
+  spend_usd: "subscription-based"
+  notes: "AI-assisted mathematical research and formalization under Devin J. Wright's direction; author approval is not independent peer review."
+fidelity:
+  divergences: >-
+    Published wrapper uses a concrete arithmetic formula provably equal to
+    the frozen cutoff, torsionOrder instead of the proved equal computed root count,
+    and an existential finite chart family instantiated by the historical
+    executable producer. No theorem on algorithm efficiency or global priority
+    is claimed. The full frozen modules remain included unchanged mathematically.
+review:
+  status: "self-assessed; historical successful frozen replay; target port pending"
+  reviewers: ["NIGHTFALL AI-assisted internal verification"]
+  notes: "The historical 45-module proof passed the pinned Lean 4.36.0 CI job. The new module-system source and wrapper have not yet been independently rebuilt or compared."
+alignment:
+  namespace: "Nightfall.Flagship"
+  statements:
+    - source: "FrozenCollisionEndpoint.polynomial_injectivity_dichotomy"
+      lean: "Nightfall.Flagship.publication_collision_dichotomy"
+      module: "PublicationBounds"
+      status: "adapted statement; frozen proof verified; wrapper build pending"
+      note: "Exact cutoff given by the proved explicit formula for the original growth-scale value."
+    - source: "FrozenFlagship.frozen_flagship"
+      lean: "Nightfall.Flagship.publication_finite_catalogue"
+      module: "PublicationBounds"
+      status: "adapted statement; frozen proof verified; wrapper build pending"
+      note: "All geometric and finite structural clauses retained, finite catalogue existential with executable original witness; no claim of comparing algorithm identity."
+acknowledgements: "Devin J. Wright, NIGHTFALL Research, ABC upstream contributors and their Apache-2.0 attribution, Lean and Mathlib developers, and AI-assisted proof development and verification."

@@ -1,0 +1,79 @@
+2026-12-20T01:50:05.2974515Z ##[group]Checking out the ref
+2026-12-20T01:52:00.1156478Z leanprover/lean4:v4.36.0 installed - Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-20T01:53:48.8694702Z Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-20T01:53:49.9849418Z Checking FiniteClassification
+2026-12-20T01:53:55.8559405Z Checking ArithmeticHeightBridge
+2026-12-20T01:54:03.1478427Z Checking UniformCapture
+2026-12-20T01:54:06.6835296Z Checking AffineCapture
+2026-12-20T01:54:10.0489152Z Checking TraceEnumeration
+2026-12-20T01:54:11.8730149Z Checking CauchyTrace
+2026-12-20T01:54:13.7287477Z Checking TraceGramInverse
+2026-12-20T01:54:15.4315997Z Checking PrimeWitness
+2026-12-20T01:54:16.5499735Z Checking DiagonalWitness
+2026-12-20T01:54:17.6862168Z Checking DiagonalSearch
+2026-12-20T01:54:18.7823683Z Checking IntegerMatrixTransport
+2026-12-20T01:54:19.7978710Z Checking UnitTorusTransport
+2026-12-20T01:54:20.9106443Z Checking TraceRealization
+2026-12-20T01:54:22.7114103Z Checking CertifiedRealization
+2026-12-20T01:54:24.6010807Z Checking SupportAssembly
+2026-12-20T01:54:25.5527558Z Checking PolynomialSignatureBridge
+2026-12-20T01:54:27.2081125Z Checking EffectiveThreshold
+2026-12-20T01:54:30.8491685Z Checking PowerBasisDiscriminant
+2026-12-20T01:54:34.3897024Z Checking SplitCosets
+2026-12-20T01:54:38.3857706Z Checking PolynomialInput
+2026-12-20T01:54:41.6446762Z Checking AffineCosets
+2026-12-20T01:54:44.9417523Z Checking CosetConsequences
+2026-12-20T01:54:48.4066567Z Checking PowerCollisionDichotomy
+2026-12-20T01:54:50.3657505Z Checking FrozenCollisionEndpoint
+2026-12-20T01:54:53.5995889Z Checking PoweredDensity
+2026-12-20T01:54:54.8665155Z Checking PoweredCosets
+2026-12-20T01:54:56.0554896Z Checking SplitCosetClosure
+2026-12-20T01:55:00.1328532Z Checking FrozenClosureEndpoint
+2026-12-20T01:55:03.4413081Z Checking IntegerDiagonalExistence
+2026-12-20T01:55:05.5943002Z Checking IntegerDiagonalSearch
+2026-12-20T01:55:06.8732911Z Checking ExactCosetAssembly
+2026-12-20T01:55:08.6986355Z Checking ComputableCosetCatalogue
+2026-12-20T01:55:58.1908401Z Checking PresentedRootTable
+2026-12-20T01:56:00.0758066Z Checking PresentedGram
+2026-12-20T01:56:01.9102579Z Checking PresentedBinomial
+2026-12-20T01:56:03.6222468Z Checking RetainedLabelCatalogue
+2026-12-20T01:56:05.3260176Z Checking ExecutableCatalogue
+2026-12-20T01:56:08.7886867Z Checking ExecutableSupport
+2026-12-20T01:56:12.1756455Z Checking ClosedBinomialLocus
+2026-12-20T01:56:15.6327352Z Checking ExecutableAffineEndpoint
+2026-12-20T01:56:19.2491733Z Checking ExecutableTorsionOrder
+2026-12-20T01:56:22.8270387Z Checking CatalogueSoundness
+2026-12-20T01:57:30.3815271Z Checking SplitChartMembership
+2026-12-20T01:57:33.3868745Z Checking GeometricCoverageEndpoint
+2026-12-20T01:57:36.5558248Z Checking FrozenFlagship
+2026-12-20T01:57:39.5017070Z 'Nightfall.Flagship.frozen_flagship' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-20T01:57:39.8222843Z PASS axiom audit: ('Nightfall.Flagship.computed_affine_capture', 'propext, Classical.choice, Quot.sound')
+2026-12-20T01:57:39.8223387Z PASS axiom audit: ('Nightfall.Flagship.computed_discr_bound', 'propext, Classical.choice, Quot.sound')
+2026-12-20T01:57:39.8223905Z PASS axiom audit: ('Nightfall.Flagship.binomial_split_coset_classification', 'propext, Classical.choice, Quot.sound')
+2026-12-20T01:57:39.8224679Z PASS axiom audit: ('Nightfall.Flagship.eval_systemTerms', 'propext, Classical.choice, Quot.sound')
+2026-12-20T01:57:39.8225149Z PASS axiom audit: ('Nightfall.Flagship.computedRootTable_eq_rootTable', 'propext, Classical.choice, Quot.sound')
+2026-12-20T01:57:39.8225689Z PASS axiom audit: ('Nightfall.Flagship.affine_system_computed_roots_capture', 'propext, Classical.choice, Quot.sound')
+2026-12-20T01:57:39.8226223Z PASS axiom audit: ('Nightfall.Flagship.affine_polynomial_split_coset_capture', 'propext, Classical.choice, Quot.sound')
+2026-12-20T01:57:39.8226787Z PASS axiom audit: ('Nightfall.PoweredClosure.numberField_polynomial_collision_dichotomy', 'propext,\n Classical.choice,\n Quot.sound')
+2026-12-20T01:57:39.8227382Z PASS axiom audit: ('Nightfall.Flagship.SplitCoset.supported_powered_affineClosure', 'propext,\n Classical.choice,\n Quot.sound')
+2026-12-20T01:57:39.8227928Z PASS axiom audit: ('Nightfall.Flagship.affineClosure_finite_family', 'propext, Classical.choice, Quot.sound')
+2026-12-20T01:57:39.8228406Z PASS axiom audit: ('Nightfall.Flagship.mem_presentationRoots', 'propext, Classical.choice, Quot.sound')
+2026-12-20T01:57:39.8228892Z PASS axiom audit: ('Nightfall.Flagship.executableTorusCatalogue_exact', 'propext, Classical.choice, Quot.sound')
+2026-12-20T01:57:39.8229381Z PASS axiom audit: ('Nightfall.Flagship.binomialLocus_reindex', 'propext, Classical.choice, Quot.sound')
+2026-12-20T01:57:39.8229851Z PASS axiom audit: ('Nightfall.Flagship.rational_split_chart_subset', 'propext, Classical.choice, Quot.sound')
+2026-12-20T01:57:39.8230327Z PASS axiom audit: ('Nightfall.Flagship.presentationRoots_card', 'propext, Classical.choice, Quot.sound')
+2026-12-20T01:57:39.8230974Z PASS axiom audit: ('Nightfall.Flagship.executable_supported_phase_ne_zero', 'propext, Classical.choice, Quot.sound')
+2026-12-20T01:57:39.8231482Z PASS axiom audit: ('Nightfall.Flagship.SplitCoset.holds_iff_chart', 'propext, Classical.choice, Quot.sound')
+2026-12-20T01:57:39.8231973Z PASS axiom audit: ('Nightfall.Flagship.frozen_flagship', 'propext, Classical.choice, Quot.sound')
+2026-12-20T01:57:39.8232456Z PASS axiom audit: ('Nightfall.Flagship.executable_catalogue_exact_torsion_locus', 'propext, Classical.choice, Quot.sound')
+2026-12-20T01:57:39.8232977Z PASS axiom audit: ('Nightfall.Flagship.executable_affine_all_inputs', 'propext, Classical.choice, Quot.sound')
+2026-12-20T01:57:39.8233467Z PASS axiom audit: ('Nightfall.Flagship.executable_arbitrary_affine', 'propext, Classical.choice, Quot.sound')
+2026-12-20T01:57:39.8233983Z PASS axiom audit: ('Nightfall.Flagship.executableSupportedCatalogue_exact', 'propext, Classical.choice, Quot.sound')
+2026-12-20T01:57:39.8234508Z PASS axiom audit: ('Nightfall.Flagship.presented_affine_poweredClosure', 'propext, Classical.choice, Quot.sound')
+2026-12-20T01:57:39.8235026Z PASS axiom audit: ('Nightfall.Flagship.polynomial_injectivity_dichotomy', 'propext, Classical.choice, Quot.sound')
+2026-12-20T01:57:39.8235519Z PASS axiom audit: ('Nightfall.Flagship.affine_polynomial_all_inputs', 'propext, Classical.choice, Quot.sound')
+2026-12-20T01:57:39.8236017Z PASS axiom audit: ('Nightfall.Flagship.affine_polynomial_finite_alphabet', 'propext, Classical.choice, Quot.sound')
+2026-12-20T01:57:39.8236545Z PASS axiom audit: ('Nightfall.Flagship.affine_polynomial_unpowered_periodic', 'propext, Classical.choice, Quot.sound')
+2026-12-20T01:57:43.0204396Z Negative.lean:4:61: error: unsolved goals
+2026-12-20T01:57:43.0220630Z Negative.lean:4:61: error: unsolved goals
+2026-12-20T01:57:43.0222508Z PASS: rational-point capture endpoint and negative control

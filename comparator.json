@@ -1,0 +1,40 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Nightfall.Flagship.publication_collision_dichotomy",
+    "Nightfall.Flagship.publication_finite_catalogue"
+  ],
+  "definition_names": [
+    "Nightfall.PoweredClosure.param",
+    "Nightfall.PoweredClosure.affineClosure",
+    "Nightfall.PoweredClosure.admissible",
+    "Nightfall.PoweredClosure.polynomialCollisionSystem",
+    "Nightfall.FiniteClassification.assembleSupport",
+    "Nightfall.FiniteClassification.LaurentPiece.points",
+    "Nightfall.Flagship.TorusCharacterPoint",
+    "Nightfall.Flagship.torusPoint",
+    "Nightfall.Flagship.SplitCoset.Holds",
+    "Nightfall.Flagship.systemTerms",
+    "Nightfall.Flagship.systemCoefficient",
+    "Nightfall.Flagship.coefficientCoordinates",
+    "Nightfall.Flagship.coordinateSupport",
+    "Nightfall.Flagship.supportedUnits",
+    "Nightfall.Flagship.poweredPolynomialSolutions",
+    "Nightfall.Flagship.SplitCoset.paramPhase",
+    "Nightfall.Flagship.SplitCoset.paramExponent",
+    "Nightfall.Flagship.SplitCoset.fixedPhase",
+    "Nightfall.Flagship.affinePad",
+    "Nightfall.Flagship.cauchyB",
+    "Nightfall.Flagship.coordinateHeight",
+    "Nightfall.Flagship.discMajorant",
+    "Nightfall.Flagship.presentationCoefficient",
+    "Nightfall.Flagship.plainMonomial",
+    "Nightfall.Flagship.presentationPolynomial",
+    "Nightfall.Flagship.indexOf",
+    "Nightfall.Flagship.publicationEffectiveThreshold",
+    "Nightfall.Flagship.publicationPolynomialThreshold",
+    "Nightfall.Flagship.publicationPresentationThreshold"
+  ],
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"]
+}

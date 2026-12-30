@@ -1,0 +1,4876 @@
+{
+  "New.Corollaries.PowerSum.LowerBound": {
+    "sha": "0140aa8724ca0b55715c64ee92081958674abfa7",
+    "lines": 395,
+    "deps": [
+      "Lib.Elimination.Tactic",
+      "Lib.Height.Lehmer",
+      "Lib.NumberField.Place.TorusLocalHeight",
+      "New.Corollaries.Subspace.Main"
+    ]
+  },
+  "New.WittVanishing.Range": {
+    "sha": "266d2e21d9f6e869fae03554906e0093c29e5841",
+    "lines": 367,
+    "deps": [
+      "New.WittVanishing.Atlas.OrderWithModulus",
+      "New.WittVanishing.Interpolant.Subrings",
+      "New.WittVanishing.OneDenominator.Main"
+    ]
+  },
+  "Lib.Height.Combination": {
+    "sha": "e93b8bc8fd61f8c1ed5dcb5aee7b7d76996b191c",
+    "lines": 218,
+    "deps": [
+      "Lib.Height.Absolute"
+    ]
+  },
+  "Lib.Elimination.Tactic": {
+    "sha": "dd92248e9c0bc52cf51d0681dab39b5fac9ab902",
+    "lines": 333,
+    "deps": [
+      "Lib.Elimination.Root.ChangeOfBasis",
+      "Lib.Growth.Ackermann"
+    ]
+  },
+  "Lib.Height.Lehmer": {
+    "sha": "cf76746349dc0a7f82fe11eedf7fe12c0f122685",
+    "lines": 152,
+    "deps": [
+      "Lib.Height.Linear"
+    ]
+  },
+  "Lib.NumberField.Place.TorusLocalHeight": {
+    "sha": "6f65c2667e5681a1a81d3d7496b300b06a1850dd",
+    "lines": 119,
+    "deps": [
+      "Lib.NumberField.Place.LocalError"
+    ]
+  },
+  "New.Corollaries.Subspace.Main": {
+    "sha": "d74f771c8c0039aeaee6c6c6dfa6ae2ec6bb4c8d",
+    "lines": 231,
+    "deps": [
+      "Lib.NumberField.Discriminant.Bounds",
+      "New.Corollaries.Subspace.HyperplaneOfGap"
+    ]
+  },
+  "New.WittVanishing.Atlas.OrderWithModulus": {
+    "sha": "3ed4a1419d7d4cdc7b0ac9b3bb7a8223e6c153e1",
+    "lines": 261,
+    "deps": [
+      "Lib.Height.House",
+      "Lib.NumberField.Approximation.Strong",
+      "New.WittVanishing.CriticalValue.Defs"
+    ]
+  },
+  "New.WittVanishing.Interpolant.Subrings": {
+    "sha": "c4105b3de4a96db60bc8241db638329107ea580b",
+    "lines": 92,
+    "deps": [
+      "New.WittVanishing.Interpolant.Fractions",
+      "New.WittVanishing.CriticalValue.Main"
+    ]
+  },
+  "New.WittVanishing.OneDenominator.Main": {
+    "sha": "7e8930f3ef48288593200bca395f0da7298dd21d",
+    "lines": 130,
+    "deps": [
+      "New.WittVanishing.OneDenominator.Rounds"
+    ]
+  },
+  "Lib.Height.Absolute": {
+    "sha": "fa3e7eeaba3f771535e1238fa3567e5b6f051809",
+    "lines": 537,
+    "deps": [
+      "Lib.NumberField.Place.Average"
+    ]
+  },
+  "Lib.Elimination.Root.ChangeOfBasis": {
+    "sha": "e657997c2f5225f4a0e5ad6bfcc4b8da97af9720",
+    "lines": 133,
+    "deps": [
+      "Lib.Elimination.Root.Derivative"
+    ]
+  },
+  "Lib.Growth.Ackermann": {
+    "sha": "28b2a29786c44082e4676aae7ae9eedacf546108",
+    "lines": 270,
+    "deps": [
+      "Definitions.Size.Tower",
+      "Lib.Growth.Scale"
+    ]
+  },
+  "Lib.Height.Linear": {
+    "sha": "4c065b63587b53e31722348b53f6aa58a05f7025",
+    "lines": 109,
+    "deps": [
+      "Lib.LinearAlgebra.Determinant.Cramer",
+      "Lib.Height.Combination"
+    ]
+  },
+  "Lib.NumberField.Place.LocalError": {
+    "sha": "3fa49fba075564f5619c723c52f4790f9085ed28",
+    "lines": 167,
+    "deps": [
+      "Lib.NumberField.Approximation.Strong",
+      "Lib.NumberField.Discriminant.Bounds",
+      "Lib.NumberField.Place.LogBound"
+    ]
+  },
+  "Lib.NumberField.Discriminant.Bounds": {
+    "sha": "b9850b0f3b63773f9037763cf13a434623360c8f",
+    "lines": 178,
+    "deps": [
+      "Lib.NumberField.Prime.CoprimeIntegers",
+      "Lib.NumberField.Discriminant.Different"
+    ]
+  },
+  "New.Corollaries.Subspace.HyperplaneOfGap": {
+    "sha": "89027a8f15345d9bae8d7217755953744f01eb21",
+    "lines": 311,
+    "deps": [
+      "Lib.Approximation.Compound",
+      "Lib.Approximation.ShortestVector",
+      "New.Corollaries.Subspace.BoxInequality"
+    ]
+  },
+  "Lib.Height.House": {
+    "sha": "914a449af4ca23652e1d95962cb0cc3baebe211b",
+    "lines": 48,
+    "deps": [
+      "Lib.Height.Roots",
+      "Lib.NumberField.House.Bounds",
+      "Lib.Polynomial.Divisibility.FractionField"
+    ]
+  },
+  "Lib.NumberField.Approximation.Strong": {
+    "sha": "96c1d9a2ec6e608449909a5d24ae312afc0f0b98",
+    "lines": 102,
+    "deps": [
+      "Lib.NumberField.Approximation.Covering"
+    ]
+  },
+  "New.WittVanishing.CriticalValue.Defs": {
+    "sha": "77f7395f9392a6d3a37f8d3652974f71696cee5c",
+    "lines": 332,
+    "deps": [
+      "Lib.CommAlg.Augmentation",
+      "Lib.NumberField.House.Ball",
+      "Lib.NumberField.Presentation.Separation"
+    ]
+  },
+  "New.WittVanishing.Interpolant.Fractions": {
+    "sha": "00c1e5d912bafd6400cb6c30df5cca61b2b4734a",
+    "lines": 519,
+    "deps": [
+      "New.WittVanishing.CriticalValue.Defs",
+      "New.WittVanishing.Interpolant.Defs"
+    ]
+  },
+  "New.WittVanishing.CriticalValue.Main": {
+    "sha": "e05e5bfa703887dacec8c672875e22277950a489",
+    "lines": 168,
+    "deps": [
+      "Lib.Height.Absolute",
+      "Lib.NumberField.Presentation.Bezoutian",
+      "New.WittVanishing.CriticalValue.SeparatingPolynomial",
+      "New.WittVanishing.CriticalValue.ShortRelations"
+    ]
+  },
+  "New.WittVanishing.OneDenominator.Rounds": {
+    "sha": "1008a5cac83e8bc61b819de860ba5ef27e4de254",
+    "lines": 353,
+    "deps": [
+      "New.WittVanishing.OneDenominator.Negligible"
+    ]
+  },
+  "Lib.NumberField.Place.Average": {
+    "sha": "81cfd50bd6edeccfdd47f2ddc854d5580dbf8398",
+    "lines": 366,
+    "deps": [
+      "Lib.NumberField.Place.Basic"
+    ]
+  },
+  "Lib.Elimination.Root.Derivative": {
+    "sha": "85143a20208060d4b08aedc99fba4e9432fae80b",
+    "lines": 150,
+    "deps": [
+      "Lib.Derivation.Taylor",
+      "Lib.Elimination.Root.Basic",
+      "Lib.NumberField.Place.Average",
+      "Lib.Polynomial.Divisibility.Relations"
+    ]
+  },
+  "Definitions.Size.Tower": {
+    "sha": "d4440e9544f5aa313bd05e69cb111f695c55cdae",
+    "lines": 19,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.Growth.Scale": {
+    "sha": "a1e3c2b838944ffd6fbad4eca651081d2baf6f80",
+    "lines": 377,
+    "deps": [
+      "Lib.Growth.Logarithm"
+    ]
+  },
+  "Lib.LinearAlgebra.Determinant.Cramer": {
+    "sha": "40645cef335227deb22d1ea1971a96ea86b245b9",
+    "lines": 99,
+    "deps": [
+      "Lib.LinearAlgebra.Determinant.BestBasis",
+      "Lib.LinearAlgebra.Rank.Factorization"
+    ]
+  },
+  "Lib.NumberField.Place.LogBound": {
+    "sha": "daa6d93d0f3428154639672bbb341db539832209",
+    "lines": 86,
+    "deps": [
+      "Lib.Height.Absolute",
+      "Lib.NumberField.Place.Average"
+    ]
+  },
+  "Lib.NumberField.Prime.CoprimeIntegers": {
+    "sha": "55c6502f397b98b2f13ed4c5c47139a8f915aa28",
+    "lines": 98,
+    "deps": [
+      "Lib.NumberField.House.MeanLogNorm",
+      "Lib.NumberField.Order"
+    ]
+  },
+  "Lib.NumberField.Discriminant.Different": {
+    "sha": "8d34d4dba70e78d63798b34ed6fc566f2a36f898",
+    "lines": 237,
+    "deps": [
+      "Lib.Field.FiniteExtension.TraceDual",
+      "Lib.Valuation.Inertia.Lift",
+      "Lib.NumberField.Discriminant.Basic",
+      "Lib.NumberField.Place.ValuationRing"
+    ]
+  },
+  "Lib.Approximation.Compound": {
+    "sha": "6219f9f5189d94c9ad1ba45af88de7f4d6831a71",
+    "lines": 274,
+    "deps": [
+      "Lib.Approximation.AdelicBox",
+      "Lib.Combinatorics.CardBound"
+    ]
+  },
+  "Lib.Approximation.ShortestVector": {
+    "sha": "df4d930d3b79b12fe24f0c39b74a88731d89b630",
+    "lines": 118,
+    "deps": [
+      "Lib.Approximation.AdelicBox"
+    ]
+  },
+  "New.Corollaries.Subspace.BoxInequality": {
+    "sha": "38b8feac6f8a895a962bc2cc5880de5e7e5f406f",
+    "lines": 845,
+    "deps": [
+      "Lib.Approximation.AdelicBox",
+      "Lib.NumberField.Approximation.Strong",
+      "Lib.Field.Embedding",
+      "Lib.Polynomial.Divisibility.FractionField",
+      "New.Corollaries.Subspace.IntegralSlopes",
+      "New.WittVanishing.Main"
+    ]
+  },
+  "Lib.Height.Roots": {
+    "sha": "f08bc46d441d57734fee600ca68959003c297054",
+    "lines": 125,
+    "deps": [
+      "Lib.Growth.Logarithm",
+      "Lib.Height.Combination",
+      "Lib.Polynomial.Homogeneous.Direction",
+      "Lib.Polynomial.Norm.Growth",
+      "Lib.Valuation.AbsoluteValue.Basic",
+      "Lib.Valuation.Gauss.Norm",
+      "Lib.Valuation.IntegralClosure.Basic"
+    ]
+  },
+  "Lib.NumberField.House.Bounds": {
+    "sha": "59f3f3a0581fcc751b6fb09c87a3c85edc69191a",
+    "lines": 91,
+    "deps": [
+      "Lib.LinearAlgebra.Determinant.Bounds"
+    ]
+  },
+  "Lib.Polynomial.Divisibility.FractionField": {
+    "sha": "09f637568742d3ef51871e94ece1d65d7e9e776e",
+    "lines": 78,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.NumberField.Approximation.Covering": {
+    "sha": "53bff0fca4e5b15e68a2aeaf7c9b4842ecb044ef",
+    "lines": 147,
+    "deps": [
+      "Lib.NumberField.Adelic.Duality"
+    ]
+  },
+  "Lib.CommAlg.Augmentation": {
+    "sha": "5c5c7262fd7461f34950a11e54d1f43ad81c7279",
+    "lines": 71,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.NumberField.House.Ball": {
+    "sha": "7fdc9b17aa4c85586083c63ad25c9af6367d3765",
+    "lines": 102,
+    "deps": [
+      "Lib.NumberField.House.Bounds",
+      "Lib.Polynomial.Multivariate.TotalDegree",
+      "Lib.NumberField.House.MeanLogNorm"
+    ]
+  },
+  "Lib.NumberField.Presentation.Separation": {
+    "sha": "ce3c75bee78aa3d61c394de52032060ecb9a92de",
+    "lines": 171,
+    "deps": [
+      "Lib.NumberField.Discriminant.Different",
+      "Lib.NumberField.Presentation.ShortPolynomial",
+      "Lib.Polynomial.Multivariate.Taylor"
+    ]
+  },
+  "New.WittVanishing.Interpolant.Defs": {
+    "sha": "7ae72b4bfff97115294650a95715d89bac102c45",
+    "lines": 88,
+    "deps": [
+      "Lib.Polynomial.Multivariate.Taylor",
+      "New.WittVanishing.DigitHeight.SmallIntegers",
+      "New.Model.Adelic.Pencil.FarPoint"
+    ]
+  },
+  "Lib.NumberField.Presentation.Bezoutian": {
+    "sha": "f538403169bcd6445bc52c52fb97ac93b0afd962",
+    "lines": 184,
+    "deps": [
+      "Lib.LinearAlgebra.Rank.Basic",
+      "Lib.NumberField.Presentation.Separation"
+    ]
+  },
+  "New.WittVanishing.CriticalValue.SeparatingPolynomial": {
+    "sha": "f8d9e5246da6338cfd04befc1e4d0d77c64d7d45",
+    "lines": 224,
+    "deps": [
+      "New.WittVanishing.CriticalValue.Defs"
+    ]
+  },
+  "New.WittVanishing.CriticalValue.ShortRelations": {
+    "sha": "4a8daedc72d1d49c8799fd2aa69c2390379f7de4",
+    "lines": 179,
+    "deps": [
+      "New.WittVanishing.CriticalValue.SmallMultiples"
+    ]
+  },
+  "New.WittVanishing.OneDenominator.Negligible": {
+    "sha": "52f99ab281061c3b82978c380e156d9c9ee681b3",
+    "lines": 517,
+    "deps": [
+      "Lib.Polynomial.Homogeneous.FormRing",
+      "New.WittVanishing.JetElimination.Line",
+      "New.WittVanishing.OneDenominator.ReductionToForms"
+    ]
+  },
+  "Lib.NumberField.Place.Basic": {
+    "sha": "88ff92153a3787f67a9f32cce4f32750a3f6802e",
+    "lines": 364,
+    "deps": [
+      "Definitions.NumberField.Place",
+      "Lib.LinearAlgebra.Determinant.Bounds",
+      "Lib.NumberField.Order"
+    ]
+  },
+  "Lib.Derivation.Taylor": {
+    "sha": "71fd053f6cdd5b47b4b7d3071395e7ddf7f1271c",
+    "lines": 272,
+    "deps": [
+      "Lib.Derivation.Basic"
+    ]
+  },
+  "Lib.Elimination.Root.Basic": {
+    "sha": "8ca72e5f1839f3880d7933f580561a542336ae1a",
+    "lines": 549,
+    "deps": [
+      "Lib.Elimination.Alike"
+    ]
+  },
+  "Lib.Polynomial.Divisibility.Relations": {
+    "sha": "3ca07f559ede0b87665fb52a73ff6f1885440681",
+    "lines": 215,
+    "deps": [
+      "Lib.Polynomial.Divisibility.FractionField",
+      "Lib.Polynomial.Multivariate.TotalDegree"
+    ]
+  },
+  "Lib.Growth.Logarithm": {
+    "sha": "ed039d3bb04ca2f5837d4d3d4bc734c8ef9652ca",
+    "lines": 79,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.LinearAlgebra.Determinant.BestBasis": {
+    "sha": "02e36f8a5162a1da458a5c52b4aca10f65de2e82",
+    "lines": 131,
+    "deps": [
+      "Lib.LinearAlgebra.Determinant.Bounds",
+      "Lib.LinearAlgebra.Determinant.AlternatingMap",
+      "Lib.LinearAlgebra.Determinant.Pivoting",
+      "Lib.LinearAlgebra.Rank.Basic"
+    ]
+  },
+  "Lib.LinearAlgebra.Rank.Factorization": {
+    "sha": "fde30e1d95788c8db1ae9662b30a05382b4274a8",
+    "lines": 114,
+    "deps": [
+      "Lib.LinearAlgebra.Subspace.Avoidance",
+      "Lib.LinearAlgebra.Aeval",
+      "Lib.LinearAlgebra.Rank.Basic",
+      "Lib.LinearAlgebra.Determinant.Bounds",
+      "Lib.Polynomial.Multivariate.TotalDegree"
+    ]
+  },
+  "Lib.NumberField.House.MeanLogNorm": {
+    "sha": "e0eb6e9a96ac85fb30e06245da00265237525782",
+    "lines": 99,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.NumberField.Order": {
+    "sha": "68aa665d74c604f8369f2de350f0f035a401f845",
+    "lines": 443,
+    "deps": [
+      "Definitions.NumberField.Radical",
+      "Lib.NumberField.House.MeanLogNorm",
+      "Lib.Valuation.Congruence",
+      "Lib.Valuation.Discrete.Dedekind"
+    ]
+  },
+  "Lib.Field.FiniteExtension.TraceDual": {
+    "sha": "d7ec60f31361a8ea0b729180f39d9dd49d41d2ae",
+    "lines": 34,
+    "deps": [
+      "Lib.Field.Adjoin"
+    ]
+  },
+  "Lib.Valuation.Inertia.Lift": {
+    "sha": "be9a01fd8029bea3e30b4fa753f5f6587fa8d22b",
+    "lines": 108,
+    "deps": [
+      "Lib.Valuation.Place.Conjugate"
+    ]
+  },
+  "Lib.NumberField.Discriminant.Basic": {
+    "sha": "d62f6ba260a3b7e560a0eac52538b407fff8615c",
+    "lines": 161,
+    "deps": [
+      "Lib.NumberField.Order"
+    ]
+  },
+  "Lib.NumberField.Place.ValuationRing": {
+    "sha": "5fceebbfdafd7e5ad4fecd2246aad6359acc52f5",
+    "lines": 209,
+    "deps": [
+      "Lib.Valuation.AbsoluteValue.Real",
+      "Lib.Valuation.Place.Conjugate",
+      "Lib.Valuation.Extension.Basic",
+      "Lib.Valuation.Congruence",
+      "Lib.NumberField.Galois.ConjugatePrimes",
+      "Lib.NumberField.Place.Average"
+    ]
+  },
+  "Lib.Approximation.AdelicBox": {
+    "sha": "08e4c98e30c12eef61813743361b83a97d538140",
+    "lines": 447,
+    "deps": [
+      "Lib.Height.Linear",
+      "Lib.Height.Northcott",
+      "Lib.NumberField.Adelic.Minkowski",
+      "Lib.NumberField.House.BallSize"
+    ]
+  },
+  "Lib.Combinatorics.CardBound": {
+    "sha": "e24b9285f6b45d744763f8b099d74221c220c98f",
+    "lines": 233,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.Field.Embedding": {
+    "sha": "a0a3d18705b63055cba8dda1d12cc366862df686",
+    "lines": 97,
+    "deps": [
+      "Lib.Field.Automorphism.Steinitz",
+      "Lib.Field.Transcendence.Basis"
+    ]
+  },
+  "New.Corollaries.Subspace.IntegralSlopes": {
+    "sha": "d519c9eae760bf21cd44aec9a2dd9ce9f586de7d",
+    "lines": 292,
+    "deps": [
+      "New.WittVanishing.Main",
+      "New.Corollaries.Subspace.AuxiliaryPolynomial"
+    ]
+  },
+  "New.WittVanishing.Main": {
+    "sha": "e19487b936329faa356306781265f42539f3faaa",
+    "lines": 275,
+    "deps": [
+      "New.WittVanishing.Gluing.Pullback"
+    ]
+  },
+  "Lib.Polynomial.Homogeneous.Direction": {
+    "sha": "5a87caa498b61a98625f805d96b6bc4388dea2b1",
+    "lines": 164,
+    "deps": [
+      "Lib.Polynomial.Homogeneous.Basic",
+      "Lib.Polynomial.Homogeneous.Homogenize"
+    ]
+  },
+  "Lib.Polynomial.Norm.Growth": {
+    "sha": "6764631bf332006045d374943fec65db845dfe55",
+    "lines": 60,
+    "deps": [
+      "Lib.Analysis.Fourier.Torus",
+      "Lib.Complex.Holomorphic.Cauchy",
+      "Lib.Polynomial.Homogeneous.Homogenize",
+      "Lib.Polynomial.Norm.RootBound"
+    ]
+  },
+  "Lib.Valuation.AbsoluteValue.Basic": {
+    "sha": "6f0c932b33ec36c20daa949c1850fbcaa9175c8d",
+    "lines": 212,
+    "deps": [
+      "Lib.Valuation.Congruence"
+    ]
+  },
+  "Lib.Valuation.Gauss.Norm": {
+    "sha": "9c59021a41342b6beb7e8a36f1b5adf0bf349e7a",
+    "lines": 245,
+    "deps": [
+      "Lib.Valuation.Extension.Basic"
+    ]
+  },
+  "Lib.Valuation.IntegralClosure.Basic": {
+    "sha": "eaca2fdb7da025a43236c6369398d7a1a2e14854",
+    "lines": 96,
+    "deps": [
+      "Lib.Valuation.Basic"
+    ]
+  },
+  "Lib.LinearAlgebra.Determinant.Bounds": {
+    "sha": "ad5b94a01220d336d3f7e93bc21bacd6ca137a24",
+    "lines": 137,
+    "deps": [
+      "Lib.Valuation.AbsoluteValue.Basic"
+    ]
+  },
+  "Lib.NumberField.Adelic.Duality": {
+    "sha": "85c85dc69ac4e28dd4a1c4089deac440d50b36c4",
+    "lines": 311,
+    "deps": [
+      "Lib.GeometryOfNumbers.Transference",
+      "Lib.NumberField.Adelic.Norm",
+      "Lib.NumberField.Discriminant.Different"
+    ]
+  },
+  "Lib.Polynomial.Multivariate.TotalDegree": {
+    "sha": "9acc3b1802fa45941d41ff4922cd11be4581ac99",
+    "lines": 100,
+    "deps": [
+      "Lib.LinearAlgebra.Determinant.Bounds",
+      "Lib.WittJet.Weight"
+    ]
+  },
+  "Lib.NumberField.Presentation.ShortPolynomial": {
+    "sha": "5463cf95f6bd46fd1fc2f81dfe750b9dd67da845",
+    "lines": 419,
+    "deps": [
+      "Lib.CommAlg.WeightedNorm",
+      "Lib.LinearAlgebra.Integral.IntegerMatrix",
+      "Lib.NumberField.Approximation.Strong",
+      "Lib.NumberField.House.Bounds"
+    ]
+  },
+  "Lib.Polynomial.Multivariate.Taylor": {
+    "sha": "ae5b93b43af36f41bc7b5dd0f0461020c0ae3b9f",
+    "lines": 100,
+    "deps": [
+      "Lib.Polynomial.Multivariate.TotalDegree"
+    ]
+  },
+  "New.WittVanishing.DigitHeight.SmallIntegers": {
+    "sha": "518788a713de2fc40aaf8c1275a6752d81a701b3",
+    "lines": 220,
+    "deps": [
+      "New.WittVanishing.DigitHeight.DigitUniformTuple",
+      "New.WittVanishing.DigitHeight.OneMoreDigit"
+    ]
+  },
+  "New.Model.Adelic.Pencil.FarPoint": {
+    "sha": "bbc47563903938a1e8bfd794d4eaad6be8604851",
+    "lines": 130,
+    "deps": [
+      "Lib.NumberField.House.MeanLogNorm",
+      "Lib.Polynomial.ProjectiveLine.StandardNodes",
+      "New.Foundations.Sections.Parabolic"
+    ]
+  },
+  "Lib.LinearAlgebra.Rank.Basic": {
+    "sha": "721d81e8f7f35b0788f4633f2ca04418792818c3",
+    "lines": 332,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "New.WittVanishing.CriticalValue.SmallMultiples": {
+    "sha": "e0a8668c4b781dd438c85ad97e3e7b7d0fac0d37",
+    "lines": 318,
+    "deps": [
+      "Lib.CommAlg.Generators",
+      "Lib.NumberField.Ideal.Generators",
+      "Lib.NumberField.Prime.CoprimeIntegers",
+      "New.WittVanishing.CriticalValue.Defs"
+    ]
+  },
+  "Lib.Polynomial.Homogeneous.FormRing": {
+    "sha": "db0332784447f2860227fa81d099736f04496a27",
+    "lines": 68,
+    "deps": [
+      "Lib.WittJet.Isobaric"
+    ]
+  },
+  "New.WittVanishing.JetElimination.Line": {
+    "sha": "9959917615b6b523cd89be172abdcda40cf89052",
+    "lines": 103,
+    "deps": [
+      "Lib.LinearAlgebra.Subspace.Avoidance",
+      "Lib.WittJet.Order",
+      "New.WittVanishing.JetElimination.Main"
+    ]
+  },
+  "New.WittVanishing.OneDenominator.ReductionToForms": {
+    "sha": "2092265c4cc0321c4e4bfe2ec1d90ff711a44a12",
+    "lines": 571,
+    "deps": [
+      "Lib.Valuation.AbsoluteValue.ValuativeCriteria",
+      "New.WittVanishing.OneDenominator.SolutionAtPrime"
+    ]
+  },
+  "Definitions.NumberField.Place": {
+    "sha": "9c47f6ed5001966035eb44243dd195d71a870f69",
+    "lines": 59,
+    "deps": [
+      "Definitions.NumberField.Radical"
+    ]
+  },
+  "Lib.Derivation.Basic": {
+    "sha": "bf583c5e93048163ff60f79c17eb52ae4ae00372",
+    "lines": 309,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.Elimination.Alike": {
+    "sha": "c5bf5c7b9bb7800d691c167bedf52ab5e3221384",
+    "lines": 306,
+    "deps": [
+      "Lib.CommAlg.Generators",
+      "Lib.CommAlg.Submodule.Pow",
+      "Lib.Elimination.Variety.Noether",
+      "Lib.WittJet.Weight",
+      "Lib.Elimination.Variety.Perron",
+      "Lib.Field.Ultraproduct",
+      "Lib.LinearAlgebra.BaseChange.Basic"
+    ]
+  },
+  "Lib.LinearAlgebra.Determinant.AlternatingMap": {
+    "sha": "44f9a2ff872615d8bcbe2079b476e9790445b675",
+    "lines": 92,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.LinearAlgebra.Determinant.Pivoting": {
+    "sha": "568a6b881619735f595a0f561910d3a3f7242bc4",
+    "lines": 62,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.LinearAlgebra.Subspace.Avoidance": {
+    "sha": "27fd60548771eda60bb4aa64d8f3fde71b2307bc",
+    "lines": 109,
+    "deps": [
+      "Lib.LinearAlgebra.Denominator.Basic"
+    ]
+  },
+  "Lib.LinearAlgebra.Aeval": {
+    "sha": "225452245346540fbe569922389e86d930a6244f",
+    "lines": 144,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Definitions.NumberField.Radical": {
+    "sha": "2fcbbcc6b00e8f7e6fe5edf9963fdf3fa287d894",
+    "lines": 40,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.Valuation.Congruence": {
+    "sha": "f10c414a4132b3d437b335903ca4ebfe26ab3e83",
+    "lines": 289,
+    "deps": [
+      "Lib.CommAlg.Generators"
+    ]
+  },
+  "Lib.Valuation.Discrete.Dedekind": {
+    "sha": "0684f57110fa015070cc98ba330fe2fa6c0515cf",
+    "lines": 213,
+    "deps": [
+      "Lib.Valuation.Discrete.Basic"
+    ]
+  },
+  "Lib.Field.Adjoin": {
+    "sha": "9ec6b286dc7d253faa1aaa95d21342594d305318",
+    "lines": 454,
+    "deps": [
+      "Lib.Field.Automorphism.Galois",
+      "Lib.LinearAlgebra.Subspace.Avoidance"
+    ]
+  },
+  "Lib.Valuation.Place.Conjugate": {
+    "sha": "1a4fe5e80508f714ee646cb7208aec4d8b28ae70",
+    "lines": 105,
+    "deps": [
+      "Lib.CommAlg.IntegralExtension.Conjugate",
+      "Lib.Field.Automorphism.Complex",
+      "Lib.Valuation.Extension.Basic",
+      "Lib.Valuation.Extension.Finite",
+      "Lib.Valuation.Inertia.Basic",
+      "Lib.Valuation.IntegralClosure.Basic"
+    ]
+  },
+  "Lib.Valuation.AbsoluteValue.Real": {
+    "sha": "3e8e08a65d17c25ac2955a9df33a6f7a7aabb746",
+    "lines": 121,
+    "deps": [
+      "Lib.Valuation.AbsoluteValue.Basic",
+      "Lib.Valuation.Place.Conjugate",
+      "Lib.Valuation.Gauss.Family"
+    ]
+  },
+  "Lib.Valuation.Extension.Basic": {
+    "sha": "f44dae9dc109037d93b8ef973a51f3c27c999ff6",
+    "lines": 210,
+    "deps": [
+      "Lib.CommAlg.Localization.UnitIn",
+      "Lib.Valuation.IntegralClosure.Basic",
+      "Lib.Valuation.ZariskiRiemann.Compact"
+    ]
+  },
+  "Lib.NumberField.Galois.ConjugatePrimes": {
+    "sha": "d93944799c64786e12a34ca52b38a2cc300b3e7d",
+    "lines": 64,
+    "deps": [
+      "Lib.NumberField.Order"
+    ]
+  },
+  "Lib.Height.Northcott": {
+    "sha": "be83c05f2b21c3beb6c225a455f11c2cfd87c28f",
+    "lines": 81,
+    "deps": [
+      "Lib.Growth.Logarithm",
+      "Lib.Height.House"
+    ]
+  },
+  "Lib.NumberField.Adelic.Minkowski": {
+    "sha": "4f6d88293587f4b4f76d9823886af08fc51d9462",
+    "lines": 227,
+    "deps": [
+      "Lib.LinearAlgebra.Rank.Basic",
+      "Lib.NumberField.Adelic.Volume",
+      "Lib.NumberField.Approximation.Strong"
+    ]
+  },
+  "Lib.NumberField.House.BallSize": {
+    "sha": "b8775fcda8a3cbcb7408a285611d75a3f674adeb",
+    "lines": 125,
+    "deps": [
+      "Lib.Elimination.Arithmetic.HeightBound",
+      "Lib.Elimination.Polynomial.Ball",
+      "Lib.NumberField.Approximation.Strong",
+      "Lib.NumberField.House.Ball"
+    ]
+  },
+  "Lib.Field.Automorphism.Steinitz": {
+    "sha": "20b62b1702dbaa3bfbfb7ed7bb424012ec747ae7",
+    "lines": 135,
+    "deps": [
+      "Lib.Field.Transcendence.AlgebraicIndependent"
+    ]
+  },
+  "Lib.Field.Transcendence.Basis": {
+    "sha": "49a29ae456c88f2efbec40bfbd4a402de2399d4f",
+    "lines": 220,
+    "deps": [
+      "Lib.Field.Adjoin",
+      "Lib.Field.LinearDisjointness.RegularExtension"
+    ]
+  },
+  "New.Corollaries.Subspace.AuxiliaryPolynomial": {
+    "sha": "c571c9fff42701b56e5d43fb4ff704cc69e7ecc7",
+    "lines": 183,
+    "deps": [
+      "Lib.WittJet.Expansion",
+      "New.Corollaries.Subspace.AuxiliaryParameters",
+      "New.Vojta.AuxiliaryPolynomial.SiegelLemma"
+    ]
+  },
+  "New.WittVanishing.Gluing.Pullback": {
+    "sha": "5c375f993e824d74c7b6972887e41517553bd490",
+    "lines": 252,
+    "deps": [
+      "New.WittVanishing.Gluing.GluedSystem"
+    ]
+  },
+  "Lib.Polynomial.Homogeneous.Basic": {
+    "sha": "ce1c03ab39bd82f872e230c70456693b67f977ea",
+    "lines": 172,
+    "deps": [
+      "Lib.LinearAlgebra.Determinant.Bounds"
+    ]
+  },
+  "Lib.Polynomial.Homogeneous.Homogenize": {
+    "sha": "43ca0499b17bb902c1b41e04a6cbcf20604128f6",
+    "lines": 234,
+    "deps": [
+      "Lib.CommAlg.Localization.Specialization",
+      "Lib.Field.Adjoin",
+      "Lib.Polynomial.Homogeneous.Basic",
+      "Lib.Polynomial.Multivariate.TotalDegree"
+    ]
+  },
+  "Lib.Analysis.Fourier.Torus": {
+    "sha": "ccad720633236c529eeb0a786f6c309d045a689d",
+    "lines": 252,
+    "deps": [
+      "Lib.Analysis.Mellin.Basic",
+      "Lib.Complex.Holomorphic.Osgood",
+      "Lib.LinearAlgebra.Rank.Basic"
+    ]
+  },
+  "Lib.Complex.Holomorphic.Cauchy": {
+    "sha": "f2ebcbe470d25462dc3b7adc8e4563b174339ad6",
+    "lines": 103,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.Polynomial.Norm.RootBound": {
+    "sha": "d01d026a477ddbe7337b106f9f37628cd0d396f6",
+    "lines": 102,
+    "deps": [
+      "Lib.LinearAlgebra.Determinant.Bounds"
+    ]
+  },
+  "Lib.Valuation.Basic": {
+    "sha": "d8b39c671236738a4cbb16c80e7d7c3b66843762",
+    "lines": 196,
+    "deps": [
+      "Definitions.Variety.GeneralType",
+      "Lib.Derivation.Basic",
+      "Lib.Valuation.Polynomial.Basic"
+    ]
+  },
+  "Lib.GeometryOfNumbers.Transference": {
+    "sha": "4c21c3ab7909829afd21e754e3ffb09ac0c17550",
+    "lines": 292,
+    "deps": [
+      "Lib.GeometryOfNumbers.Minkowski",
+      "Lib.Group.Macbeath"
+    ]
+  },
+  "Lib.NumberField.Adelic.Norm": {
+    "sha": "87e8837e332d5912d04f3bab696c77383a526c25",
+    "lines": 330,
+    "deps": [
+      "Lib.Height.House",
+      "Lib.NumberField.Discriminant.Basic"
+    ]
+  },
+  "Lib.WittJet.Weight": {
+    "sha": "1ae6cef0844cc211eb943e77da5615698f21bb41",
+    "lines": 224,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.CommAlg.WeightedNorm": {
+    "sha": "4205acf6248831c618ba38883b973e5b0314d926",
+    "lines": 82,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.LinearAlgebra.Integral.IntegerMatrix": {
+    "sha": "ea2c5281fbacd338dfb4b1a6524b50aa541f9e3e",
+    "lines": 128,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "New.WittVanishing.DigitHeight.DigitUniformTuple": {
+    "sha": "b467e60858f1ccc6e1e19d4200c60b7d6879f99a",
+    "lines": 257,
+    "deps": [
+      "Lib.Probability.SmallCarry",
+      "New.WittVanishing.DigitHeight.ProjectionsAndTails",
+      "New.WittVanishing.DigitHeight.Scales"
+    ]
+  },
+  "New.WittVanishing.DigitHeight.OneMoreDigit": {
+    "sha": "039e221bc58bdefa42a4399487a4acd46979ce83",
+    "lines": 241,
+    "deps": [
+      "New.WittVanishing.DigitHeight.ProjectionsAndTails",
+      "New.WittVanishing.DigitHeight.Scales"
+    ]
+  },
+  "Lib.Polynomial.ProjectiveLine.StandardNodes": {
+    "sha": "e8f244889644493894de171f64af6c227e626a90",
+    "lines": 108,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "New.Foundations.Sections.Parabolic": {
+    "sha": "623ee42e7bba582a900e2a6c3ca25e0e9d992675",
+    "lines": 289,
+    "deps": [
+      "New.Foundations.Sections.Saturated",
+      "Lib.ValuedLattice.RealFiltration.IntegerJumps"
+    ]
+  },
+  "Lib.CommAlg.Generators": {
+    "sha": "fa0c8b1b9c164cdc623a9ab3454520161dfce394",
+    "lines": 170,
+    "deps": [
+      "Lib.Derivation.Basic"
+    ]
+  },
+  "Lib.NumberField.Ideal.Generators": {
+    "sha": "09cb464e7b9fb560d9544a417bfb2cc208492bed",
+    "lines": 119,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.WittJet.Isobaric": {
+    "sha": "994cc058f644c8b4eca1200f6e6586b0c52e401f",
+    "lines": 169,
+    "deps": [
+      "Lib.WittJet.Teichmuller",
+      "Lib.WittJet.Weight"
+    ]
+  },
+  "Lib.WittJet.Order": {
+    "sha": "19ec99fa233bb513774db85930100d302e93c959",
+    "lines": 128,
+    "deps": [
+      "Lib.WittJet.Normalized",
+      "Lib.WittJet.Pullback"
+    ]
+  },
+  "New.WittVanishing.JetElimination.Main": {
+    "sha": "7eff0701637dda665362c903cd970c7366fb7442",
+    "lines": 440,
+    "deps": [
+      "Lib.Polynomial.Divisibility.Relations",
+      "Lib.Polynomial.Multivariate.TotalDegree",
+      "New.WittVanishing.JetElimination.Eliminant"
+    ]
+  },
+  "Lib.Valuation.AbsoluteValue.ValuativeCriteria": {
+    "sha": "4620ee7ad5a6f7e64fc8b5c98664b42ec07c4e4c",
+    "lines": 249,
+    "deps": [
+      "Lib.Valuation.Ball",
+      "Lib.Valuation.AbsoluteValue.Real",
+      "Lib.Valuation.IntegralClosure.Domination",
+      "Lib.CommAlg.Generators"
+    ]
+  },
+  "New.WittVanishing.OneDenominator.SolutionAtPrime": {
+    "sha": "67348aef6425014687c526c50536e4a7d2f54ebb",
+    "lines": 779,
+    "deps": [
+      "New.Model.Adelic.Pencil.FarPoint",
+      "New.WittVanishing.FiltrationLiouville.ModPrimes",
+      "New.WittVanishing.OneDenominator.Defs"
+    ]
+  },
+  "Lib.CommAlg.Submodule.Pow": {
+    "sha": "9d7b9e4858f12ccf89645691641320126a36c7ac",
+    "lines": 95,
+    "deps": [
+      "Lib.CommAlg.Generators",
+      "Lib.LinearAlgebra.Subspace.Chain"
+    ]
+  },
+  "Lib.Elimination.Variety.Noether": {
+    "sha": "f46a0f5ad2a910fd4df8b687d9a7bfdb6a3a778e",
+    "lines": 125,
+    "deps": [
+      "Lib.Combinatorics.MonomialsOfDegree",
+      "Lib.CommAlg.IntegralExtension.Basic",
+      "Lib.Field.Transcendence.AlgebraicIndependent",
+      "Lib.Polynomial.Homogeneous.Direction",
+      "Lib.Polynomial.Divisibility.Relations",
+      "Lib.Valuation.IntegralClosure.Basic"
+    ]
+  },
+  "Lib.Elimination.Variety.Perron": {
+    "sha": "b313577d583b1392d332f03f89180d3b913dc720",
+    "lines": 145,
+    "deps": [
+      "Lib.CommAlg.Affine.GenericPoint",
+      "Lib.Elimination.Ideal.Cramer",
+      "Lib.Elimination.Variety.Noether",
+      "Lib.Field.PointSpecialization"
+    ]
+  },
+  "Lib.Field.Ultraproduct": {
+    "sha": "e99382dce5f406aadc2f70fd53d548d69d35a8a6",
+    "lines": 223,
+    "deps": [
+      "Lib.Field.Transcendence.Basis"
+    ]
+  },
+  "Lib.LinearAlgebra.BaseChange.Basic": {
+    "sha": "eca72d0f6903a1507651d1c2889ce6ebb1483ed1",
+    "lines": 291,
+    "deps": [
+      "Definitions.Shimura.LieLattice",
+      "Lib.LinearAlgebra.Subspace.EchelonBasis"
+    ]
+  },
+  "Lib.LinearAlgebra.Denominator.Basic": {
+    "sha": "dfb50fc1ddc3d9b9d8ec0b9c2e02ffbb34d1f6df",
+    "lines": 122,
+    "deps": [
+      "Lib.LinearAlgebra.Integral.IntegerMatrix"
+    ]
+  },
+  "Lib.Valuation.Discrete.Basic": {
+    "sha": "ba529a6474ec16185cb65c42097827aa04bd4f14",
+    "lines": 139,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.Field.Automorphism.Galois": {
+    "sha": "c80058ed87f8b7e64fe873100597696bf499170a",
+    "lines": 199,
+    "deps": [
+      "Lib.CommAlg.IntegralExtension.Conjugate",
+      "Lib.LinearAlgebra.BaseChange.Basic"
+    ]
+  },
+  "Lib.CommAlg.IntegralExtension.Conjugate": {
+    "sha": "aef30ad32001d6be8f3e63af26525d10a5f889bb",
+    "lines": 224,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.Field.Automorphism.Complex": {
+    "sha": "9aea2163a225fbd35c6c2ef7fd6d77540c9dfb04",
+    "lines": 159,
+    "deps": [
+      "Definitions.NumberField.CMNumbers",
+      "Lib.Field.Embedding"
+    ]
+  },
+  "Lib.Valuation.Extension.Finite": {
+    "sha": "917caaced35293c4e6d92e2f47173ed05b6cdf01",
+    "lines": 196,
+    "deps": [
+      "Lib.Valuation.Extension.Basic",
+      "Lib.LinearAlgebra.Subspace.EchelonBasis",
+      "Lib.Curve.Extension.Integral",
+      "Lib.Valuation.Gauss.Norm",
+      "Lib.Valuation.Gauss.Family",
+      "Lib.Valuation.LocalAt",
+      "Lib.Valuation.Inertia.Basic"
+    ]
+  },
+  "Lib.Valuation.Inertia.Basic": {
+    "sha": "3824f855398defd0fed36709fc2f502972d0aadb",
+    "lines": 139,
+    "deps": [
+      "Lib.Valuation.AbsoluteValue.Basic",
+      "Lib.Valuation.Extension.Basic"
+    ]
+  },
+  "Lib.Valuation.Gauss.Family": {
+    "sha": "4b7a2024785c36fa40a1d6459df4a4c646c65ecb",
+    "lines": 351,
+    "deps": [
+      "Lib.Derivation.Basic",
+      "Lib.Field.Transcendence.AlgebraicIndependent",
+      "Lib.Valuation.Gauss.Norm"
+    ]
+  },
+  "Lib.CommAlg.Localization.UnitIn": {
+    "sha": "650748486bab3d3f9677fc99ba278052b7159813",
+    "lines": 106,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.Valuation.ZariskiRiemann.Compact": {
+    "sha": "6f58ada042284e02dac70302185b770057f19488",
+    "lines": 120,
+    "deps": [
+      "Lib.CommAlg.SubringNhds",
+      "Lib.Valuation.Basic"
+    ]
+  },
+  "Lib.NumberField.Adelic.Volume": {
+    "sha": "682e3742c0bc6afa828cf1ee057fbaaf09b8e73d",
+    "lines": 373,
+    "deps": [
+      "Lib.Height.Linear",
+      "Lib.LinearAlgebra.Determinant.AlternatingMap",
+      "Lib.LinearAlgebra.Determinant.MaximalMinors",
+      "Lib.LinearAlgebra.Subspace.EchelonBasis",
+      "Lib.NumberField.Adelic.Norm"
+    ]
+  },
+  "Lib.Elimination.Arithmetic.HeightBound": {
+    "sha": "21a7849ae2f81453455f93578597dd880e17d69d",
+    "lines": 142,
+    "deps": [
+      "Lib.Elimination.Root.Basic",
+      "Lib.Height.Roots",
+      "Lib.NumberField.Place.LocalError"
+    ]
+  },
+  "Lib.Elimination.Polynomial.Ball": {
+    "sha": "1f60e6a6431885b0c277bb677b4caa0d236a2a04",
+    "lines": 333,
+    "deps": [
+      "Lib.Elimination.Ball",
+      "Lib.Polynomial.Homogeneous.Homogenize"
+    ]
+  },
+  "Lib.Field.Transcendence.AlgebraicIndependent": {
+    "sha": "f52dc6a2e7c510f13e2d7ec0763cad48a66ccf6d",
+    "lines": 253,
+    "deps": [
+      "Lib.Field.Adjoin"
+    ]
+  },
+  "Lib.Field.LinearDisjointness.RegularExtension": {
+    "sha": "c48f2e61b010576a053cafa5162cf8e25c5ae9bc",
+    "lines": 60,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.WittJet.Expansion": {
+    "sha": "99b2f9b558ffcce62640e4a420c182ba782b352c",
+    "lines": 193,
+    "deps": [
+      "Lib.WittJet.Ball"
+    ]
+  },
+  "New.Corollaries.Subspace.AuxiliaryParameters": {
+    "sha": "8c8bbe5bcf6dedb2c85e03e156394bde10532353",
+    "lines": 334,
+    "deps": [
+      "New.Vojta.TangentVectors.Jet.Elimination"
+    ]
+  },
+  "New.Vojta.AuxiliaryPolynomial.SiegelLemma": {
+    "sha": "d3aeae9a7d9d6f5b2e0f1f3a629573f431882891",
+    "lines": 221,
+    "deps": [
+      "New.Vojta.AuxiliaryPolynomial.Level",
+      "New.Vojta.AuxiliaryPolynomial.Gibbs"
+    ]
+  },
+  "New.WittVanishing.Gluing.GluedSystem": {
+    "sha": "639c7fed4927e580f7ee24e963d426bc59fe2f64",
+    "lines": 310,
+    "deps": [
+      "New.WittVanishing.Gluing.Defs"
+    ]
+  },
+  "Lib.CommAlg.Localization.Specialization": {
+    "sha": "d1521c7d125c62b13c1e9f49a88d348ae638f9a6",
+    "lines": 124,
+    "deps": [
+      "Lib.Polynomial.Multivariate.Descent"
+    ]
+  },
+  "Lib.Analysis.Mellin.Basic": {
+    "sha": "94d9586f1fbf983427b4a7c508ed186340f3de0f",
+    "lines": 353,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.Complex.Holomorphic.Osgood": {
+    "sha": "ca1ad9e56ef6aabd9e6276791570dca2b997803a",
+    "lines": 183,
+    "deps": [
+      "Lib.Complex.Holomorphic.Cauchy"
+    ]
+  },
+  "Definitions.Variety.GeneralType": {
+    "sha": "db7c71c41c82e0274b0c24d3e20510c265c11020",
+    "lines": 89,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.Valuation.Polynomial.Basic": {
+    "sha": "2e704f59aa78ccf867a48d6ec15e51c035a2cad9",
+    "lines": 111,
+    "deps": [
+      "Lib.Valuation.Congruence"
+    ]
+  },
+  "Lib.GeometryOfNumbers.Minkowski": {
+    "sha": "8a6ee29352e8ca226c9b7ed88e9577dcd363ffea",
+    "lines": 195,
+    "deps": [
+      "Lib.Group.AbelianIndex",
+      "Lib.LinearAlgebra.PositiveForm.Basic",
+      "Lib.LinearAlgebra.Small.EntryBound"
+    ]
+  },
+  "Lib.Group.Macbeath": {
+    "sha": "d322838505bf90f54949b027bdcc69084b305215",
+    "lines": 45,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.Probability.SmallCarry": {
+    "sha": "daca9d4a335cc81639b4a791606e2b3d9a879318",
+    "lines": 157,
+    "deps": [
+      "Lib.Entropy.Uniform",
+      "Lib.Probability.LatticeBox"
+    ]
+  },
+  "New.WittVanishing.DigitHeight.ProjectionsAndTails": {
+    "sha": "dac1dc3080393a44ab1db05ae7e53a71731938fb",
+    "lines": 178,
+    "deps": [
+      "New.Lift.Height.DigitPoints"
+    ]
+  },
+  "New.WittVanishing.DigitHeight.Scales": {
+    "sha": "9992c69fb65ef349b890b7f4c157ffb836851194",
+    "lines": 250,
+    "deps": [
+      "Lib.Growth.Magnitudes",
+      "Lib.NumberField.Prime.CoprimeIntegers",
+      "Lib.NumberField.House.Ball",
+      "New.WittVanishing.DigitHeight.DivisorPairing",
+      "New.Model.Adelic.Main"
+    ]
+  },
+  "New.Foundations.Sections.Saturated": {
+    "sha": "a112763b03b2d32f464d420a177de61e27e352c1",
+    "lines": 228,
+    "deps": [
+      "Lib.Polynomial.ProjectiveLine.RationalMap",
+      "New.Foundations.RankModule.Filtration"
+    ]
+  },
+  "Lib.ValuedLattice.RealFiltration.IntegerJumps": {
+    "sha": "5f7a6b5d870c3271ae18be0c16ad60d9e743a80c",
+    "lines": 315,
+    "deps": [
+      "Lib.CatZero.FiniteSum",
+      "Lib.ValuedLattice.RealFiltration.Inner"
+    ]
+  },
+  "Lib.WittJet.Teichmuller": {
+    "sha": "f4ed0e289fd8c6121d106c93a6f08c1ef1a3013f",
+    "lines": 140,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.WittJet.Normalized": {
+    "sha": "bb70484d4c9b3c39a3ba151bccfb698b06ba971c",
+    "lines": 71,
+    "deps": [
+      "Lib.WittJet.Hasse"
+    ]
+  },
+  "Lib.WittJet.Pullback": {
+    "sha": "61d0b7000703c7c000bb479425614cc78a2f4a34",
+    "lines": 126,
+    "deps": [
+      "Lib.WittJet.Basic"
+    ]
+  },
+  "New.WittVanishing.JetElimination.Eliminant": {
+    "sha": "c255b6584af8d979143f49881010929ca6b9d4f6",
+    "lines": 329,
+    "deps": [
+      "Lib.Combinatorics.WeightedSimplex",
+      "Lib.LinearAlgebra.Determinant.Bounds",
+      "Lib.LinearAlgebra.Determinant.Pivoting",
+      "Lib.LinearAlgebra.Rank.Basic",
+      "New.WittVanishing.JetElimination.Defs"
+    ]
+  },
+  "Lib.Valuation.Ball": {
+    "sha": "812d4e45d32c5ddfd0e9a022f68c45e654cde123",
+    "lines": 106,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.Valuation.IntegralClosure.Domination": {
+    "sha": "70be3054975ace1899b0bb1b7e27c98d0a2b0a99",
+    "lines": 97,
+    "deps": [
+      "Lib.CommAlg.IntegralExtension.Ideal",
+      "Lib.CommAlg.Submodule.Pow",
+      "Lib.Valuation.Extension.Basic"
+    ]
+  },
+  "New.WittVanishing.FiltrationLiouville.ModPrimes": {
+    "sha": "0e1800970017b5875bfc0575e87d9f30edf23a6b",
+    "lines": 786,
+    "deps": [
+      "New.WittVanishing.FiltrationLiouville.OneDigit",
+      "New.WittVanishing.FiltrationLiouville.Fractions"
+    ]
+  },
+  "New.WittVanishing.OneDenominator.Defs": {
+    "sha": "d1752a2e66623ffbcd7285a741c687824a283de8",
+    "lines": 241,
+    "deps": [
+      "New.WittVanishing.Atlas.Basic",
+      "Lib.NumberField.House.BallSize"
+    ]
+  },
+  "Lib.LinearAlgebra.Subspace.Chain": {
+    "sha": "79d2ada2edb788bb881b4f11f7c61c59fef1003e",
+    "lines": 56,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.Combinatorics.MonomialsOfDegree": {
+    "sha": "dbfb84093c3d703eedb98b24b545a8f93d6d9dd4",
+    "lines": 146,
+    "deps": [
+      "Lib.Polynomial.Homogeneous.Homogenize"
+    ]
+  },
+  "Lib.CommAlg.IntegralExtension.Basic": {
+    "sha": "ce229df095e7cb09a7d15eed59e0b1b630c5828b",
+    "lines": 90,
+    "deps": [
+      "Lib.CommAlg.Generators",
+      "Lib.Curve.Extension.Integral",
+      "Lib.Polynomial.Divisibility.Relations"
+    ]
+  },
+  "Lib.CommAlg.Affine.GenericPoint": {
+    "sha": "eea9604c949c3017f678f035a335c49ffef4fc28",
+    "lines": 167,
+    "deps": [
+      "Lib.CommAlg.Affine.IsolatedPoint",
+      "Lib.Field.PointSpecialization",
+      "Lib.Polynomial.Divisibility.Relations"
+    ]
+  },
+  "Lib.Elimination.Ideal.Cramer": {
+    "sha": "9b56bbd90dbb026d37f6b04aaa0fb6e40047f6e0",
+    "lines": 262,
+    "deps": [
+      "Lib.Elimination.Size",
+      "Lib.LinearAlgebra.Determinant.Cramer",
+      "Lib.LinearAlgebra.Small.Relations",
+      "Lib.Polynomial.Homogeneous.Direction"
+    ]
+  },
+  "Lib.Field.PointSpecialization": {
+    "sha": "89bff160e8d875de96a4a8e27965c5a4155365c5",
+    "lines": 199,
+    "deps": [
+      "Lib.CommAlg.Localization.Specialization",
+      "Lib.Field.Transcendence.Dimension",
+      "Lib.Field.Embedding"
+    ]
+  },
+  "Definitions.Shimura.LieLattice": {
+    "sha": "6809823b634bf93befd9b56c10995b81136bada6",
+    "lines": 136,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.LinearAlgebra.Subspace.EchelonBasis": {
+    "sha": "225f6aa2ae47293f5e12d9f468bffb4a06714225",
+    "lines": 231,
+    "deps": [
+      "Lib.LinearAlgebra.Determinant.BestBasis"
+    ]
+  },
+  "Definitions.NumberField.CMNumbers": {
+    "sha": "7836870bc021e78269ae081ce6459b0a89d6656d",
+    "lines": 24,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.Curve.Extension.Integral": {
+    "sha": "da0c5c63cbd1ba511462c2f14ccf56c876e28173",
+    "lines": 196,
+    "deps": [
+      "Lib.Curve.Place",
+      "Lib.Field.LinearDisjointness.Basic",
+      "Lib.Valuation.Extension.Basic",
+      "Lib.Valuation.Basic",
+      "Lib.Valuation.LocalAt"
+    ]
+  },
+  "Lib.Valuation.LocalAt": {
+    "sha": "d664f5ee4a8ce3a24dd21302d1ff8362a5daa36f",
+    "lines": 373,
+    "deps": [
+      "Lib.Valuation.Gauss.Norm",
+      "Lib.CommAlg.Localization.UnitIn",
+      "Lib.Valuation.Place.Chevalley",
+      "Lib.Valuation.ZariskiRiemann.Compact",
+      "Lib.Valuation.Extension.Basic",
+      "Lib.Valuation.IntegralClosure.Basic",
+      "Lib.Field.PointSpecialization"
+    ]
+  },
+  "Lib.CommAlg.SubringNhds": {
+    "sha": "66ec83f04c4fc618663a01269a362992d5ad2af8",
+    "lines": 58,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.LinearAlgebra.Determinant.MaximalMinors": {
+    "sha": "fbcc618ffc89a0ecb4a6262504c74b787b8945f1",
+    "lines": 102,
+    "deps": [
+      "Lib.Growth.Scale",
+      "Lib.LinearAlgebra.Determinant.Cramer",
+      "Lib.LinearAlgebra.Small.EntryBound",
+      "Lib.LinearAlgebra.Determinant.Pivoting",
+      "Lib.LinearAlgebra.PositiveForm.Determinant"
+    ]
+  },
+  "Lib.Elimination.Ball": {
+    "sha": "aec0d1057dd5c81b7cd7d8c4730bc939c6310c1d",
+    "lines": 426,
+    "deps": [
+      "Definitions.Size.Polynomial",
+      "Lib.CommAlg.Localization.Specialization",
+      "Lib.Elimination.Polynomial.Combination",
+      "Lib.Growth.Exponential",
+      "Lib.Polynomial.Multivariate.TotalDegree"
+    ]
+  },
+  "Lib.WittJet.Ball": {
+    "sha": "530e0624b36c8f85f8dce50655801080f57706d5",
+    "lines": 454,
+    "deps": [
+      "Lib.Polynomial.Roots.Hensel",
+      "Lib.Valuation.Ball",
+      "Lib.Valuation.Gauss.Norm",
+      "Lib.WittJet.Normalized"
+    ]
+  },
+  "New.Vojta.TangentVectors.Jet.Elimination": {
+    "sha": "22676284ce01d861e2c2c43b1914a44519130256",
+    "lines": 112,
+    "deps": [
+      "New.Vojta.TangentVectors.Jet.Taylor",
+      "New.WittVanishing.JetElimination.Main"
+    ]
+  },
+  "New.Vojta.AuxiliaryPolynomial.Level": {
+    "sha": "46abb5668188f64e786ec156f3f317e08a044414",
+    "lines": 154,
+    "deps": [
+      "Lib.WittJet.Order"
+    ]
+  },
+  "New.Vojta.AuxiliaryPolynomial.Gibbs": {
+    "sha": "4e929377769c0dbea71251a6a975816d4a83d778",
+    "lines": 262,
+    "deps": [
+      "Lib.Analysis.Integral.Tonelli"
+    ]
+  },
+  "New.WittVanishing.Gluing.Defs": {
+    "sha": "cf727ab374091ca74f57dbed3f2a53611e19da27",
+    "lines": 447,
+    "deps": [
+      "New.WittVanishing.Atlas.Basic",
+      "New.WittVanishing.Gluing.PartitionOfUnity",
+      "New.WittVanishing.Range"
+    ]
+  },
+  "Lib.Polynomial.Multivariate.Descent": {
+    "sha": "45ac73abd7851a755358adf774f55d5d83d35c08",
+    "lines": 93,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.Group.AbelianIndex": {
+    "sha": "fd847855327106aaef5406f54009d63d18c3241c",
+    "lines": 123,
+    "deps": [
+      "Lib.Group.IndexBound"
+    ]
+  },
+  "Lib.LinearAlgebra.PositiveForm.Basic": {
+    "sha": "fe3e6eb7464eda0b6136297cff5f4879676af83f",
+    "lines": 246,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.LinearAlgebra.Small.EntryBound": {
+    "sha": "7a9ff7ca9ce045e7631a44a987dd97aa761c3305",
+    "lines": 71,
+    "deps": [
+      "Lib.LinearAlgebra.Nilpotent.MatrixExponential",
+      "Lib.Growth.Scale"
+    ]
+  },
+  "Lib.Entropy.Uniform": {
+    "sha": "4e90f7c7529f0f92b27e2e7d6821bffead05029b",
+    "lines": 160,
+    "deps": [
+      "Lib.Probability.Uniform"
+    ]
+  },
+  "Lib.Probability.LatticeBox": {
+    "sha": "b592bced6d54e86625282e6a1fa24ebe366fb494",
+    "lines": 429,
+    "deps": [
+      "Lib.Entropy.Basic"
+    ]
+  },
+  "New.Lift.Height.DigitPoints": {
+    "sha": "7ad0e3731024261e597883df3b9a4a8ccaec2321",
+    "lines": 123,
+    "deps": [
+      "New.Lift.FullNorm.Rules",
+      "New.Lift.Height.Lipschitz"
+    ]
+  },
+  "Lib.Growth.Magnitudes": {
+    "sha": "a2e2af7e97794538099eb7b1c3ff5d3809235f18",
+    "lines": 179,
+    "deps": [
+      "Lib.Group.AddChar"
+    ]
+  },
+  "New.WittVanishing.DigitHeight.DivisorPairing": {
+    "sha": "2ee45568b9fbbbbd2e56f6e1a59e42486af64c25",
+    "lines": 215,
+    "deps": [
+      "New.Lift.Height.DigitPoints"
+    ]
+  },
+  "New.Model.Adelic.Main": {
+    "sha": "3fa51d91a70f6031f9899b9ad20d094fca2ccb76",
+    "lines": 110,
+    "deps": [
+      "New.Model.Adelic.Lattices.Hadamard",
+      "New.Model.Adelic.Degree.Existence"
+    ]
+  },
+  "Lib.Polynomial.ProjectiveLine.RationalMap": {
+    "sha": "3798109a37b666d8e3b114d3aa710ab0b29ea748",
+    "lines": 266,
+    "deps": [
+      "Lib.Polynomial.ProjectiveLine.JetMatrix"
+    ]
+  },
+  "New.Foundations.RankModule.Filtration": {
+    "sha": "37fcd127399e24f7a9f1995fca026d32b0ed1dce",
+    "lines": 177,
+    "deps": [
+      "New.Foundations.RankModule.Dimension",
+      "Lib.ValuedLattice.RealFiltration.Map"
+    ]
+  },
+  "Lib.CatZero.FiniteSum": {
+    "sha": "b2cd325793b354d104f94c98b98caa5b48bb6708",
+    "lines": 93,
+    "deps": [
+      "Lib.CatZero.Associativity"
+    ]
+  },
+  "Lib.ValuedLattice.RealFiltration.Inner": {
+    "sha": "1d56cb38939c85b8d1385486af7d8dedfe5dec6f",
+    "lines": 189,
+    "deps": [
+      "Lib.CatZero.Opposite",
+      "Lib.ValuedLattice.RealFiltration.Sum"
+    ]
+  },
+  "Lib.WittJet.Hasse": {
+    "sha": "d4e02531e8a12d38171f6684ef299f1365e6e293",
+    "lines": 242,
+    "deps": [
+      "Lib.WittJet.Pullback"
+    ]
+  },
+  "Lib.WittJet.Basic": {
+    "sha": "97391355c663d5dfeb484c3cfdb3b5e394af7fe7",
+    "lines": 289,
+    "deps": [
+      "Lib.WittJet.Isobaric"
+    ]
+  },
+  "Lib.Combinatorics.WeightedSimplex": {
+    "sha": "d93b9158568cf429f1904ff05a3cd095c063b0a7",
+    "lines": 38,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "New.WittVanishing.JetElimination.Defs": {
+    "sha": "0a63e9c400d7058eae47baceb742351a411b8e6f",
+    "lines": 158,
+    "deps": [
+      "Lib.WittJet.Disc"
+    ]
+  },
+  "Lib.CommAlg.IntegralExtension.Ideal": {
+    "sha": "47cd9be28c54dd25ba49970af6cf6800aad140d5",
+    "lines": 108,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "New.WittVanishing.FiltrationLiouville.OneDigit": {
+    "sha": "b80eb339b98a3920b0cd94b36e69b8f270362400",
+    "lines": 133,
+    "deps": [
+      "New.WittVanishing.JetDuality.Main",
+      "New.WittVanishing.FiltrationLiouville.ReductionWithNoise"
+    ]
+  },
+  "New.WittVanishing.FiltrationLiouville.Fractions": {
+    "sha": "c9478ae2317a976314d5d7ae0431ae02535d267e",
+    "lines": 270,
+    "deps": [
+      "New.WittVanishing.FractionHeight.Main",
+      "New.WittVanishing.FiltrationLiouville.Main",
+      "New.WittVanishing.FiltrationLiouville.Points"
+    ]
+  },
+  "New.WittVanishing.Atlas.Basic": {
+    "sha": "e1dc7f066470cdafa579f16a624d8c6a627cb644",
+    "lines": 356,
+    "deps": [
+      "New.WittVanishing.Atlas.BoundedValuation",
+      "New.WittVanishing.Atlas.OrderWithModulus",
+      "Lib.Elimination.Polynomial.Ball"
+    ]
+  },
+  "Lib.CommAlg.Affine.IsolatedPoint": {
+    "sha": "254c498bf8d79dd73d0fa2275d21d7fd6b2378be",
+    "lines": 91,
+    "deps": [
+      "Lib.CommAlg.Generators"
+    ]
+  },
+  "Lib.Elimination.Size": {
+    "sha": "b43ad1b0dfa72b10c8efe5af4412a2c0111f6933",
+    "lines": 433,
+    "deps": [
+      "Lib.Elimination.Polynomial.Ball",
+      "Lib.Field.Adjoin"
+    ]
+  },
+  "Lib.LinearAlgebra.Small.Relations": {
+    "sha": "e96d2198ebf4be48e0ce295dcb87453c88ff0391",
+    "lines": 160,
+    "deps": [
+      "Lib.LinearAlgebra.Determinant.Cramer"
+    ]
+  },
+  "Lib.Field.Transcendence.Dimension": {
+    "sha": "387e033af3bc63de26571ac68eefe579708833a2",
+    "lines": 251,
+    "deps": [
+      "Lib.CommAlg.Etale.Trdeg",
+      "Lib.Field.Transcendence.AlgebraicIndependent",
+      "Lib.Field.Transcendence.Basis"
+    ]
+  },
+  "Lib.Curve.Place": {
+    "sha": "db0595d0cae607e5382ddfa8954db1e55fe8c85d",
+    "lines": 321,
+    "deps": [
+      "Lib.CommAlg.Localization.HomOn",
+      "Lib.Curve.FunctionField",
+      "Lib.Valuation.Congruence"
+    ]
+  },
+  "Lib.Field.LinearDisjointness.Basic": {
+    "sha": "1ee6674af43a6fab16697312fe4c2812d2fa4671",
+    "lines": 328,
+    "deps": [
+      "Definitions.Variety.DisjointCompositum",
+      "Lib.Field.Transcendence.Basis"
+    ]
+  },
+  "Lib.Valuation.Place.Chevalley": {
+    "sha": "e0e63433b8d8398ec5bbb6f022402a7d6acbeaaf",
+    "lines": 116,
+    "deps": [
+      "Lib.CommAlg.Affine.Nullstellensatz",
+      "Lib.CommAlg.Localization.Specialization",
+      "Lib.Field.Embedding",
+      "Lib.Valuation.Place.Composite",
+      "Lib.Valuation.IntegralClosure.Basic"
+    ]
+  },
+  "Lib.LinearAlgebra.PositiveForm.Determinant": {
+    "sha": "62a354b5d4635aebc0311695cd25b2149a721592",
+    "lines": 70,
+    "deps": [
+      "Lib.Analysis.SumBounds",
+      "Lib.LinearAlgebra.BlockMatrix.Diagonal",
+      "Mathlib",
+      "Lib.LinearAlgebra.Aeval",
+      "Lib.LinearAlgebra.Rank.Basic",
+      "Lib.LinearAlgebra.PositiveForm.Basic"
+    ]
+  },
+  "Definitions.Size.Polynomial": {
+    "sha": "1481e83dbcda666ae32ede2742f0ed75ed25676a",
+    "lines": 42,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.Elimination.Polynomial.Combination": {
+    "sha": "f4cd0c7f77e1745cacc254827dc25bb8297fc484",
+    "lines": 253,
+    "deps": [
+      "Lib.CommAlg.WeightedNorm",
+      "Lib.Polynomial.Multivariate.TotalDegree"
+    ]
+  },
+  "Lib.Growth.Exponential": {
+    "sha": "7020bb897f3d332afa29a89aeb0b415837ef62b6",
+    "lines": 108,
+    "deps": [
+      "Lib.Growth.Scale"
+    ]
+  },
+  "Lib.Polynomial.Roots.Hensel": {
+    "sha": "97c3415802e4857d643f92ec3eb3908bc50b22f3",
+    "lines": 75,
+    "deps": [
+      "Lib.CommAlg.Complete.Approximation"
+    ]
+  },
+  "New.Vojta.TangentVectors.Jet.Taylor": {
+    "sha": "3f05e98e00c596e99d28e1e476f23d2a55e8c079",
+    "lines": 270,
+    "deps": [
+      "Lib.LinearAlgebra.Determinant.Bounds",
+      "Lib.WittJet.Expansion",
+      "Lib.WittJet.IntegerPower"
+    ]
+  },
+  "Lib.Analysis.Integral.Tonelli": {
+    "sha": "9e81ca4f78a557d0824ebdf39cd517534e08e414",
+    "lines": 154,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "New.WittVanishing.Gluing.PartitionOfUnity": {
+    "sha": "e4d6034278b33b8578666de905a02f024b5293d6",
+    "lines": 179,
+    "deps": [
+      "New.WittVanishing.Atlas.OrderWithModulus",
+      "Lib.NumberField.House.BallSize"
+    ]
+  },
+  "Lib.Group.IndexBound": {
+    "sha": "dabec464096235b8c29ce4137f0fa938d1e78412",
+    "lines": 82,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.LinearAlgebra.Nilpotent.MatrixExponential": {
+    "sha": "78c3b922225ee1badcf524ab2e995bb8df48390d",
+    "lines": 142,
+    "deps": [
+      "Lib.LinearAlgebra.Aeval"
+    ]
+  },
+  "Lib.Probability.Uniform": {
+    "sha": "79c05d0b58fba89fcfd857e07154694d54f99e4c",
+    "lines": 217,
+    "deps": [
+      "Lib.Growth.Logarithm"
+    ]
+  },
+  "Lib.Entropy.Basic": {
+    "sha": "9e4c0b465ab8b74ea19a96521d01960611a6e919",
+    "lines": 169,
+    "deps": [
+      "Lib.Analysis.SumBounds",
+      "Lib.Entropy.Uniform",
+      "Lib.Probability.Independent"
+    ]
+  },
+  "New.Lift.FullNorm.Rules": {
+    "sha": "47ec1f047f973731b082c1d0a9e4c2b660d65199",
+    "lines": 475,
+    "deps": [
+      "New.Lift.FullNorm.Main"
+    ]
+  },
+  "New.Lift.Height.Lipschitz": {
+    "sha": "b455b9e2571f567c76f22f15d6d3f8dc9ef04f4b",
+    "lines": 641,
+    "deps": [
+      "Lib.ValuedLattice.RealFiltration.LimitLattice",
+      "New.Lift.FiltrationCone.CenteredPoints",
+      "New.ModP.Family.Entropy",
+      "New.Lift.Height.Limit",
+      "New.Lift.FibreHeight.Main"
+    ]
+  },
+  "Lib.Group.AddChar": {
+    "sha": "5675fbd9c6ed7aeba14a28bf307d3c14694f3dfa",
+    "lines": 34,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "New.Model.Adelic.Lattices.Hadamard": {
+    "sha": "1f5871167bf3640fb488fd3d1d2146f638c5f97c",
+    "lines": 219,
+    "deps": [
+      "New.Model.Adelic.Lattices.StepLattice"
+    ]
+  },
+  "New.Model.Adelic.Degree.Existence": {
+    "sha": "7e33a5f47791d01e650283eb8cf71684497912c6",
+    "lines": 105,
+    "deps": [
+      "Lib.Analysis.Normed.MarkovKakutani",
+      "New.Model.Adelic.Defs"
+    ]
+  },
+  "Lib.Polynomial.ProjectiveLine.JetMatrix": {
+    "sha": "eb5b51a1a7687137cfc0ea2551ab97ae81784364",
+    "lines": 343,
+    "deps": [
+      "Lib.LinearAlgebra.Determinant.Pivoting",
+      "Lib.LinearAlgebra.MatrixOnTuples",
+      "Lib.Polynomial.ProjectiveLine.Expansion"
+    ]
+  },
+  "New.Foundations.RankModule.Dimension": {
+    "sha": "afc3c13ec12271e1ab06e1e26d5e99e3e915fda0",
+    "lines": 239,
+    "deps": [
+      "New.Foundations.RankModule.Continuity"
+    ]
+  },
+  "Lib.ValuedLattice.RealFiltration.Map": {
+    "sha": "8c63347795a5984418dfd731d3b5ca48d20d5069",
+    "lines": 109,
+    "deps": [
+      "Lib.CatZero.Embedding",
+      "Lib.ValuedLattice.RealFiltration.IntegerJumps"
+    ]
+  },
+  "Lib.CatZero.Associativity": {
+    "sha": "b03e965c792a51e5c0777e8a765e239a377ed8ea",
+    "lines": 165,
+    "deps": [
+      "Lib.CatZero.Basic"
+    ]
+  },
+  "Lib.CatZero.Opposite": {
+    "sha": "184acbf8d0d4fe0b1189b2e7b94f0b55e11b8bea",
+    "lines": 130,
+    "deps": [
+      "Lib.CatZero.Associativity"
+    ]
+  },
+  "Lib.ValuedLattice.RealFiltration.Sum": {
+    "sha": "462f2b5ef459bfad7d18ba2b06b109db27e71cb0",
+    "lines": 309,
+    "deps": [
+      "Lib.CatZero.Associativity",
+      "Lib.ValuedLattice.RealFiltration.Metric"
+    ]
+  },
+  "Lib.WittJet.Disc": {
+    "sha": "680d177ba66c39fbce68849c3082d240b2882efa",
+    "lines": 174,
+    "deps": [
+      "Lib.WittJet.Ball"
+    ]
+  },
+  "New.WittVanishing.JetDuality.Main": {
+    "sha": "e88b83b221920d5edd0488845339235889535f57",
+    "lines": 177,
+    "deps": [
+      "New.WittVanishing.JetDuality.Annihilator",
+      "New.WittVanishing.JetDuality.WittAction.DigitExtension",
+      "New.ModP.DigitProfile.DigitWeight",
+      "New.WittVanishing.JetDuality.Cell"
+    ]
+  },
+  "New.WittVanishing.FiltrationLiouville.ReductionWithNoise": {
+    "sha": "719a607ca5e073e60932a099452d657c3f8cd466",
+    "lines": 207,
+    "deps": [
+      "New.WittVanishing.DigitHeight.DigitUniformTuple"
+    ]
+  },
+  "New.WittVanishing.FractionHeight.Main": {
+    "sha": "46fbc853d528abe73c5fb46eba89d933bfb80767",
+    "lines": 339,
+    "deps": [
+      "New.WittVanishing.Interpolant.Fractions",
+      "New.WittVanishing.FractionHeight.Jets"
+    ]
+  },
+  "New.WittVanishing.FiltrationLiouville.Main": {
+    "sha": "2d221dcb2a330d6fcbb3cb361defc326f88c2841",
+    "lines": 274,
+    "deps": [
+      "New.WittVanishing.DigitHeight.Scales"
+    ]
+  },
+  "New.WittVanishing.FiltrationLiouville.Points": {
+    "sha": "9b6c59d629f87e2065fb4651ae9cdacfd5b9a8d6",
+    "lines": 195,
+    "deps": [
+      "Lib.WittJet.Basic",
+      "New.WittVanishing.JetDuality.Block",
+      "New.WittVanishing.Interpolant.Fractions",
+      "New.WittVanishing.FiltrationLiouville.ReductionWithNoise"
+    ]
+  },
+  "New.WittVanishing.Atlas.BoundedValuation": {
+    "sha": "cb1e053b39564d42fa3e0b7a378be9482e703ae4",
+    "lines": 165,
+    "deps": [
+      "Lib.Field.PrimeFieldClosure",
+      "Lib.Polynomial.Multivariate.TotalDegree",
+      "Lib.WittJet.Ball"
+    ]
+  },
+  "Lib.CommAlg.Etale.Trdeg": {
+    "sha": "0a0e3c406610ed0017fe6fd0e92fc60948adcbb7",
+    "lines": 46,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.CommAlg.Localization.HomOn": {
+    "sha": "a3b598b61fc59806c56a07eb47b76782ad950f6f",
+    "lines": 188,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.Curve.FunctionField": {
+    "sha": "45f9d5cb89a8c880a01221e189c798022b037556",
+    "lines": 153,
+    "deps": [
+      "Lib.CommAlg.Etale.Trdeg",
+      "Lib.Curve.Defs",
+      "Lib.Field.Transcendence.Basis"
+    ]
+  },
+  "Definitions.Variety.DisjointCompositum": {
+    "sha": "a3662579cf0c6e6cf2bde96ce6c09f83743f42ee",
+    "lines": 26,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.CommAlg.Affine.Nullstellensatz": {
+    "sha": "9fec385fccaa4766215a6c26c51f3c090bcaed34",
+    "lines": 92,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.Valuation.Place.Composite": {
+    "sha": "94bce5a9d12ff0ed119536241785e153a7b7af30",
+    "lines": 113,
+    "deps": [
+      "Lib.Valuation.Extension.Basic",
+      "Lib.Valuation.Place.Specialization"
+    ]
+  },
+  "Lib.Analysis.SumBounds": {
+    "sha": "af71a956f5502662add01be54b896d8ed9d857fe",
+    "lines": 134,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.LinearAlgebra.BlockMatrix.Diagonal": {
+    "sha": "e93b87272b17b2d18457ce939690a1f9f445f4e6",
+    "lines": 52,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.CommAlg.Complete.Approximation": {
+    "sha": "af255bbd216aaff6eb9d8f44d38f80fa90289851",
+    "lines": 103,
+    "deps": [
+      "Lib.LinearAlgebra.Integral.SubringGL"
+    ]
+  },
+  "Lib.WittJet.IntegerPower": {
+    "sha": "6bbb10747af02541a5f569e3c9c1314aaf6d52c4",
+    "lines": 202,
+    "deps": [
+      "Lib.WittJet.Disc"
+    ]
+  },
+  "Lib.Probability.Independent": {
+    "sha": "c97211b21d140e1ab25482633c3fb76e1ed9d44d",
+    "lines": 377,
+    "deps": [
+      "Lib.Probability.SampleSpace",
+      "Lib.Probability.Balanced"
+    ]
+  },
+  "New.Lift.FullNorm.Main": {
+    "sha": "4905284f979479daa791f36ccc79f4a1121e0afc",
+    "lines": 482,
+    "deps": [
+      "Lib.Analysis.Integral.StepApproximation",
+      "New.Lift.FullNorm.Criterion"
+    ]
+  },
+  "Lib.ValuedLattice.RealFiltration.LimitLattice": {
+    "sha": "87170ed13e9a88de354b990396c12da417e7a323",
+    "lines": 191,
+    "deps": [
+      "Lib.ValuedLattice.RealFiltration.LimitMap"
+    ]
+  },
+  "New.Lift.FiltrationCone.CenteredPoints": {
+    "sha": "341c36152d1b009d85effd972a647feff3a82bde",
+    "lines": 196,
+    "deps": [
+      "New.ModP.CenteredPoint.Main",
+      "New.ModP.Family.Entropy",
+      "New.Lift.FiltrationCone.GenericReduction"
+    ]
+  },
+  "New.ModP.Family.Entropy": {
+    "sha": "fa25c6dc4e5179e66a94eb26508d2cf197bfdddd",
+    "lines": 316,
+    "deps": [
+      "New.ModP.Family.Lattice",
+      "Lib.Analysis.TensorPowerTrick",
+      "Lib.Probability.Resampling"
+    ]
+  },
+  "New.Lift.Height.Limit": {
+    "sha": "eda2ff1d82f7436495f0638bdbb590c1bc75c3d1",
+    "lines": 270,
+    "deps": [
+      "Lib.ValuedLattice.RealFiltration.LimitLattice",
+      "New.Model.Adelic.LocalPairing",
+      "New.Model.Gaussian.Model.ConditionalProjection",
+      "New.Lift.FiltrationCone.LocalPairing"
+    ]
+  },
+  "New.Lift.FibreHeight.Main": {
+    "sha": "6cfd56e1d6348c499a1ca564f1f6752b04f0c6db",
+    "lines": 101,
+    "deps": [
+      "New.Lift.Adelic.FiltrationHeight",
+      "New.Lift.FibreHeight.Poles"
+    ]
+  },
+  "New.Model.Adelic.Lattices.StepLattice": {
+    "sha": "54de083edc28fc7799408cfb6fb5c7f574a20701",
+    "lines": 145,
+    "deps": [
+      "New.Model.Gaussian.Main",
+      "New.Model.Adelic.Lattices.BuiltFrom"
+    ]
+  },
+  "Lib.Analysis.Normed.MarkovKakutani": {
+    "sha": "eb69f68aed86a0b28516aed6cc7f64413a34b82c",
+    "lines": 244,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "New.Model.Adelic.Defs": {
+    "sha": "e0d617df2596025294078d3ff1f53dca724eaff9",
+    "lines": 94,
+    "deps": [
+      "New.Model.Adelic.Lattices.BuiltFrom",
+      "New.Model.Gaussian.Model.Rotation"
+    ]
+  },
+  "Lib.LinearAlgebra.MatrixOnTuples": {
+    "sha": "db9f0bf041ac0d2aa52b89bee05e592f14facc5f",
+    "lines": 110,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.Polynomial.ProjectiveLine.Expansion": {
+    "sha": "8eafadd9b1280e536c5d777d602f200779bcbf67",
+    "lines": 233,
+    "deps": [
+      "Lib.Polynomial.Homogeneous.Direction"
+    ]
+  },
+  "New.Foundations.RankModule.Continuity": {
+    "sha": "a27fd9b085fb31290d502998f8e09f0824004aff",
+    "lines": 105,
+    "deps": [
+      "New.Foundations.RankModule.Definable"
+    ]
+  },
+  "Lib.CatZero.Embedding": {
+    "sha": "e2099373b14d79d3348174eb69272cfb3ada0a80",
+    "lines": 243,
+    "deps": [
+      "Lib.CatZero.FiniteSum",
+      "Lib.CatZero.Gradient",
+      "Lib.CatZero.Opposite"
+    ]
+  },
+  "Lib.CatZero.Basic": {
+    "sha": "20ec48a4117447b4afca7412e7d46cdfa8f62ae8",
+    "lines": 375,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.ValuedLattice.RealFiltration.Metric": {
+    "sha": "34e52837104d0bfd6c0a93bb804e746f29e0b44b",
+    "lines": 493,
+    "deps": [
+      "Lib.CatZero.Basic",
+      "Lib.ValuedLattice.RealFiltration.Lovasz"
+    ]
+  },
+  "New.WittVanishing.JetDuality.Annihilator": {
+    "sha": "f704dfa7f4add4f6b80211ca3952192c9eab181c",
+    "lines": 436,
+    "deps": [
+      "New.WittVanishing.JetDuality.Interpolation",
+      "New.WittVanishing.JetDuality.Pairing"
+    ]
+  },
+  "New.WittVanishing.JetDuality.WittAction.DigitExtension": {
+    "sha": "398b5d5925b7c50025a10e2da393d772cf446e1b",
+    "lines": 239,
+    "deps": [
+      "Lib.Probability.Shear",
+      "New.WittVanishing.JetDuality.DistributionModel",
+      "New.ModP.SpectralMeasure.Orbit.Scalars"
+    ]
+  },
+  "New.ModP.DigitProfile.DigitWeight": {
+    "sha": "283a99c506851099c9e575b4856bdb9ea503f7c8",
+    "lines": 154,
+    "deps": [
+      "New.ModP.DigitProfile.Integral"
+    ]
+  },
+  "New.WittVanishing.JetDuality.Cell": {
+    "sha": "b6dca0532f0e3fccbd343c2ea8cd17efa0cfab7e",
+    "lines": 481,
+    "deps": [
+      "New.WittVanishing.JetDuality.Distributive",
+      "New.WittVanishing.JetDuality.DistributionModel"
+    ]
+  },
+  "New.WittVanishing.FractionHeight.Jets": {
+    "sha": "4f61c9982821470056599949acfed36cc1df5f97",
+    "lines": 518,
+    "deps": [
+      "New.WittVanishing.FractionHeight.OneStep",
+      "New.WittVanishing.FractionHeight.Basic",
+      "New.WittVanishing.FractionHeight.TaylorCoefficients"
+    ]
+  },
+  "New.WittVanishing.JetDuality.Block": {
+    "sha": "420cfd80abaa099825bc03c3212557490206cebe",
+    "lines": 178,
+    "deps": [
+      "Lib.WittJet.Disc",
+      "Lib.WittJet.PolynomialMap"
+    ]
+  },
+  "Lib.Field.PrimeFieldClosure": {
+    "sha": "0fc34f6bd0a586cd60dd417425f0b44bd8ea4217",
+    "lines": 32,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.Curve.Defs": {
+    "sha": "956fd46932843259444a3f58532f1b28d0284e07",
+    "lines": 187,
+    "deps": [
+      "Definitions.Curve.Basic",
+      "Lib.Field.LinearDisjointness.RegularExtension",
+      "Lib.Valuation.Basic",
+      "Lib.Valuation.Discrete.Basic"
+    ]
+  },
+  "Lib.Valuation.Place.Specialization": {
+    "sha": "2e1aa501a56979bfb1ebe69210f8baaa8c1aa4e9",
+    "lines": 201,
+    "deps": [
+      "Lib.CommAlg.Localization.HomOn",
+      "Lib.CommAlg.Localization.Specialization",
+      "Lib.Valuation.Polynomial.Basic"
+    ]
+  },
+  "Lib.LinearAlgebra.Integral.SubringGL": {
+    "sha": "be158a44125b9ce935c98436bf27dfae202f3c41",
+    "lines": 196,
+    "deps": [
+      "Lib.LinearAlgebra.Determinant.Bounds"
+    ]
+  },
+  "Lib.Probability.SampleSpace": {
+    "sha": "9c3ca406d04b75f238b5d213692e441935a5f248",
+    "lines": 246,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.Probability.Balanced": {
+    "sha": "0dffdc7448556a1c6bff9b06d7c6bb335486ce82",
+    "lines": 127,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.Analysis.Integral.StepApproximation": {
+    "sha": "e71f81cd47870138c95cf28c26ff38f9c48e0bc6",
+    "lines": 98,
+    "deps": [
+      "Lib.Analysis.Integral.Profile",
+      "Lib.Analysis.TensorPowerTrick"
+    ]
+  },
+  "New.Lift.FullNorm.Criterion": {
+    "sha": "0e558477321e860e069db737a55a015d5bcf0c97",
+    "lines": 114,
+    "deps": [
+      "New.Lift.Residue.Main"
+    ]
+  },
+  "Lib.ValuedLattice.RealFiltration.LimitMap": {
+    "sha": "322fdd4261774627c3354c53c11f3c198d6408c6",
+    "lines": 100,
+    "deps": [
+      "Lib.CatZero.Ultralimit",
+      "Lib.ValuedLattice.RealFiltration.Map"
+    ]
+  },
+  "New.ModP.CenteredPoint.Main": {
+    "sha": "94b92518a2e47349c06bbdf1e6897a24e9e0339f",
+    "lines": 202,
+    "deps": [
+      "New.ModP.Family.Order",
+      "New.ModP.CenteredPoint.SelfSimilar"
+    ]
+  },
+  "New.Lift.FiltrationCone.GenericReduction": {
+    "sha": "0a9b8a7aa37621e7dd8df24d6f742f06db0d702d",
+    "lines": 275,
+    "deps": [
+      "New.Lift.Adelic.GoodReduction",
+      "New.Lift.FiltrationCone.Defs"
+    ]
+  },
+  "New.ModP.Family.Lattice": {
+    "sha": "7cca8c1172a37ae6fdc1004ffc303cebcaff3a31",
+    "lines": 482,
+    "deps": [
+      "New.ModP.Family.SubtractInfo"
+    ]
+  },
+  "Lib.Analysis.TensorPowerTrick": {
+    "sha": "fc33ac935ff81ebb5fbb3ba3956659a03fd5f2c1",
+    "lines": 171,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.Probability.Resampling": {
+    "sha": "672c62ba664224f15ff5b766fb34d0bfde73d96d",
+    "lines": 111,
+    "deps": [
+      "Lib.Entropy.Basic"
+    ]
+  },
+  "New.Model.Adelic.LocalPairing": {
+    "sha": "926b05635d2c5bfcea4954957f8795eab00a00fb",
+    "lines": 125,
+    "deps": [
+      "New.Model.Adelic.Degree.SlopeInequality",
+      "Lib.ValuedLattice.RealFiltration.IntegerJumps"
+    ]
+  },
+  "New.Model.Gaussian.Model.ConditionalProjection": {
+    "sha": "8b005760a00855569417f3f479f0f8da1a16ab3f",
+    "lines": 404,
+    "deps": [
+      "New.Model.Gaussian.Profile.Copies",
+      "Lib.CatZero.Opposite",
+      "Lib.CatZero.Ultralimit"
+    ]
+  },
+  "New.Lift.FiltrationCone.LocalPairing": {
+    "sha": "b5a4722f1a317b0a466686a1172848f618e1f877",
+    "lines": 363,
+    "deps": [
+      "New.Model.Adelic.LocalPairing",
+      "Lib.ValuedLattice.RealFiltration.LimitMap",
+      "New.Lift.FiltrationCone.CenteredPoints"
+    ]
+  },
+  "New.Lift.Adelic.FiltrationHeight": {
+    "sha": "51d1f371ec46ac7d70ea1832b6444b1ee78220a7",
+    "lines": 113,
+    "deps": [
+      "New.Model.Adelic.LocalPairing",
+      "New.Foundations.Filtration.QuotientVolume"
+    ]
+  },
+  "New.Lift.FibreHeight.Poles": {
+    "sha": "cba93588276be0d88503afbf4323a943b88367fc",
+    "lines": 299,
+    "deps": [
+      "New.Model.Adelic.Pencil.Capacity"
+    ]
+  },
+  "New.Model.Gaussian.Main": {
+    "sha": "022a08bbd2d702de5033b4f5660cab322a13ba58",
+    "lines": 159,
+    "deps": [
+      "New.Model.Gaussian.Model.OfLogVolume",
+      "New.Model.Gaussian.ProductFormula.InvariantMean"
+    ]
+  },
+  "New.Model.Adelic.Lattices.BuiltFrom": {
+    "sha": "d9d8970a25e897af486abedf84cbb2bedb23c613",
+    "lines": 207,
+    "deps": [
+      "Lib.NumberField.House.RowNorm",
+      "New.Model.Adelic.Lattices.Defs"
+    ]
+  },
+  "New.Model.Gaussian.Model.Rotation": {
+    "sha": "ee28c81ffe41503934a8cd1dc597d586e67c108d",
+    "lines": 125,
+    "deps": [
+      "New.Model.Gaussian.Model.Laws"
+    ]
+  },
+  "New.Foundations.RankModule.Definable": {
+    "sha": "a7a11d3da47fafcd8f1cf13d068e29ea4f062ed6",
+    "lines": 230,
+    "deps": [
+      "New.Foundations.RankModule.Hom"
+    ]
+  },
+  "Lib.CatZero.Gradient": {
+    "sha": "db6d327b3ed94970cb5e47b697ecc348aeb4a2ed",
+    "lines": 161,
+    "deps": [
+      "Lib.CatZero.Associativity",
+      "Lib.CatZero.Projection"
+    ]
+  },
+  "Lib.ValuedLattice.RealFiltration.Lovasz": {
+    "sha": "fc64cd72f0caa8c4f8ae40d00ef714373fe1ec13",
+    "lines": 129,
+    "deps": [
+      "Lib.ValuedLattice.RealFiltration.Basic"
+    ]
+  },
+  "New.WittVanishing.JetDuality.Interpolation": {
+    "sha": "e1e8cc020366214fc4aae8032e97133fe1d3d92c",
+    "lines": 117,
+    "deps": [
+      "New.WittVanishing.JetDuality.WittAction.Translation"
+    ]
+  },
+  "New.WittVanishing.JetDuality.Pairing": {
+    "sha": "d8b2ee9fcad2d761a684c52408d9533db618b386",
+    "lines": 363,
+    "deps": [
+      "Lib.Polynomial.BinomialModP",
+      "New.WittVanishing.JetDuality.Block",
+      "New.WittVanishing.JetDuality.Moments"
+    ]
+  },
+  "Lib.Probability.Shear": {
+    "sha": "363c4449879b92bbee4de92e071a9d2c08239c68",
+    "lines": 35,
+    "deps": [
+      "Lib.Probability.Independent"
+    ]
+  },
+  "New.WittVanishing.JetDuality.DistributionModel": {
+    "sha": "e8c2d9fc2749502fc73aabe83ee99597be189ba5",
+    "lines": 469,
+    "deps": [
+      "Lib.LinearAlgebra.OrderedProduct",
+      "New.WittVanishing.JetDuality.Margins",
+      "New.Foundations.RankModule.Levels",
+      "New.ModP.SpectralMeasure.Orbit.Splitting"
+    ]
+  },
+  "New.ModP.SpectralMeasure.Orbit.Scalars": {
+    "sha": "5f1b22d6ae2daa18555ebad7aa3920e9d0fc3386",
+    "lines": 273,
+    "deps": [
+      "Lib.WittVector.UniversalProperty",
+      "New.ModP.SpectralMeasure.Orbit.Diagonal"
+    ]
+  },
+  "New.ModP.DigitProfile.Integral": {
+    "sha": "edf5ef17cf4bec98a32853856f97c02a4da4e71a",
+    "lines": 323,
+    "deps": [
+      "New.ModP.DigitProfile.Window"
+    ]
+  },
+  "New.WittVanishing.JetDuality.Distributive": {
+    "sha": "39300faea8d4d2e0cae5d2c177420d0e8bb2200e",
+    "lines": 145,
+    "deps": [
+      "Lib.Probability.Shear",
+      "New.ModP.SpectralMeasure.Vector"
+    ]
+  },
+  "New.WittVanishing.FractionHeight.OneStep": {
+    "sha": "1ed4d9318d27cbb47dc8171bdf686831cbf462f9",
+    "lines": 421,
+    "deps": [
+      "New.WittVanishing.DigitHeight.FarPencilLaw",
+      "New.WittVanishing.DigitHeight.DigitUniformTuple",
+      "New.Lift.FullNorm.Interpolation"
+    ]
+  },
+  "New.WittVanishing.FractionHeight.Basic": {
+    "sha": "720d5260ad0f896ea3abe07624d64111f2acecf6",
+    "lines": 120,
+    "deps": [
+      "New.WittVanishing.DigitHeight.DigitUniformTuple",
+      "New.Lift.FullNorm.Interpolation"
+    ]
+  },
+  "New.WittVanishing.FractionHeight.TaylorCoefficients": {
+    "sha": "a2aeb4ffb48d8ff4a865d4916b89eb3056288ae9",
+    "lines": 251,
+    "deps": [
+      "Lib.Polynomial.Multivariate.TaylorMatrix",
+      "New.WittVanishing.Interpolant.Defs"
+    ]
+  },
+  "Lib.WittJet.PolynomialMap": {
+    "sha": "9fb2fa2052baf8f9439752ee098f9e74b536a5ad",
+    "lines": 153,
+    "deps": [
+      "Lib.WittJet.Order"
+    ]
+  },
+  "Definitions.Curve.Basic": {
+    "sha": "aac766160752a39312ca2ddb5a6f574220355322",
+    "lines": 89,
+    "deps": [
+      "Definitions.Variety.RationalFunction"
+    ]
+  },
+  "Lib.Analysis.Integral.Profile": {
+    "sha": "e7fcbc389d6a3e87d88894c6e26b3c941dd0c7b8",
+    "lines": 257,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "New.Lift.Residue.Main": {
+    "sha": "2953a8dfb5ec6aaa11c00f86029feddb42cef5b2",
+    "lines": 415,
+    "deps": [
+      "New.Lift.Residue.OneDigit"
+    ]
+  },
+  "Lib.CatZero.Ultralimit": {
+    "sha": "d82657346c2de8b3bf7d3b270111a46e29b65272",
+    "lines": 385,
+    "deps": [
+      "Lib.CatZero.Embedding",
+      "Lib.Topology.Ultralimit"
+    ]
+  },
+  "New.ModP.Family.Order": {
+    "sha": "20ac1e4a0c4827b1d8c85c588f2338fc472968e0",
+    "lines": 539,
+    "deps": [
+      "New.ModP.Family.Basic"
+    ]
+  },
+  "New.ModP.CenteredPoint.SelfSimilar": {
+    "sha": "a9dc1d1ad21e764a129c295f4df960ff26f83e87",
+    "lines": 480,
+    "deps": [
+      "New.Model.Gaussian.Model.Rotation",
+      "New.ModP.ParabolicBundle.HNFiltration.FullContact",
+      "New.ModP.Family.EntropyCone",
+      "New.ModP.Plane.Superadditivity",
+      "Lib.Analysis.TensorPowerTrick"
+    ]
+  },
+  "New.Lift.Adelic.GoodReduction": {
+    "sha": "22faf1343579b1c865fd65d295ec1d34ea9fa86e",
+    "lines": 124,
+    "deps": [
+      "New.Model.Adelic.Reduction",
+      "New.ModP.ParabolicBundle.HNFiltration.Frobenius",
+      "New.Lift.Adelic.FiltrationHeight"
+    ]
+  },
+  "New.Lift.FiltrationCone.Defs": {
+    "sha": "20da2755c5e6956b203ad27c168fd90350a17d62",
+    "lines": 141,
+    "deps": [
+      "New.Model.Adelic.Main",
+      "New.ModP.ParabolicBundle.HNFiltration.Basic"
+    ]
+  },
+  "New.ModP.Family.SubtractInfo": {
+    "sha": "8dc2bbc305128074e813910e62bd4089ee55b321",
+    "lines": 187,
+    "deps": [
+      "New.ModP.Family.Order"
+    ]
+  },
+  "New.Model.Adelic.Degree.SlopeInequality": {
+    "sha": "0146037b5fe51351c84eeefef6e9c36d11175cd8",
+    "lines": 454,
+    "deps": [
+      "New.Model.Adelic.Defs"
+    ]
+  },
+  "New.Model.Gaussian.Profile.Copies": {
+    "sha": "b915fd3e81d9ad9dcf56780f2ede09c052688762",
+    "lines": 489,
+    "deps": [
+      "New.Model.Gaussian.Profile.Basic"
+    ]
+  },
+  "New.Foundations.Filtration.QuotientVolume": {
+    "sha": "b881a6e26148c69cd3d6b3e03fdaf6811d3718e8",
+    "lines": 185,
+    "deps": [
+      "Mathlib",
+      "Lib.Probability.Independent",
+      "Lib.Probability.SampleSpace",
+      "New.Foundations.RankModule.Continuity",
+      "Lib.ValuedLattice.RealFiltration.LimitLattice",
+      "New.Foundations.Filtration.FiltrationPairing"
+    ]
+  },
+  "New.Model.Adelic.Pencil.Capacity": {
+    "sha": "f867a7dc02e044ed7b976bf6d3987c235ea721b8",
+    "lines": 506,
+    "deps": [
+      "Lib.NumberField.House.Bounds",
+      "Lib.PowerSeries.Majorant",
+      "New.Model.Adelic.LocalPairing",
+      "New.Foundations.Sections.HarderNarasimhan"
+    ]
+  },
+  "New.Model.Gaussian.Model.OfLogVolume": {
+    "sha": "29738a1c9276df4f76e6efa64536b76b3783807f",
+    "lines": 258,
+    "deps": [
+      "New.Foundations.RankModule.Subquotient",
+      "New.Model.Gaussian.Model.Laws",
+      "New.Model.Gaussian.Model.Steps"
+    ]
+  },
+  "New.Model.Gaussian.ProductFormula.InvariantMean": {
+    "sha": "3aee84be22aa585c272a8729a32e1ea34704a9c0",
+    "lines": 165,
+    "deps": [
+      "New.Model.Gaussian.ProductFormula.Rank",
+      "New.Model.Gaussian.ProductFormula.MeanSlope"
+    ]
+  },
+  "Lib.NumberField.House.RowNorm": {
+    "sha": "48a4014d37d72f9a8c173cbbbffc8279b2239332",
+    "lines": 70,
+    "deps": [
+      "Lib.AsymptoticSpectrum.Tensor.Mass",
+      "Lib.NumberField.House.Bounds"
+    ]
+  },
+  "New.Model.Adelic.Lattices.Defs": {
+    "sha": "4cce0e493af1e9004fef92f9004345e356a9a402",
+    "lines": 130,
+    "deps": [
+      "Lib.NumberField.Prime.Weight",
+      "New.Foundations.Place.Pairing",
+      "New.Model.Gaussian.Model.Laws"
+    ]
+  },
+  "New.Model.Gaussian.Model.Laws": {
+    "sha": "98e711b8126f35c1206b8853d40699d58b3f2da3",
+    "lines": 86,
+    "deps": [
+      "New.Model.Gaussian.Model.Basic",
+      "New.Model.Gaussian.Model.ConditionalProjection",
+      "Lib.CatZero.Opposite",
+      "Lib.CatZero.FiniteSum",
+      "New.Foundations.Filtration.Split"
+    ]
+  },
+  "New.Foundations.RankModule.Hom": {
+    "sha": "a493d074ea4a560c7bded9b408dd62a123510fc1",
+    "lines": 216,
+    "deps": [
+      "New.Foundations.RankModule.Products",
+      "Lib.LinearAlgebra.Denominator.FractionField"
+    ]
+  },
+  "Lib.CatZero.Projection": {
+    "sha": "0454564a8b1bf2b8208bc0c303b40a0047b895cb",
+    "lines": 78,
+    "deps": [
+      "Lib.CatZero.Basic"
+    ]
+  },
+  "Lib.ValuedLattice.RealFiltration.Basic": {
+    "sha": "96c100ecf6ac1d0ad2d70e86bc916f939a9bce0b",
+    "lines": 613,
+    "deps": [
+      "Lib.ValuedLattice.Basic"
+    ]
+  },
+  "New.WittVanishing.JetDuality.WittAction.Translation": {
+    "sha": "560b19de82cee82281288a9f21efc8e30f228d9f",
+    "lines": 334,
+    "deps": [
+      "Lib.WittJet.Teichmuller",
+      "New.WittVanishing.JetDuality.DistributionModel",
+      "New.ModP.SpectralMeasure.Orbit.LinearTorus"
+    ]
+  },
+  "Lib.Polynomial.BinomialModP": {
+    "sha": "3a53836b41347293607a90d0e66975ed2cb8b873",
+    "lines": 28,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "New.WittVanishing.JetDuality.Moments": {
+    "sha": "6834e547f4845829e8fa7bd02eaa883f0c5baa01",
+    "lines": 172,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.LinearAlgebra.OrderedProduct": {
+    "sha": "939340997b451654e2f3c50638c7f0cba5bf3d81",
+    "lines": 44,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "New.WittVanishing.JetDuality.Margins": {
+    "sha": "f68877a6a27969b5b1a581c8306c40b7e20f1d16",
+    "lines": 205,
+    "deps": [
+      "New.Foundations.Filtration.Events",
+      "New.WittVanishing.JetDuality.Defs"
+    ]
+  },
+  "New.Foundations.RankModule.Levels": {
+    "sha": "f9ce4cfe02bf5765bab6c278612df46917505e83",
+    "lines": 207,
+    "deps": [
+      "New.Foundations.RankModule.Filtration",
+      "New.Foundations.Filtration.Split"
+    ]
+  },
+  "New.ModP.SpectralMeasure.Orbit.Splitting": {
+    "sha": "f0ed314d462f59dc7142764db152a4d312ab9ffc",
+    "lines": 381,
+    "deps": [
+      "New.Foundations.Filtration.Split",
+      "New.ModP.ParabolicBundle.HNFiltration.FullContact",
+      "Lib.Polynomial.ProjectiveLine.StandardNodes",
+      "New.ModP.Plane.Superadditivity"
+    ]
+  },
+  "Lib.WittVector.UniversalProperty": {
+    "sha": "7cfa8c9f7cd57e7a6ee4541a051a31e4bbfb2bb7",
+    "lines": 120,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "New.ModP.SpectralMeasure.Orbit.Diagonal": {
+    "sha": "7e0a9e851ded0b14f454ca927f9a595398e0ee59",
+    "lines": 179,
+    "deps": [
+      "New.ModP.SpectralMeasure.Orbit.Lines"
+    ]
+  },
+  "New.ModP.DigitProfile.Window": {
+    "sha": "6fcdf5edd205cefbe6d7beafc891ccba02bc612a",
+    "lines": 365,
+    "deps": [
+      "New.ModP.DigitProfile.Basic"
+    ]
+  },
+  "New.ModP.SpectralMeasure.Vector": {
+    "sha": "0e83a834f85bd7c29968602b7964270ec1857f6b",
+    "lines": 206,
+    "deps": [
+      "New.ModP.SpectralMeasure.Laws",
+      "Lib.Polynomial.ProjectiveLine.JetFamily",
+      "Lib.Probability.Shear"
+    ]
+  },
+  "New.WittVanishing.DigitHeight.FarPencilLaw": {
+    "sha": "7d31415e8e9de01e5af500ccdbc95c6aedcdebe1",
+    "lines": 208,
+    "deps": [
+      "New.WittVanishing.DigitHeight.DivisorPairing",
+      "New.Model.Adelic.Pencil.Law"
+    ]
+  },
+  "New.Lift.FullNorm.Interpolation": {
+    "sha": "e4546d62c06ac1de35f5e41d6f9311594976ffa3",
+    "lines": 198,
+    "deps": [
+      "New.Lift.FullNorm.Rules"
+    ]
+  },
+  "Lib.Polynomial.Multivariate.TaylorMatrix": {
+    "sha": "58ecf393c3edb2002dd5bc1ad07ab82bc7ba0051",
+    "lines": 86,
+    "deps": [
+      "Lib.LinearAlgebra.Determinant.Pivoting",
+      "Lib.Polynomial.Multivariate.Taylor"
+    ]
+  },
+  "Definitions.Variety.RationalFunction": {
+    "sha": "44ab6935470af34825f71ea274473c7487dcff10",
+    "lines": 49,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "New.Lift.Residue.OneDigit": {
+    "sha": "6a9693fa489eadb946bbcd5022abd25f6e049d71",
+    "lines": 555,
+    "deps": [
+      "Lib.Growth.Magnitudes",
+      "New.Lift.Pencil.CheapestLifts",
+      "New.Lift.Pencil.Pairs",
+      "New.Lift.Residue.Supermodular"
+    ]
+  },
+  "Lib.Topology.Ultralimit": {
+    "sha": "94f164b1ad8da156feb969eb232f04364b46c8ef",
+    "lines": 23,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "New.ModP.Family.Basic": {
+    "sha": "33a91df688883215837e0b4f386784b18166e8ff",
+    "lines": 541,
+    "deps": [
+      "Lib.CatZero.Embedding",
+      "New.ModP.Family.OppositeInfo"
+    ]
+  },
+  "New.ModP.ParabolicBundle.HNFiltration.FullContact": {
+    "sha": "db949ff697e194b0368a953a3c2c6f9861375046",
+    "lines": 209,
+    "deps": [
+      "New.ModP.ParabolicBundle.HNFiltration.Frobenius"
+    ]
+  },
+  "New.ModP.Family.EntropyCone": {
+    "sha": "ebe5c35bab51e770e0e4e283c4f7cb8e1e77059f",
+    "lines": 306,
+    "deps": [
+      "New.Model.Gaussian.Model.ConditionalProjection",
+      "Lib.CatZero.FiniteSum"
+    ]
+  },
+  "New.ModP.Plane.Superadditivity": {
+    "sha": "64b63f9c99978f5d748c4e9b274885a9c00cc7b9",
+    "lines": 443,
+    "deps": [
+      "New.ModP.Plane.Inequality",
+      "Lib.Polynomial.ProjectiveLine.PrimeFieldPoint"
+    ]
+  },
+  "New.Model.Adelic.Reduction": {
+    "sha": "cc70c5afb7e63ad1251ed31181dbacd126f49fee",
+    "lines": 108,
+    "deps": [
+      "Lib.Field.MonicRoots",
+      "Lib.NumberField.Prime.Large",
+      "New.Model.Adelic.Defs"
+    ]
+  },
+  "New.ModP.ParabolicBundle.HNFiltration.Frobenius": {
+    "sha": "1e8cc60292b2723f0d7a4cb2e0d52d99543e72cf",
+    "lines": 352,
+    "deps": [
+      "Lib.Field.PrimeFieldClosure",
+      "New.ModP.ParabolicBundle.HNFiltration.Basic"
+    ]
+  },
+  "New.ModP.ParabolicBundle.HNFiltration.Basic": {
+    "sha": "5d928805f3ec2ac5f0e7046cea734053bb286289",
+    "lines": 680,
+    "deps": [
+      "Lib.CatZero.Basic",
+      "New.ModP.ParabolicBundle.ParabolicDegree"
+    ]
+  },
+  "New.Model.Gaussian.Profile.Basic": {
+    "sha": "4c7e7eaa634b7f19aeed531db268aec4746541e7",
+    "lines": 268,
+    "deps": [
+      "Lib.Combinatorics.CardBound",
+      "Lib.Combinatorics.Setoid",
+      "Lib.Probability.Independent"
+    ]
+  },
+  "New.Foundations.Filtration.FiltrationPairing": {
+    "sha": "2e5808483c4507cc50483df6fed788901572bc9e",
+    "lines": 242,
+    "deps": [
+      "New.Foundations.Filtration.BusemannPairing",
+      "Lib.ValuedLattice.RealFiltration.LimitMap"
+    ]
+  },
+  "Lib.PowerSeries.Majorant": {
+    "sha": "db55fcf1b6db59504cd6a6f9255565b1ea2c5a97",
+    "lines": 154,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "New.Foundations.Sections.HarderNarasimhan": {
+    "sha": "462deb2e49b711c7c19a665c742f24a06b53c9d2",
+    "lines": 417,
+    "deps": [
+      "Lib.CatZero.Gradient",
+      "New.Foundations.Sections.LocalDegree"
+    ]
+  },
+  "New.Foundations.RankModule.Subquotient": {
+    "sha": "13b9cdc3e51dd3730e02055f11cdd00aa7b7d130",
+    "lines": 210,
+    "deps": [
+      "New.Foundations.RankModule.Filtration"
+    ]
+  },
+  "New.Model.Gaussian.Model.Steps": {
+    "sha": "2d5c28acd43e4be4d0356815d0f36256b924ef21",
+    "lines": 370,
+    "deps": [
+      "New.Foundations.Place.GenericFibre",
+      "New.Model.Gaussian.LogVolume.Realization"
+    ]
+  },
+  "New.Model.Gaussian.ProductFormula.Rank": {
+    "sha": "6d5c83fd1947edc9235741d1e5f2580268db43dd",
+    "lines": 468,
+    "deps": [
+      "New.Model.Gaussian.Rank.Existence",
+      "New.Model.Gaussian.ProductFormula.Defs",
+      "New.Model.Gaussian.ProductFormula.LocalFunctional"
+    ]
+  },
+  "New.Model.Gaussian.ProductFormula.MeanSlope": {
+    "sha": "d4d81f13cd8f153b0bbfe21477112a82df278aa1",
+    "lines": 145,
+    "deps": [
+      "New.Model.Gaussian.ProductFormula.Defs",
+      "New.Model.Gaussian.Rank.Tails",
+      "Lib.Analysis.RealVariable.FilterMean"
+    ]
+  },
+  "Lib.AsymptoticSpectrum.Tensor.Mass": {
+    "sha": "21cff2b37c7b94d5fd3d1ea7a60c296a3e956d2c",
+    "lines": 98,
+    "deps": [
+      "Lib.AsymptoticSpectrum.Tensor.Scalars",
+      "Lib.AsymptoticSpectrum.Tensor.Classes"
+    ]
+  },
+  "Lib.NumberField.Prime.Weight": {
+    "sha": "f0778e0078afd4f52b25c19a9f8432e0dd1b8c74",
+    "lines": 102,
+    "deps": [
+      "Lib.NumberField.Order"
+    ]
+  },
+  "New.Foundations.Place.Pairing": {
+    "sha": "a8c1e6e6702cdf6beac4515db7f42cd6152d02f8",
+    "lines": 411,
+    "deps": [
+      "New.Foundations.Filtration.FiltrationPairing",
+      "New.Foundations.Place.Reduction"
+    ]
+  },
+  "New.Model.Gaussian.Model.Basic": {
+    "sha": "8626bcd9710c0331fe5468460d2495abb0677f95",
+    "lines": 101,
+    "deps": [
+      "New.Model.Gaussian.Profile.Copies",
+      "New.Foundations.RankModule.GeneratedHom"
+    ]
+  },
+  "New.Foundations.Filtration.Split": {
+    "sha": "4da7fb2b5b77da9f83f7b2fbaf39c1573037af52",
+    "lines": 170,
+    "deps": [
+      "Lib.ValuedLattice.RealFiltration.Map",
+      "Lib.CatZero.Flat",
+      "Lib.CatZero.Opposite"
+    ]
+  },
+  "New.Foundations.RankModule.Products": {
+    "sha": "213eadebae8d47ff4fef5d6345eba38df050806f",
+    "lines": 153,
+    "deps": [
+      "New.Foundations.RankModule.Operations"
+    ]
+  },
+  "Lib.LinearAlgebra.Denominator.FractionField": {
+    "sha": "ba1c8ca72a2519bee13adc0c9507b4a3a78ccce5",
+    "lines": 38,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.ValuedLattice.Basic": {
+    "sha": "8ecf67febe31013f813dbf6b509b4fca6a3a69f7",
+    "lines": 510,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "New.ModP.SpectralMeasure.Orbit.LinearTorus": {
+    "sha": "a2032def337828f8d19c4d30ec5800edb02c98df",
+    "lines": 154,
+    "deps": [
+      "New.Foundations.RankModule.Levels",
+      "New.ModP.SpectralMeasure.Orbit.Splitting"
+    ]
+  },
+  "New.Foundations.Filtration.Events": {
+    "sha": "480b17ca94a1dd1288e6d749bf7cd28020cb0c76",
+    "lines": 159,
+    "deps": [
+      "New.Foundations.Filtration.Split"
+    ]
+  },
+  "New.WittVanishing.JetDuality.Defs": {
+    "sha": "ff5f24c1a03a4af8bb4581d0200cf584aec14d65",
+    "lines": 353,
+    "deps": [
+      "Lib.Field.PrimeFieldClosure",
+      "New.WittVanishing.JetDuality.Block",
+      "New.Foundations.Filtration.Events"
+    ]
+  },
+  "New.ModP.SpectralMeasure.Orbit.Lines": {
+    "sha": "df1dcc0b2f661bf5eb78f4d7fea551e698eeee42",
+    "lines": 249,
+    "deps": [
+      "New.ModP.SpectralMeasure.Orbit.Subspaces"
+    ]
+  },
+  "New.ModP.DigitProfile.Basic": {
+    "sha": "de49a0f528ae3d9fa03ac4c19473018b2abc62a1",
+    "lines": 211,
+    "deps": [
+      "Lib.Analysis.Integral.Profile"
+    ]
+  },
+  "New.ModP.SpectralMeasure.Laws": {
+    "sha": "1685cddcb6af7be048cf78162816147749bc1d7a",
+    "lines": 232,
+    "deps": [
+      "New.ModP.SpectralMeasure.Defs",
+      "New.ModP.Saturation.PencilFibre"
+    ]
+  },
+  "Lib.Polynomial.ProjectiveLine.JetFamily": {
+    "sha": "a2b898700a6e4c5b7546cb03be4a2b82e49bc25f",
+    "lines": 204,
+    "deps": [
+      "Lib.Polynomial.ProjectiveLine.JetMatrix"
+    ]
+  },
+  "New.Model.Adelic.Pencil.Law": {
+    "sha": "5e47df2ef758083173003743e866403ea0376677",
+    "lines": 432,
+    "deps": [
+      "New.Model.Adelic.Pencil.Capacity",
+      "New.Model.Adelic.Pencil.FarPoint"
+    ]
+  },
+  "New.Lift.Pencil.CheapestLifts": {
+    "sha": "c2154cc35459b645a700c57048298920ba9e7590",
+    "lines": 313,
+    "deps": [
+      "New.Lift.Pencil.Conditions",
+      "New.Lift.DigitPoint.ParabolicDegree",
+      "New.Lift.Height.Lipschitz"
+    ]
+  },
+  "New.Lift.Pencil.Pairs": {
+    "sha": "65a74ee104906d330bb08ae7adb34403f803c31c",
+    "lines": 82,
+    "deps": [
+      "New.Lift.Pencil.Profiles"
+    ]
+  },
+  "New.Lift.Residue.Supermodular": {
+    "sha": "4c99e88b87d444897b81d45577039c2e79a91a8f",
+    "lines": 262,
+    "deps": [
+      "New.Lift.FiltrationCone.LocalPairing",
+      "New.Lift.Residue.BoxPair"
+    ]
+  },
+  "New.ModP.Family.OppositeInfo": {
+    "sha": "5ceda294984c68ebac9904e726e14ab219c070f5",
+    "lines": 175,
+    "deps": [
+      "New.ModP.Family.Info"
+    ]
+  },
+  "New.ModP.Plane.Inequality": {
+    "sha": "c2fab58601e62421c4f5b5c52c43ffed0f7a4413",
+    "lines": 776,
+    "deps": [
+      "New.ModP.ParabolicBundle.HNFiltration.Frobenius",
+      "New.ModP.Plane.Polynomials"
+    ]
+  },
+  "Lib.Polynomial.ProjectiveLine.PrimeFieldPoint": {
+    "sha": "89d0b5282981cf75659d2ec53737238dbfad77a8",
+    "lines": 41,
+    "deps": [
+      "Lib.Field.PrimeFieldClosure"
+    ]
+  },
+  "Lib.Field.MonicRoots": {
+    "sha": "0124dd0a5b36015ca8cfd563ee1cfda417f82814",
+    "lines": 83,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.NumberField.Prime.Large": {
+    "sha": "1321a6e8833c736510b1b132b788fea0b3227727",
+    "lines": 162,
+    "deps": [
+      "Lib.Field.Embedding",
+      "Lib.NumberField.Prime.PadicPoint",
+      "Lib.NumberField.Prime.Weight",
+      "Lib.Polynomial.Divisibility.FractionField",
+      "Lib.Polynomial.Roots.Hensel",
+      "Lib.Valuation.Congruence"
+    ]
+  },
+  "New.ModP.ParabolicBundle.ParabolicDegree": {
+    "sha": "662b098b4bc9b655c7d454a5fbf9a1581fbb2269",
+    "lines": 157,
+    "deps": [
+      "Lib.CatZero.Gradient",
+      "New.ModP.ParabolicBundle.LocalParabolicDegree",
+      "New.ModP.ParabolicBundle.Degree",
+      "New.Foundations.Sections.HarderNarasimhan"
+    ]
+  },
+  "Lib.Combinatorics.Setoid": {
+    "sha": "a4097826d82028e387f6abe0662a478f38e51949",
+    "lines": 35,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "New.Foundations.Filtration.BusemannPairing": {
+    "sha": "065b2a1c06fd32f92652800b390e965ed7c14b8e",
+    "lines": 311,
+    "deps": [
+      "Lib.CatZero.Basic",
+      "Lib.CatZero.Ultralimit"
+    ]
+  },
+  "New.Foundations.Sections.LocalDegree": {
+    "sha": "b09ae91743c60442c22a83e988f2caeb720cf3a8",
+    "lines": 309,
+    "deps": [
+      "New.Foundations.Filtration.FiltrationPairing",
+      "New.Foundations.Sections.JetFiltration",
+      "New.Foundations.Sections.BundleFiltration"
+    ]
+  },
+  "New.Foundations.Place.GenericFibre": {
+    "sha": "f1a637d74a618dc8d7641598ce17ca834aa1ff64",
+    "lines": 161,
+    "deps": [
+      "New.Foundations.Place.Ray",
+      "New.Foundations.RankModule.Filtration"
+    ]
+  },
+  "New.Model.Gaussian.LogVolume.Realization": {
+    "sha": "f186cda5c2c209c678fe6e7447acf94ae2914d17",
+    "lines": 255,
+    "deps": [
+      "New.Model.Gaussian.LogVolume.Convexity",
+      "New.Model.Gaussian.LogVolume.Basic",
+      "New.Foundations.Place.Basic"
+    ]
+  },
+  "New.Model.Gaussian.Rank.Existence": {
+    "sha": "a7fe8e5af7de5c0dde8d286b046c689c3ae77fdc",
+    "lines": 316,
+    "deps": [
+      "Lib.Topology.Ultralimit",
+      "New.Model.Gaussian.Rank.Defs",
+      "New.Model.Gaussian.Rank.MatrixLayout"
+    ]
+  },
+  "New.Model.Gaussian.ProductFormula.Defs": {
+    "sha": "5b32c58bee5c97ecec9c953f9e45709da1e20d76",
+    "lines": 157,
+    "deps": [
+      "Lib.NumberField.House.RowNorm",
+      "Lib.NumberField.Prime.Weight",
+      "New.Model.Gaussian.Rank.DilationSlope"
+    ]
+  },
+  "New.Model.Gaussian.ProductFormula.LocalFunctional": {
+    "sha": "1fc4a45ff604869b430056bf728b5c4a99329f9c",
+    "lines": 302,
+    "deps": [
+      "Lib.Valuation.AbsoluteValue.Real",
+      "New.Model.Gaussian.Spreading.Main",
+      "New.Model.Gaussian.Spreading.Triangle",
+      "Lib.NumberField.House.Bounds",
+      "Lib.NumberField.Place.Basic",
+      "Lib.NumberField.Prime.Weight"
+    ]
+  },
+  "New.Model.Gaussian.Rank.Tails": {
+    "sha": "d30dc214dd6f7719315b335e2d10f08fac7a7f91",
+    "lines": 166,
+    "deps": [
+      "New.Model.Gaussian.Rank.DilationSlope"
+    ]
+  },
+  "Lib.Analysis.RealVariable.FilterMean": {
+    "sha": "53081d870e96d96f45a1e18ec561af1d6cb7fcd2",
+    "lines": 154,
+    "deps": [
+      "Lib.Analysis.Normed.MarkovKakutani"
+    ]
+  },
+  "Lib.AsymptoticSpectrum.Tensor.Scalars": {
+    "sha": "1ea711c611ce3aba92fb901e3365e8cac1e27a59",
+    "lines": 68,
+    "deps": [
+      "Lib.NumberField.House.Bounds",
+      "Lib.Valuation.AbsoluteValue.Basic"
+    ]
+  },
+  "Lib.AsymptoticSpectrum.Tensor.Classes": {
+    "sha": "fcf551590deb603899a19b22ca08b747eb639611",
+    "lines": 380,
+    "deps": [
+      "Lib.AsymptoticSpectrum.Tensor.Image"
+    ]
+  },
+  "New.Foundations.Place.Reduction": {
+    "sha": "52d0236bdfd28d5ec0933afeed08416ef0c2c2bb",
+    "lines": 334,
+    "deps": [
+      "Lib.ValuedLattice.RealFiltration.Rescale",
+      "New.Foundations.Place.IntegralStructure",
+      "New.Foundations.RankModule.Subquotient"
+    ]
+  },
+  "New.Foundations.RankModule.GeneratedHom": {
+    "sha": "82036402495e9b7d924c22ae77241bb8f6d1baf8",
+    "lines": 75,
+    "deps": [
+      "New.Foundations.RankModule.Completion",
+      "New.Foundations.RankModule.Filtration"
+    ]
+  },
+  "Lib.CatZero.Flat": {
+    "sha": "57fc22fc1c8debb1fc639f695bf076ef64d36cdf",
+    "lines": 118,
+    "deps": [
+      "Lib.CatZero.Associativity"
+    ]
+  },
+  "New.Foundations.RankModule.Operations": {
+    "sha": "9a61c9fa097d3efe2448bccc6dd4799f259ef55c",
+    "lines": 319,
+    "deps": [
+      "New.Foundations.RankModule.Defs"
+    ]
+  },
+  "New.ModP.SpectralMeasure.Orbit.Subspaces": {
+    "sha": "92f9cc5725485375e51219751e33a9e5593f51e6",
+    "lines": 465,
+    "deps": [
+      "New.ModP.SpectralMeasure.Orbit.Characters",
+      "New.ModP.SpectralMeasure.Orbit.Splitting"
+    ]
+  },
+  "New.ModP.SpectralMeasure.Defs": {
+    "sha": "a188054f34280da56e04f2cbfc0858399f4a4c39",
+    "lines": 309,
+    "deps": [
+      "New.ModP.DigitProfile.Basic",
+      "New.ModP.Family.Steps",
+      "New.ModP.Saturation.Least",
+      "New.ModP.SpectralMeasure.ResidueReduction"
+    ]
+  },
+  "New.ModP.Saturation.PencilFibre": {
+    "sha": "5535232e4bca78b8a9e83700b3a97c9ddf0ee4a5",
+    "lines": 240,
+    "deps": [
+      "New.ModP.Saturation.Least"
+    ]
+  },
+  "New.Lift.Pencil.Conditions": {
+    "sha": "0164fee37e2baff92403754a258fa7c412e7ee7f",
+    "lines": 186,
+    "deps": [
+      "New.Lift.Pencil.Reduction"
+    ]
+  },
+  "New.Lift.DigitPoint.ParabolicDegree": {
+    "sha": "1bef72fd8412b3ef633d58d91629e6caba88a1a1",
+    "lines": 280,
+    "deps": [
+      "New.ModP.SpectralMeasure.OsculatingCurve",
+      "New.ModP.Saturation.HNFamily",
+      "New.Lift.DigitPoint.Basic"
+    ]
+  },
+  "New.Lift.Pencil.Profiles": {
+    "sha": "9433d6c9b22f36fe5eacce16ffdc06257aee1567",
+    "lines": 227,
+    "deps": [
+      "New.Lift.DigitPoint.ParabolicDegree",
+      "New.ModP.DigitProfile.Window"
+    ]
+  },
+  "New.Lift.Residue.BoxPair": {
+    "sha": "30f5b6ac2d9f5a39088bbdc9fb7f6a951aad8f13",
+    "lines": 186,
+    "deps": [
+      "New.Lift.DigitPoint.Frobenius",
+      "New.Lift.DigitPoint.SmallIntegers"
+    ]
+  },
+  "New.ModP.Family.Info": {
+    "sha": "1c9b553c76328b5d44fcf5e8ab1df428e37824e5",
+    "lines": 215,
+    "deps": [
+      "New.ModP.Family.EntropyCone",
+      "Lib.Entropy.Basic"
+    ]
+  },
+  "New.ModP.Plane.Polynomials": {
+    "sha": "74c8b42e18cba41189db83339c5ece34f85966c7",
+    "lines": 359,
+    "deps": [
+      "Lib.Polynomial.ProjectiveLine.JetMatrix"
+    ]
+  },
+  "Lib.NumberField.Prime.PadicPoint": {
+    "sha": "e754a1f0dd670dbc8ff8d0032eadf8fe73761c2a",
+    "lines": 155,
+    "deps": [
+      "Lib.Field.PrimeFieldClosure",
+      "Lib.NumberField.Prime.CoprimeIntegers",
+      "Lib.WittJet.Teichmuller"
+    ]
+  },
+  "New.ModP.ParabolicBundle.LocalParabolicDegree": {
+    "sha": "292768f4933f4fb97e49102fb287ad392f321a61",
+    "lines": 165,
+    "deps": [
+      "New.ModP.ParabolicBundle.LimitBundleFiltration",
+      "New.Foundations.Sections.LocalDegree"
+    ]
+  },
+  "New.ModP.ParabolicBundle.Degree": {
+    "sha": "8a067b53c40d1eb7d34d0929033bc8434ad2827b",
+    "lines": 133,
+    "deps": [
+      "New.ModP.ParabolicBundle.LimitBundleFiltration"
+    ]
+  },
+  "New.Foundations.Sections.JetFiltration": {
+    "sha": "6ce3f9c1b1b2e4da8e27b5b9efb6b92652413df5",
+    "lines": 169,
+    "deps": [
+      "New.Foundations.Sections.Parabolic"
+    ]
+  },
+  "New.Foundations.Sections.BundleFiltration": {
+    "sha": "c693c00e743b2996dc449ca6e33ea61aa9a778ce",
+    "lines": 204,
+    "deps": [
+      "Lib.ValuedLattice.RealFiltration.Rescale",
+      "New.Foundations.Sections.Parabolic",
+      "New.Foundations.Sections.Subbundle",
+      "New.Foundations.Filtration.Split"
+    ]
+  },
+  "New.Foundations.Place.Ray": {
+    "sha": "3de3c185e5655d8309090021491f4d93d52dcf5c",
+    "lines": 251,
+    "deps": [
+      "New.Foundations.Place.Basic"
+    ]
+  },
+  "New.Model.Gaussian.LogVolume.Convexity": {
+    "sha": "c241cd9817b924a765decb2b0a525834d26ebe74",
+    "lines": 90,
+    "deps": [
+      "Lib.Convex.Bounded",
+      "Lib.ValuedLattice.Basic"
+    ]
+  },
+  "New.Model.Gaussian.LogVolume.Basic": {
+    "sha": "b4f36ec1516778a63456fb5d715861821072fe62",
+    "lines": 159,
+    "deps": [
+      "Lib.Convex.Bounded",
+      "Lib.LinearAlgebra.Denominator.FractionField",
+      "New.Foundations.RankModule.LogVolume",
+      "New.Model.Gaussian.Profile.Frame"
+    ]
+  },
+  "New.Foundations.Place.Basic": {
+    "sha": "603aef174b54ebc78575fbe33d729e160328a437",
+    "lines": 294,
+    "deps": [
+      "New.Foundations.RankModule.Continuity"
+    ]
+  },
+  "New.Model.Gaussian.Rank.Defs": {
+    "sha": "4b60428a96dbaf56ad95830219f01c56e90319be",
+    "lines": 194,
+    "deps": [
+      "New.Model.Gaussian.Profile.Frame",
+      "New.Model.Gaussian.LogVolume.Basic"
+    ]
+  },
+  "New.Model.Gaussian.Rank.MatrixLayout": {
+    "sha": "fa6882a96a61addc41e98b9a746bec699cfce5dd",
+    "lines": 596,
+    "deps": [
+      "New.Model.Gaussian.Rank.Edge",
+      "New.Model.Gaussian.Profile.Frame",
+      "New.Model.Geodesic.ValuedPoints.BaseChange"
+    ]
+  },
+  "New.Model.Gaussian.Rank.DilationSlope": {
+    "sha": "11b1e1b58c6c6b7328bee70aeb2b16911e2b3f55",
+    "lines": 172,
+    "deps": [
+      "New.Model.Gaussian.Rank.Defs"
+    ]
+  },
+  "New.Model.Gaussian.Spreading.Main": {
+    "sha": "61e98c755e2c8a773f28a3ad9cde197a70123b48",
+    "lines": 161,
+    "deps": [
+      "Lib.Analysis.Normed.MarkovKakutani",
+      "New.Model.Gaussian.Spreading.Contraction"
+    ]
+  },
+  "New.Model.Gaussian.Spreading.Triangle": {
+    "sha": "8367b93f56c04c88f4d039506baa43172cd8f4f4",
+    "lines": 270,
+    "deps": [
+      "New.Model.Gaussian.Rank.MatrixLayout",
+      "New.Model.Gaussian.Spreading.Basic"
+    ]
+  },
+  "Lib.AsymptoticSpectrum.Tensor.Image": {
+    "sha": "915a5f9e47bac6c9f73590c1f8dce437a9fb7212",
+    "lines": 390,
+    "deps": [
+      "Lib.Combinatorics.Setoid"
+    ]
+  },
+  "Lib.ValuedLattice.RealFiltration.Rescale": {
+    "sha": "a21b774dddb7daa36b63be30bf613ae21a460564",
+    "lines": 73,
+    "deps": [
+      "Lib.ValuedLattice.RealFiltration.Inner"
+    ]
+  },
+  "New.Foundations.Place.IntegralStructure": {
+    "sha": "01852092d3d420edf1ebf0bbe476b5e9d9862cdf",
+    "lines": 225,
+    "deps": [
+      "New.Foundations.RankModule.Filtration",
+      "New.Foundations.Place.GenericFibre"
+    ]
+  },
+  "New.Foundations.RankModule.Completion": {
+    "sha": "3b692396920964ea70527d4279c1f853de86c09c",
+    "lines": 237,
+    "deps": [
+      "New.Foundations.RankModule.Continuity"
+    ]
+  },
+  "New.Foundations.RankModule.Defs": {
+    "sha": "70b076d382daf2beb87f9168267b663655f06569",
+    "lines": 142,
+    "deps": [
+      "New.Foundations.RankModule.Points"
+    ]
+  },
+  "New.ModP.SpectralMeasure.Orbit.Characters": {
+    "sha": "5b7b2e49c628a60be7b243d2637e3a99a8c52a62",
+    "lines": 171,
+    "deps": [
+      "New.Foundations.RankModule.Dimension",
+      "New.ModP.Family.Lattice",
+      "New.ModP.SpectralMeasure.Vector"
+    ]
+  },
+  "New.ModP.Family.Steps": {
+    "sha": "89d69eea9b563c2dd121d17fd53004693ef1931d",
+    "lines": 380,
+    "deps": [
+      "New.ModP.Family.Indicator",
+      "Lib.Analysis.RealVariable.Supergradient",
+      "Lib.ValuedLattice.Closure",
+      "Lib.ValuedLattice.RealFiltration.Basic"
+    ]
+  },
+  "New.ModP.Saturation.Least": {
+    "sha": "f3e610e7e78b552259c163c4084d1e211dca61f5",
+    "lines": 195,
+    "deps": [
+      "New.ModP.Saturation.Basic"
+    ]
+  },
+  "New.ModP.SpectralMeasure.ResidueReduction": {
+    "sha": "8ccfc65f33903f6db1ab19a181e3fd61048b6ad1",
+    "lines": 50,
+    "deps": [
+      "Lib.Probability.Independent"
+    ]
+  },
+  "New.Lift.Pencil.Reduction": {
+    "sha": "a91137b12cb8e545c25a9ae73b1a449f30139132",
+    "lines": 185,
+    "deps": [
+      "New.Lift.Pencil.DiscPairing",
+      "New.Lift.FiltrationCone.LocalPairing",
+      "New.Lift.FiltrationCone.Defs"
+    ]
+  },
+  "New.ModP.SpectralMeasure.OsculatingCurve": {
+    "sha": "378b1366e39632d3d6cd2a9eafffdce7f5b2276f",
+    "lines": 671,
+    "deps": [
+      "Lib.Polynomial.ProjectiveLine.JetFamily",
+      "Lib.WittJet.Teichmuller",
+      "New.ModP.SpectralMeasure.Orbit.Scalars",
+      "New.ModP.DigitProfile.Integral"
+    ]
+  },
+  "New.ModP.Saturation.HNFamily": {
+    "sha": "1865545bc12c119a3d7bbe7de9bce61073be94ce",
+    "lines": 145,
+    "deps": [
+      "New.ModP.Family.Lattice",
+      "New.ModP.CenteredPoint.Main"
+    ]
+  },
+  "New.Lift.DigitPoint.Basic": {
+    "sha": "3339aa88cb7aa4d8ab3950589ae515ca10b2e69f",
+    "lines": 328,
+    "deps": [
+      "New.Lift.DigitPoint.DigitFiltration"
+    ]
+  },
+  "New.Lift.DigitPoint.Frobenius": {
+    "sha": "dad69b40c12d40193af6be0f4e4c21f5275281da",
+    "lines": 111,
+    "deps": [
+      "Lib.LFunction.Artin.Frobenius",
+      "New.Lift.FiltrationCone.LocalPairing",
+      "New.Lift.DigitPoint.Periods",
+      "New.Lift.DigitPoint.Basic"
+    ]
+  },
+  "New.Lift.DigitPoint.SmallIntegers": {
+    "sha": "9624f661fce9792fd59a2c1cd0daf314727602c2",
+    "lines": 397,
+    "deps": [
+      "New.ModP.NearlyUniform.Defs",
+      "New.Lift.Pencil.Profiles",
+      "New.Lift.DigitPoint.Basic"
+    ]
+  },
+  "New.ModP.ParabolicBundle.LimitBundleFiltration": {
+    "sha": "2f4b47672c1dd35db2d0eaf509b22e2bb83b6825",
+    "lines": 220,
+    "deps": [
+      "Lib.CatZero.Embedding",
+      "Lib.ValuedLattice.RealFiltration.LimitMap",
+      "New.Foundations.Sections.BundleFiltration"
+    ]
+  },
+  "New.Foundations.Sections.Subbundle": {
+    "sha": "e8c50da92f210611d2a438d2bd07d3a8ff5f8a62",
+    "lines": 565,
+    "deps": [
+      "Lib.Analysis.TensorPowerTrick",
+      "Lib.Topology.Ultralimit",
+      "Lib.ValuedLattice.Closure",
+      "New.Foundations.RankModule.Completion",
+      "New.Foundations.Sections.Saturated"
+    ]
+  },
+  "Lib.Convex.Bounded": {
+    "sha": "5f67ecb352e3df7a90f1b7adc55e69d721698d35",
+    "lines": 69,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "New.Foundations.RankModule.LogVolume": {
+    "sha": "8d54f33153eded9dd7b4344127fa8a630fd841dd",
+    "lines": 382,
+    "deps": [
+      "Lib.LinearAlgebra.Rank.Sylvester",
+      "New.Foundations.RankModule.Completion"
+    ]
+  },
+  "New.Model.Gaussian.Profile.Frame": {
+    "sha": "bb248f78a2fed2f84512f28335d33e170cb40cb4",
+    "lines": 129,
+    "deps": [
+      "New.Model.Gaussian.Profile.Copies"
+    ]
+  },
+  "New.Model.Gaussian.Rank.Edge": {
+    "sha": "2bcaf9c033d7b0d94de9a9bbcfe1ae6b913c3a84",
+    "lines": 362,
+    "deps": [
+      "New.Model.Gaussian.Layout.Sums",
+      "Lib.Probability.SampleSpace"
+    ]
+  },
+  "New.Model.Geodesic.ValuedPoints.BaseChange": {
+    "sha": "9ecd4bc0a086ea5836f677f79d121a6131af0204",
+    "lines": 122,
+    "deps": [
+      "New.Model.Geodesic.Compactness",
+      "Lib.AsymptoticSpectrum.Tensor.RealPowers"
+    ]
+  },
+  "New.Model.Gaussian.Spreading.Contraction": {
+    "sha": "b3f6f28d01ac161be1e2eac2f8823643a4f141f3",
+    "lines": 114,
+    "deps": [
+      "New.Model.Gaussian.Spreading.CutTightSet",
+      "Lib.Topology.CompactMinimal"
+    ]
+  },
+  "New.Model.Gaussian.Spreading.Basic": {
+    "sha": "fdb4dd139e875f84199ca456b64d9d08d3ae12d7",
+    "lines": 163,
+    "deps": [
+      "New.Model.Geodesic.Main",
+      "New.Model.Gaussian.Layout.Sums"
+    ]
+  },
+  "New.Foundations.RankModule.Points": {
+    "sha": "448db7abb501f35e34049f32a81e04b009414784",
+    "lines": 398,
+    "deps": [
+      "New.Foundations.RankModule.Premodule"
+    ]
+  },
+  "New.ModP.Family.Indicator": {
+    "sha": "fbf6e1f0ae6498623dbf2b08eaf72a3aa5746e38",
+    "lines": 365,
+    "deps": [
+      "New.ModP.Family.Lattice",
+      "Lib.ValuedLattice.Basic"
+    ]
+  },
+  "Lib.Analysis.RealVariable.Supergradient": {
+    "sha": "b494b702fedd09f6a0bf1ae6166dd0a4a27b591f",
+    "lines": 49,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.ValuedLattice.Closure": {
+    "sha": "1f81a2f9d9bc9a0010b3d47d6780f5ebeffe0dc4",
+    "lines": 90,
+    "deps": [
+      "Lib.ValuedLattice.Basic"
+    ]
+  },
+  "New.ModP.Saturation.Basic": {
+    "sha": "367bc6d6fb0d36b5ea0bb9b4643395a128ef0f72",
+    "lines": 371,
+    "deps": [
+      "New.ModP.Saturation.HNFamily",
+      "New.ModP.Family.Lattice",
+      "New.ModP.ParabolicBundle.HNFiltration.Basic",
+      "New.ModP.Plane.Superadditivity"
+    ]
+  },
+  "New.Lift.Pencil.DiscPairing": {
+    "sha": "b34f1e49662caf73ccd7c0ed20f8ec9929f4eca1",
+    "lines": 175,
+    "deps": [
+      "New.Lift.Pencil.JetCongruence",
+      "New.ModP.ParabolicBundle.Reduction",
+      "New.Model.Adelic.Reduction"
+    ]
+  },
+  "New.Lift.DigitPoint.DigitFiltration": {
+    "sha": "0d5a6773cb237ba3df5373936551a6faa8835de9",
+    "lines": 831,
+    "deps": [
+      "New.ModP.SpectralMeasure.Main",
+      "New.ModP.SpectralMeasure.OsculatingCurve",
+      "New.ModP.DigitProfile.DigitWeight",
+      "New.ModP.NearlyUniform.Extension",
+      "New.Lift.FiltrationCone.CenteredPoints"
+    ]
+  },
+  "Lib.LFunction.Artin.Frobenius": {
+    "sha": "c6f67aa08098cb6d3e106d07b611043d71f2232c",
+    "lines": 214,
+    "deps": [
+      "Lib.LFunction.Dedekind.Zeros",
+      "Lib.LFunction.PrimeError",
+      "Lib.NumberField.Discriminant.Bounds",
+      "Lib.NumberField.Galois.Inertia"
+    ]
+  },
+  "New.Lift.DigitPoint.Periods": {
+    "sha": "75fe1ea896d0f11f39a810309c514e13944d7f9e",
+    "lines": 285,
+    "deps": [
+      "New.Lift.DigitPoint.Sheets"
+    ]
+  },
+  "New.ModP.NearlyUniform.Defs": {
+    "sha": "348d9036229bff39a3e7209d22039b817f507e66",
+    "lines": 152,
+    "deps": [
+      "New.ModP.NearlyUniform.Extension"
+    ]
+  },
+  "Lib.LinearAlgebra.Rank.Sylvester": {
+    "sha": "8d6e81856c56062a1a7e40b1bfd53fa7b83271b3",
+    "lines": 192,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "New.Model.Gaussian.Layout.Sums": {
+    "sha": "5d6568a4cf4ef7cb2c3e52f5770e2bc1cf5594af",
+    "lines": 197,
+    "deps": [
+      "New.Model.Gaussian.Layout.RateAdditivity"
+    ]
+  },
+  "New.Model.Geodesic.Compactness": {
+    "sha": "123a08c52011c40e02f97c1735fdc6133cda104b",
+    "lines": 82,
+    "deps": [
+      "New.Seed.Tensor.Duality"
+    ]
+  },
+  "Lib.AsymptoticSpectrum.Tensor.RealPowers": {
+    "sha": "dcb1cb7392969ca0bf6f03abdb199c3ce5272217",
+    "lines": 79,
+    "deps": [
+      "Lib.AsymptoticSpectrum.Tensor.Scalars",
+      "Lib.Valuation.Gauss.Norm"
+    ]
+  },
+  "New.Model.Gaussian.Spreading.CutTightSet": {
+    "sha": "dcd123fb39de2bb5b298ca5d63ada87244527cea",
+    "lines": 347,
+    "deps": [
+      "New.Model.Gaussian.Spreading.TightSets"
+    ]
+  },
+  "Lib.Topology.CompactMinimal": {
+    "sha": "b5aa0643901eafe29b12a1ac7336e07a24116b3d",
+    "lines": 26,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "New.Model.Geodesic.Main": {
+    "sha": "aa062e99337535bca98fbf61dfd436cc6723c86c",
+    "lines": 139,
+    "deps": [
+      "New.Model.Geodesic.ValuedPoints.Segments",
+      "New.Model.Geodesic.NormedPlane.Minimal",
+      "New.Seed.Main"
+    ]
+  },
+  "New.Foundations.RankModule.Premodule": {
+    "sha": "7f44f8585589b8b5219460fcb9fd3f4ae93447e0",
+    "lines": 273,
+    "deps": [
+      "Lib.LinearAlgebra.MatrixOnTuples",
+      "Lib.ValuedLattice.Basic"
+    ]
+  },
+  "New.Lift.Pencil.JetCongruence": {
+    "sha": "4ba1accfad1ff3a5aba9d49df600ed7eeb0a5612",
+    "lines": 50,
+    "deps": [
+      "New.Foundations.Place.Pairing",
+      "New.Foundations.Sections.JetFiltration"
+    ]
+  },
+  "New.ModP.ParabolicBundle.Reduction": {
+    "sha": "b218c0da4f079cf633ba140c5e3fa0b7fa253dc0",
+    "lines": 155,
+    "deps": [
+      "New.Foundations.Sections.HarderNarasimhan"
+    ]
+  },
+  "New.ModP.SpectralMeasure.Main": {
+    "sha": "c07c4e82beddc816e365632fd2e15393d3662891",
+    "lines": 140,
+    "deps": [
+      "New.ModP.Family.Entropy",
+      "New.ModP.SpectralMeasure.Defs",
+      "New.ModP.Arc.ArcPart"
+    ]
+  },
+  "New.ModP.NearlyUniform.Extension": {
+    "sha": "ccfdefc19dac76894e55a31d854de998e4f4ac75",
+    "lines": 244,
+    "deps": [
+      "Lib.Probability.LatticeBox",
+      "New.ModP.Family.SubtractInfo",
+      "New.ModP.Family.Lattice"
+    ]
+  },
+  "Lib.LFunction.Dedekind.Zeros": {
+    "sha": "e10324a2824e14e819278da623ec3c56c3128af0",
+    "lines": 220,
+    "deps": [
+      "Lib.Complex.Holomorphic.LogDerivBound",
+      "Lib.LFunction.Dedekind.Completed"
+    ]
+  },
+  "Lib.LFunction.PrimeError": {
+    "sha": "eafdef38e96c84cbdee0c84be2db783805f588ab",
+    "lines": 146,
+    "deps": [
+      "Lib.Analysis.Mellin.Laplace",
+      "Lib.Analysis.Mellin.Window",
+      "Lib.LFunction.LogSeries"
+    ]
+  },
+  "Lib.NumberField.Galois.Inertia": {
+    "sha": "1b8f71a64b753f6e5c7f8abaafd29acca7dc50e3",
+    "lines": 162,
+    "deps": [
+      "Lib.NumberField.Discriminant.Different",
+      "Lib.Valuation.Inertia.Field"
+    ]
+  },
+  "New.Lift.DigitPoint.Sheets": {
+    "sha": "ad867d03958aaaf5ed66327900427b391224386a",
+    "lines": 126,
+    "deps": [
+      "New.Lift.DigitPoint.Basic"
+    ]
+  },
+  "New.Model.Gaussian.Layout.RateAdditivity": {
+    "sha": "224522afb7fc6f90ce851f0afeb2cc3160aa3624",
+    "lines": 92,
+    "deps": [
+      "New.Model.Gaussian.Layout.TwistedProduct"
+    ]
+  },
+  "New.Seed.Tensor.Duality": {
+    "sha": "99ff89ceddc5c6f75d6bb43ba14e7e2ca98a9b0c",
+    "lines": 265,
+    "deps": [
+      "Lib.Topology.CompactMinimal",
+      "New.Seed.Tensor.Functional"
+    ]
+  },
+  "New.Model.Gaussian.Spreading.TightSets": {
+    "sha": "8cd3fb25557579a066f19948bb0762ee12d6297c",
+    "lines": 235,
+    "deps": [
+      "New.Model.Gaussian.Spreading.Basic"
+    ]
+  },
+  "New.Model.Geodesic.ValuedPoints.Segments": {
+    "sha": "a5bc64672731d81c09399b77468e84cd0b9f8858",
+    "lines": 416,
+    "deps": [
+      "Lib.Convex.SecondOrder",
+      "New.Model.Geodesic.ValuedPoints.AdelicLogBounds",
+      "New.Model.Geodesic.ValuedPoints.ExactMetric",
+      "New.Model.Geodesic.ValuedPoints.Weave"
+    ]
+  },
+  "New.Model.Geodesic.NormedPlane.Minimal": {
+    "sha": "8b77c2ec60eb939d1ed12acf5463509d79cc85b1",
+    "lines": 111,
+    "deps": [
+      "Lib.Convex.SecondOrder",
+      "New.Model.Geodesic.NormedPlane.Existence"
+    ]
+  },
+  "New.Seed.Main": {
+    "sha": "8022616a73f5cf2a9b8df1010061312ce08728ed",
+    "lines": 122,
+    "deps": [
+      "New.Seed.VertexReduction.Main",
+      "New.Seed.Diagonalization.NoVertexReduction"
+    ]
+  },
+  "New.ModP.Arc.ArcPart": {
+    "sha": "1dcdcba847d06ed56dbb99fc109f895a83adf52a",
+    "lines": 282,
+    "deps": [
+      "New.ModP.Arc.KeepArc",
+      "Lib.ValuedLattice.OuterMeasure"
+    ]
+  },
+  "Lib.Complex.Holomorphic.LogDerivBound": {
+    "sha": "ea1442904b60408d5190d34a6d3e41b61f11a479",
+    "lines": 191,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.LFunction.Dedekind.Completed": {
+    "sha": "90990e26122858dcac9632155b257996fa308b68",
+    "lines": 178,
+    "deps": [
+      "Lib.LFunction.Hecke.Theta"
+    ]
+  },
+  "Lib.Analysis.Mellin.Laplace": {
+    "sha": "45d7396c7f82fa666ee1b7f654f5c79d9c044721",
+    "lines": 285,
+    "deps": [
+      "Lib.Analysis.Mellin.Basic",
+      "Lib.Complex.Holomorphic.LogDerivBound"
+    ]
+  },
+  "Lib.Analysis.Mellin.Window": {
+    "sha": "c72cd1520b70f84d27ade90dbd0758cfb045dd3d",
+    "lines": 276,
+    "deps": [
+      "Lib.Analysis.Mellin.Basic"
+    ]
+  },
+  "Lib.LFunction.LogSeries": {
+    "sha": "7651cc2821c57563e62d4f11eeb8f63bce35f84d",
+    "lines": 181,
+    "deps": [
+      "Lib.Complex.Holomorphic.LogDerivBound"
+    ]
+  },
+  "Lib.Valuation.Inertia.Field": {
+    "sha": "43d07934084ac4f06abbd230a19c4bffcd406fd8",
+    "lines": 270,
+    "deps": [
+      "Lib.CommAlg.IntegralExtension.DualBases",
+      "Lib.Derivation.Generators",
+      "Lib.CommAlg.Etale.UnramifiedNormal",
+      "Lib.CommAlg.Smooth.Local",
+      "Lib.Field.Automorphism.Steinitz",
+      "Lib.Field.FiniteExtension.TraceDual",
+      "Lib.Valuation.Inertia.Lift",
+      "Lib.Valuation.Discrete.Order",
+      "Lib.Valuation.AbsoluteValue.Real",
+      "Lib.Valuation.AbsoluteValue.Basic",
+      "Lib.Valuation.IntegralClosure.HeightOne"
+    ]
+  },
+  "New.Model.Gaussian.Layout.TwistedProduct": {
+    "sha": "a4ad728d6570d66b21407468a67b96dea2d37338",
+    "lines": 244,
+    "deps": [
+      "New.Model.Gaussian.Layout.Comparison"
+    ]
+  },
+  "New.Seed.Tensor.Functional": {
+    "sha": "2e08247811e179e559ff15815c1ae2f38b7cc198",
+    "lines": 360,
+    "deps": [
+      "New.Seed.Tensor.Sums"
+    ]
+  },
+  "Lib.Convex.SecondOrder": {
+    "sha": "5dcfdae470eef21f7cfe3ea8462a6fb3528556f9",
+    "lines": 99,
+    "deps": [
+      "Lib.Convex.Alexandrov"
+    ]
+  },
+  "New.Model.Geodesic.ValuedPoints.AdelicLogBounds": {
+    "sha": "6ccaa23bb17ede1babd3dc6ec74d30920149953b",
+    "lines": 231,
+    "deps": [
+      "New.Model.Geodesic.ValuedPoints.BaseChange"
+    ]
+  },
+  "New.Model.Geodesic.ValuedPoints.ExactMetric": {
+    "sha": "fa692b04160212e332be1fbada09a896e09d7d7f",
+    "lines": 220,
+    "deps": [
+      "New.Model.Geodesic.Basic"
+    ]
+  },
+  "New.Model.Geodesic.ValuedPoints.Weave": {
+    "sha": "dea76b3b7fd46446a78253a5d4fb5fc6cd93ba08",
+    "lines": 157,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "New.Model.Geodesic.NormedPlane.Existence": {
+    "sha": "0b12002bd624891c21ec2f3bf85eb708868f003d",
+    "lines": 312,
+    "deps": [
+      "New.Model.Geodesic.Basic",
+      "New.Model.Geodesic.RandomPoint"
+    ]
+  },
+  "New.Seed.VertexReduction.Main": {
+    "sha": "27be1bb0be121795dd4b9cf6b3acb28208d2c1ec",
+    "lines": 120,
+    "deps": [
+      "New.Seed.VertexReduction.PatchReplacement",
+      "New.Seed.VertexReduction.Truncation"
+    ]
+  },
+  "New.Seed.Diagonalization.NoVertexReduction": {
+    "sha": "bdc51157a38ae04966b922d53e8788c9a7610863",
+    "lines": 219,
+    "deps": [
+      "Lib.Growth.Exponential",
+      "New.Seed.Diagonalization.NodeSurface",
+      "New.Seed.Diagonalization.Evaluator",
+      "New.Seed.Diagonalization.PatchEvaluation"
+    ]
+  },
+  "New.ModP.Arc.KeepArc": {
+    "sha": "a70275e9e7bf45908f2c132a3ba5a3c5a10b3d86",
+    "lines": 217,
+    "deps": [
+      "New.ModP.Family.Steps",
+      "New.ModP.Saturation.PencilFibre"
+    ]
+  },
+  "Lib.ValuedLattice.OuterMeasure": {
+    "sha": "5106f7831b52e51348fabc7493e4d2d2fe76b547",
+    "lines": 113,
+    "deps": [
+      "Lib.ValuedLattice.Closure"
+    ]
+  },
+  "Lib.LFunction.Hecke.Theta": {
+    "sha": "7537efb1d2e62afdb3e323b0eb081944fee7f4aa",
+    "lines": 312,
+    "deps": [
+      "Lib.LFunction.Hecke.ArakelovClassGroup",
+      "Lib.LFunction.Hecke.Series"
+    ]
+  },
+  "Lib.CommAlg.IntegralExtension.DualBases": {
+    "sha": "7a597016ae9e7b704ecddf3a7741d2e46cd5e0a5",
+    "lines": 190,
+    "deps": [
+      "Lib.Derivation.Unramified"
+    ]
+  },
+  "Lib.Derivation.Generators": {
+    "sha": "eb4e72f7b149605799676c9898d10273a9d116ef",
+    "lines": 133,
+    "deps": [
+      "Lib.CommAlg.Etale.Trdeg",
+      "Lib.CommAlg.Etale.UnramifiedNormal",
+      "Lib.Field.Transcendence.Derivation"
+    ]
+  },
+  "Lib.CommAlg.Etale.UnramifiedNormal": {
+    "sha": "9a94c9a5a209a6cf4548e9b401103815cff1bea6",
+    "lines": 202,
+    "deps": [
+      "Lib.CommAlg.Etale.Trdeg"
+    ]
+  },
+  "Lib.CommAlg.Smooth.Local": {
+    "sha": "8cb3b97f2b6381f0a49bed4317fc882596427490",
+    "lines": 70,
+    "deps": [
+      "Lib.CommAlg.Complete.Lifting",
+      "Lib.CommAlg.Etale.Coordinates",
+      "Lib.Derivation.Generators",
+      "Lib.Polynomial.Multivariate.Taylor"
+    ]
+  },
+  "Lib.Valuation.Discrete.Order": {
+    "sha": "426862ea8b3df685faffcf23c8093afbebe6a560",
+    "lines": 159,
+    "deps": [
+      "Lib.CommAlg.Generators",
+      "Lib.Valuation.Basic",
+      "Lib.Valuation.Discrete.Basic"
+    ]
+  },
+  "Lib.Valuation.IntegralClosure.HeightOne": {
+    "sha": "ad272971b06d1bcff7499fe05e016ca8ecbb9066",
+    "lines": 65,
+    "deps": [
+      "Lib.CommAlg.IntegralExtension.Basic",
+      "Lib.Valuation.IntegralClosure.Basic",
+      "Lib.Valuation.LocalAt",
+      "Lib.Valuation.Place.Chevalley",
+      "Lib.Valuation.ZariskiRiemann.Compact"
+    ]
+  },
+  "New.Model.Gaussian.Layout.Comparison": {
+    "sha": "bcd93859b8b5ccdc0e7fa8679dc53f4dffb6d3c3",
+    "lines": 150,
+    "deps": [
+      "Lib.Analysis.TensorPowerTrick",
+      "Lib.Entropy.MethodOfTypes",
+      "Lib.Growth.Logarithm",
+      "New.Model.Gaussian.Layout.Basic"
+    ]
+  },
+  "New.Seed.Tensor.Sums": {
+    "sha": "12bb27ea0c02478e59adc1429b334d5d0b040b86",
+    "lines": 199,
+    "deps": [
+      "Lib.Entropy.MethodOfTypes",
+      "New.Seed.Tensor.AsymptoticRestriction"
+    ]
+  },
+  "Lib.Convex.Alexandrov": {
+    "sha": "3fb43a96eccd0774aadb4869f81e662f77f17cc5",
+    "lines": 202,
+    "deps": [
+      "Lib.Analysis.Normed.Auerbach",
+      "Lib.Analysis.RealVariable.Supergradient"
+    ]
+  },
+  "New.Model.Geodesic.Basic": {
+    "sha": "f45be17bc94188d1973a3346e7741c8abfa0a636",
+    "lines": 196,
+    "deps": [
+      "New.Model.Geodesic.Convexity",
+      "New.Model.Geodesic.Compactness",
+      "Lib.Convex.Bounded"
+    ]
+  },
+  "New.Model.Geodesic.RandomPoint": {
+    "sha": "b49e7b5570019f5434fd71b9307dec09309ac7e7",
+    "lines": 276,
+    "deps": [
+      "New.Seed.Tensor.Duality"
+    ]
+  },
+  "New.Seed.VertexReduction.PatchReplacement": {
+    "sha": "f04d998efc0171bd87bfc79406a6c75c6cd70f5f",
+    "lines": 522,
+    "deps": [
+      "New.Seed.PlaneGraphs.PlanarityCertificate",
+      "New.Seed.VertexReduction.DegreeReduction",
+      "New.Seed.VertexReduction.PatchNetwork",
+      "New.Seed.Uncrossing.PatchLemma",
+      "Lib.Circuit.Cost"
+    ]
+  },
+  "New.Seed.VertexReduction.Truncation": {
+    "sha": "90a0c3f3856df7178f6a85f64ef300357f574069",
+    "lines": 93,
+    "deps": [
+      "New.Seed.VertexReduction.Defs"
+    ]
+  },
+  "New.Seed.Diagonalization.NodeSurface": {
+    "sha": "6a7b9b8987b8afe34f98cb0d86a1689b0e2f371e",
+    "lines": 413,
+    "deps": [
+      "New.Seed.Diagonalization.Defs",
+      "New.Seed.VertexModels.Gluing",
+      "New.Seed.VertexReduction.PatchReplacement",
+      "New.Seed.Uncrossing.Grid"
+    ]
+  },
+  "New.Seed.Diagonalization.Evaluator": {
+    "sha": "30dc51a1127744bebf6f13f71587cdf90e993bbd",
+    "lines": 237,
+    "deps": [
+      "New.Seed.Diagonalization.Listing"
+    ]
+  },
+  "New.Seed.Diagonalization.PatchEvaluation": {
+    "sha": "0ab160d9e5e656763e34dc05776792649b262b93",
+    "lines": 401,
+    "deps": [
+      "New.Seed.VertexReduction.Patches",
+      "New.Seed.Diagonalization.Listing"
+    ]
+  },
+  "Lib.LFunction.Hecke.ArakelovClassGroup": {
+    "sha": "ea20a659e67981f682fff9728de61a93a8571364",
+    "lines": 123,
+    "deps": [
+      "Lib.ClassField.RayClass",
+      "Lib.LFunction.Hecke.Gaussian"
+    ]
+  },
+  "Lib.LFunction.Hecke.Series": {
+    "sha": "52f4a46b245c9c5ad2e81958685a39d24e5f5c97",
+    "lines": 212,
+    "deps": [
+      "Lib.ClassField.RayClass",
+      "Lib.LFunction.Dedekind.VonMangoldt"
+    ]
+  },
+  "Lib.Derivation.Unramified": {
+    "sha": "199d95811a84e313e9fca1b7814f20411ee58680",
+    "lines": 248,
+    "deps": [
+      "Lib.Derivation.Basic"
+    ]
+  },
+  "Lib.Field.Transcendence.Derivation": {
+    "sha": "45ff6d5b97bd18bd0e3a2bd417d3b53ea439b436",
+    "lines": 315,
+    "deps": [
+      "Lib.Derivation.Unramified",
+      "Lib.Field.PointSpecialization"
+    ]
+  },
+  "Lib.CommAlg.Complete.Lifting": {
+    "sha": "e03761e3e3b77f1859193fea71088782df0bef81",
+    "lines": 73,
+    "deps": [
+      "Lib.PowerSeries.Adic"
+    ]
+  },
+  "Lib.CommAlg.Etale.Coordinates": {
+    "sha": "0b5ae9e671760788a0b485681fe9c410f1829f23",
+    "lines": 401,
+    "deps": [
+      "Lib.CommAlg.Augmentation",
+      "Lib.CommAlg.Etale.Trdeg",
+      "Lib.Derivation.Unramified",
+      "Lib.LinearAlgebra.Determinant.BestBasis",
+      "Lib.Valuation.Basic"
+    ]
+  },
+  "Lib.Entropy.MethodOfTypes": {
+    "sha": "4402c1cd4490c779b73737cd025403315a2b80b1",
+    "lines": 108,
+    "deps": [
+      "Lib.Analysis.TensorPowerTrick"
+    ]
+  },
+  "New.Model.Gaussian.Layout.Basic": {
+    "sha": "a46c627025a970212573abb9cd584f5fb79198a0",
+    "lines": 398,
+    "deps": [
+      "New.Model.Gaussian.Layout.GHZRate"
+    ]
+  },
+  "New.Seed.Tensor.AsymptoticRestriction": {
+    "sha": "3011972b598a97b05960c1d308049d67a91c8da6",
+    "lines": 325,
+    "deps": [
+      "Lib.Analysis.TensorPowerTrick",
+      "Lib.Growth.Logarithm",
+      "New.Seed.Tensor.Hull"
+    ]
+  },
+  "Lib.Analysis.Normed.Auerbach": {
+    "sha": "d8ab0258a2edb8adba8918307ab308d4656a3b93",
+    "lines": 113,
+    "deps": [
+      "Lib.LinearAlgebra.Determinant.BestBasis"
+    ]
+  },
+  "New.Model.Geodesic.Convexity": {
+    "sha": "975144d28d0cd39b2ce91cf4148810102e82e50b",
+    "lines": 314,
+    "deps": [
+      "Lib.Combinatorics.FermionSplit",
+      "Lib.LinearAlgebra.Rank.Factorization",
+      "New.Model.Geodesic.RandomPoint"
+    ]
+  },
+  "New.Seed.PlaneGraphs.PlanarityCertificate": {
+    "sha": "945143de8dab22efdf7218fa7fc73631979e35b8",
+    "lines": 168,
+    "deps": [
+      "New.Seed.PlaneGraphs.Discs",
+      "Lib.Combinatorics.SurfaceMap.Tour"
+    ]
+  },
+  "New.Seed.VertexReduction.DegreeReduction": {
+    "sha": "a592d10f70ad33e27b5933fb441e27310fd2c118",
+    "lines": 209,
+    "deps": [
+      "New.Seed.VertexModels.Grouping",
+      "New.Seed.Uncrossing.PlanarContraction"
+    ]
+  },
+  "New.Seed.VertexReduction.PatchNetwork": {
+    "sha": "b6d9cc7bb45a7f5c57cd54826c5f59e025d90a9e",
+    "lines": 192,
+    "deps": [
+      "New.Seed.VertexReduction.Patches",
+      "New.Seed.Uncrossing.Network"
+    ]
+  },
+  "New.Seed.Uncrossing.PatchLemma": {
+    "sha": "9d36181f52121ea0fa8a613a853bb879f1481ff3",
+    "lines": 494,
+    "deps": [
+      "Lib.Circuit.Cost",
+      "New.Seed.Uncrossing.ThinCycles",
+      "New.Seed.Uncrossing.NonCrossing"
+    ]
+  },
+  "Lib.Circuit.Cost": {
+    "sha": "cb3bec19ca6e040c79b5c408fe3c0f7cf12a6b7e",
+    "lines": 53,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "New.Seed.VertexReduction.Defs": {
+    "sha": "fd15d89ea6a834035d1ddd290141ca0ea0b043e1",
+    "lines": 191,
+    "deps": [
+      "New.Seed.VertexModels.Defs",
+      "New.Seed.VertexReduction.Weight",
+      "Lib.Circuit.Code"
+    ]
+  },
+  "New.Seed.Diagonalization.Defs": {
+    "sha": "a4b1ea0784e263d893b8d368a3b033582c187a86",
+    "lines": 364,
+    "deps": [
+      "New.Seed.VertexReduction.Defs",
+      "Lib.Circuit.Arithmetic",
+      "Lib.Circuit.Cost",
+      "Lib.Circuit.Local"
+    ]
+  },
+  "New.Seed.VertexModels.Gluing": {
+    "sha": "96fa132debe5d65f7c44597c0d1668ef4e31e08a",
+    "lines": 307,
+    "deps": [
+      "New.Seed.VertexModels.Defs",
+      "New.Seed.PlaneGraphs.Substitution"
+    ]
+  },
+  "New.Seed.Uncrossing.Grid": {
+    "sha": "17f84383985f56b826daacd4291c2c5657ff8e29",
+    "lines": 230,
+    "deps": [
+      "New.Seed.Uncrossing.PlanarContraction",
+      "Lib.Circuit.Compile"
+    ]
+  },
+  "New.Seed.Diagonalization.Listing": {
+    "sha": "f93d2c59cf3dad94380dbfa78fbfd6588d1a07e9",
+    "lines": 300,
+    "deps": [
+      "New.Seed.Diagonalization.Defs",
+      "Lib.Circuit.FirstOrder",
+      "Lib.Circuit.Sort",
+      "Lib.Circuit.NextFit"
+    ]
+  },
+  "New.Seed.VertexReduction.Patches": {
+    "sha": "89f49b8a8469fdd779fb78d53e72adbe322fb798",
+    "lines": 695,
+    "deps": [
+      "New.Seed.VertexModels.Grouping",
+      "New.Seed.VertexModels.Labels",
+      "New.Seed.VertexReduction.Defs",
+      "Lib.Combinatorics.SurfaceMap.Division"
+    ]
+  },
+  "Lib.ClassField.RayClass": {
+    "sha": "0933f470bce894c3937cda1df36ff5982b7e29c1",
+    "lines": 528,
+    "deps": [
+      "Lib.NumberField.Place.AbsoluteValue",
+      "Lib.Group.AbelianIndex",
+      "Lib.NumberField.Order",
+      "Lib.NumberField.Ideal.Count",
+      "Lib.Valuation.Congruence"
+    ]
+  },
+  "Lib.LFunction.Hecke.Gaussian": {
+    "sha": "a9d7310f90c62dfb66610dce1c42a0fb40011612",
+    "lines": 201,
+    "deps": [
+      "Lib.Analysis.Fourier.Poisson",
+      "Lib.LFunction.Hecke.GammaFactor",
+      "Lib.NumberField.House.Bounds",
+      "Lib.NumberField.Place.Average"
+    ]
+  },
+  "Lib.LFunction.Dedekind.VonMangoldt": {
+    "sha": "b60cb1697cfa1c9a807eb3b2d512b58b76fdcc15",
+    "lines": 122,
+    "deps": [
+      "Lib.LFunction.LogSeries",
+      "Lib.NumberField.Order"
+    ]
+  },
+  "Lib.PowerSeries.Adic": {
+    "sha": "45f4d57fc3833f2e7c891114597a8c15db1516a0",
+    "lines": 270,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "New.Model.Gaussian.Layout.GHZRate": {
+    "sha": "653eccf26355e1e35f2de6017273aa4b26bb3c9d",
+    "lines": 169,
+    "deps": [
+      "Lib.Topology.MinkowskiSum",
+      "New.Model.Geodesic.Basic"
+    ]
+  },
+  "New.Seed.Tensor.Hull": {
+    "sha": "584e93ebf4dec2a1d668e6388f4c5123d1e3439e",
+    "lines": 307,
+    "deps": [
+      "Lib.AsymptoticSpectrum.Tensor.Mass"
+    ]
+  },
+  "Lib.Combinatorics.FermionSplit": {
+    "sha": "656dbcecacbfb95d0c9297d51a4ce778d38d3422",
+    "lines": 209,
+    "deps": [
+      "Lib.Combinatorics.Fermion",
+      "Lib.Growth.Logarithm",
+      "Lib.LinearAlgebra.BlockMatrix.TensorPower"
+    ]
+  },
+  "New.Seed.PlaneGraphs.Discs": {
+    "sha": "2d289c3863a8501068226ead5a0685ad0af16f08",
+    "lines": 128,
+    "deps": [
+      "Lib.Combinatorics.SurfaceMap.Basic"
+    ]
+  },
+  "Lib.Combinatorics.SurfaceMap.Tour": {
+    "sha": "3064722390501624ec6d4a6d13fc6dc7d1aef322",
+    "lines": 477,
+    "deps": [
+      "Lib.Combinatorics.SurfaceMap.Contraction",
+      "Lib.Combinatorics.SurfaceMap.Run"
+    ]
+  },
+  "New.Seed.VertexModels.Grouping": {
+    "sha": "0b3cf1fc06d430d7c09f1f13debdcb003fe991c0",
+    "lines": 229,
+    "deps": [
+      "New.Seed.VertexModels.Defs"
+    ]
+  },
+  "New.Seed.Uncrossing.PlanarContraction": {
+    "sha": "5eedac542214805e567b0d9f5734ecf911aea102",
+    "lines": 238,
+    "deps": [
+      "New.Seed.PlaneGraphs.Substitution"
+    ]
+  },
+  "New.Seed.Uncrossing.Network": {
+    "sha": "16b29ab878a2a1a8212347542572e3a092819028",
+    "lines": 368,
+    "deps": [
+      "Lib.AsymptoticSpectrum.Tensor.Classes",
+      "New.Seed.Uncrossing.Grid"
+    ]
+  },
+  "New.Seed.Uncrossing.ThinCycles": {
+    "sha": "caefe1c7fbb80a9fe3cb1e98e5acbaf995fbb227",
+    "lines": 260,
+    "deps": [
+      "Lib.GeometryOfNumbers.Transference",
+      "New.Seed.Tensor.Duality",
+      "New.Seed.Uncrossing.Network"
+    ]
+  },
+  "New.Seed.Uncrossing.NonCrossing": {
+    "sha": "6df43cd53a639e22cc3b86288b61a6ac3a3868c5",
+    "lines": 269,
+    "deps": [
+      "New.Seed.Uncrossing.Network"
+    ]
+  },
+  "New.Seed.VertexModels.Defs": {
+    "sha": "585378fd503f267fc35e4a9dd407a94b85c5fa91",
+    "lines": 308,
+    "deps": [
+      "New.Seed.PlaneGraphs.Discs"
+    ]
+  },
+  "New.Seed.VertexReduction.Weight": {
+    "sha": "e4cb8733c8bc72bbeb2161292597123db9e2fb42",
+    "lines": 186,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.Circuit.Code": {
+    "sha": "057544a8becc28078e715c3c7d1344b104299f04",
+    "lines": 308,
+    "deps": [
+      "Lib.Circuit.Defs"
+    ]
+  },
+  "Lib.Circuit.Arithmetic": {
+    "sha": "7314f365c1679466df9f7be500e8b519f44ef035",
+    "lines": 97,
+    "deps": [
+      "Lib.Circuit.Logic"
+    ]
+  },
+  "Lib.Circuit.Local": {
+    "sha": "d0c6d7430cfbff1e67318ce1bdffa8e1c0dcdfe4",
+    "lines": 160,
+    "deps": [
+      "Lib.Circuit.Logic"
+    ]
+  },
+  "New.Seed.PlaneGraphs.Substitution": {
+    "sha": "16a792629b85fbad7d6ba34f39eef787e273cf44",
+    "lines": 286,
+    "deps": [
+      "New.Seed.PlaneGraphs.Discs"
+    ]
+  },
+  "Lib.Circuit.Compile": {
+    "sha": "b04e9f2f70f12408f51d738d24d7f80bdd090868",
+    "lines": 54,
+    "deps": [
+      "Lib.Circuit.Basic"
+    ]
+  },
+  "Lib.Circuit.FirstOrder": {
+    "sha": "5314e989ec59c59548776338ea35293a00ee854a",
+    "lines": 125,
+    "deps": [
+      "Lib.Circuit.Arithmetic"
+    ]
+  },
+  "Lib.Circuit.Sort": {
+    "sha": "b6956e51b1313099cb2d1f907c776fa57679526c",
+    "lines": 112,
+    "deps": [
+      "Lib.Circuit.Local",
+      "Lib.Circuit.FirstOrder",
+      "Lib.Circuit.Shellsort"
+    ]
+  },
+  "Lib.Circuit.NextFit": {
+    "sha": "3415ed8b455c9612fcf358aafefe87a9b54cc6ee",
+    "lines": 200,
+    "deps": [
+      "Lib.Circuit.Defs"
+    ]
+  },
+  "New.Seed.VertexModels.Labels": {
+    "sha": "7e310127b69e22b7af5f38edb084cce3c65f6120",
+    "lines": 199,
+    "deps": [
+      "New.Seed.VertexModels.Defs",
+      "Lib.Circuit.Defs"
+    ]
+  },
+  "Lib.Combinatorics.SurfaceMap.Division": {
+    "sha": "b348d5d005dcf808f8ce17f42c92e428e7090483",
+    "lines": 627,
+    "deps": [
+      "Lib.Combinatorics.SurfaceMap.Contraction",
+      "Lib.Combinatorics.SurfaceMap.EdgeBound"
+    ]
+  },
+  "Lib.NumberField.Place.AbsoluteValue": {
+    "sha": "680b878d66a74c0683712753b86749a3479e0f02",
+    "lines": 241,
+    "deps": [
+      "Lib.Arithmetic.FewPrimes",
+      "Lib.Field.Automorphism.Complex",
+      "Lib.Valuation.AbsoluteValue.Basic",
+      "Lib.NumberField.Approximation.Strong",
+      "Lib.NumberField.Place.ValuationRing"
+    ]
+  },
+  "Lib.NumberField.Ideal.Count": {
+    "sha": "89a3c49e4e7b3be459b8d97e88da94f932f42cef",
+    "lines": 66,
+    "deps": [
+      "Lib.Valuation.Discrete.Dedekind"
+    ]
+  },
+  "Lib.Analysis.Fourier.Poisson": {
+    "sha": "fb1d2fee5386aa2490006f57fee36802069bd06b",
+    "lines": 104,
+    "deps": [
+      "Lib.Analysis.Fourier.GaussianSum",
+      "Lib.Analysis.Fourier.Torus"
+    ]
+  },
+  "Lib.LFunction.Hecke.GammaFactor": {
+    "sha": "7b0ffdd8ef926cd3cd3beebbc7de4ac7181d87f8",
+    "lines": 123,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.Topology.MinkowskiSum": {
+    "sha": "284d707c13ad80104f7fe94be70771648664498b",
+    "lines": 258,
+    "deps": [
+      "Lib.Combinatorics.CardBound"
+    ]
+  },
+  "Lib.Combinatorics.Fermion": {
+    "sha": "143456a4ef7ace763e180b2aec6c41ed4fad9e2b",
+    "lines": 257,
+    "deps": [
+      "Lib.Analysis.SumBounds"
+    ]
+  },
+  "Lib.LinearAlgebra.BlockMatrix.TensorPower": {
+    "sha": "ac13c41c26ac154c4a96276626f463c632193c15",
+    "lines": 78,
+    "deps": [
+      "Lib.LinearAlgebra.Aeval",
+      "Lib.LinearAlgebra.Determinant.MaximalMinors",
+      "Lib.LinearAlgebra.Rank.Basic"
+    ]
+  },
+  "Lib.Combinatorics.SurfaceMap.Basic": {
+    "sha": "0d8831bf9e0331824519f2613ef6912c68e57d9d",
+    "lines": 329,
+    "deps": [
+      "Lib.Combinatorics.SurfaceMap.Defs"
+    ]
+  },
+  "Lib.Combinatorics.SurfaceMap.Contraction": {
+    "sha": "f9cdd97147c38dc8ace84b5f9634dcb4dcc3ca38",
+    "lines": 253,
+    "deps": [
+      "Lib.Combinatorics.SurfaceMap.Basic"
+    ]
+  },
+  "Lib.Combinatorics.SurfaceMap.Run": {
+    "sha": "8022c07c96f615acae6e12629dba95ff3cd143b1",
+    "lines": 191,
+    "deps": [
+      "Lib.Combinatorics.SurfaceMap.Basic"
+    ]
+  },
+  "Lib.Circuit.Defs": {
+    "sha": "66551e88aaa1d1c7e9f3a0a370d5fee3f140269d",
+    "lines": 55,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.Circuit.Logic": {
+    "sha": "be1aa3b8229026679e503dcce05db5a4004897cc",
+    "lines": 192,
+    "deps": [
+      "Lib.Circuit.Basic"
+    ]
+  },
+  "Lib.Circuit.Basic": {
+    "sha": "d5d543ec28daa5876e6f505d68eda980b7393773",
+    "lines": 216,
+    "deps": [
+      "Lib.Circuit.Code",
+      "Lib.Growth.Scale"
+    ]
+  },
+  "Lib.Circuit.Shellsort": {
+    "sha": "dadee76af000473cf34afb46b8dc43de741089f5",
+    "lines": 218,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.Combinatorics.SurfaceMap.EdgeBound": {
+    "sha": "f5eb5e811c9ab9161609ed3e2cfa7532b38c5c9a",
+    "lines": 234,
+    "deps": [
+      "Lib.Combinatorics.SurfaceMap.Basic"
+    ]
+  },
+  "Lib.Arithmetic.FewPrimes": {
+    "sha": "750d6c40245cb25b027e4c2244f823d9b37aa543",
+    "lines": 23,
+    "deps": [
+      "Lib.Growth.Scale"
+    ]
+  },
+  "Lib.Analysis.Fourier.GaussianSum": {
+    "sha": "faf96b15d2f5da7e753693269a432a76415a704c",
+    "lines": 103,
+    "deps": [
+      "Lib.Analysis.SumBounds",
+      "Lib.LinearAlgebra.Denominator.Projector",
+      "Lib.LinearAlgebra.Spectrum.MinimalDegree",
+      "Lib.LinearAlgebra.PositiveForm.Determinant"
+    ]
+  },
+  "Lib.Combinatorics.SurfaceMap.Defs": {
+    "sha": "cd76afbb819802ef705cab39a37308a538964e00",
+    "lines": 143,
+    "deps": [
+      "Mathlib"
+    ]
+  },
+  "Lib.LinearAlgebra.Denominator.Projector": {
+    "sha": "d5f17db4388d89b059fda9c570c608537cd1cdb6",
+    "lines": 516,
+    "deps": [
+      "Lib.LinearAlgebra.BaseChange.MatrixSpan",
+      "Lib.LinearAlgebra.Spectrum.Real",
+      "Lib.LinearAlgebra.PositiveForm.WeaklyReduced",
+      "Lib.LinearAlgebra.Aeval",
+      "Lib.LinearAlgebra.Rank.Factorization"
+    ]
+  },
+  "Lib.LinearAlgebra.Spectrum.MinimalDegree": {
+    "sha": "6405465828a8c34ee83d5316ade25e52af1f203a",
+    "lines": 222,
+    "deps": [
+      "Lib.LinearAlgebra.Spectrum.Diagonalizable",
+      "Lib.LinearAlgebra.Spectrum.Semisimple",
+      "Lib.LinearAlgebra.BlockMatrix.TensorPower",
+      "Lib.LinearAlgebra.BaseChange.MatrixSpan",
+      "Lib.LinearAlgebra.Subspace.Avoidance",
+      "Lib.LinearAlgebra.Rank.Basic",
+      "Lib.LinearAlgebra.Nilpotent.Basic",
+      "Lib.Polynomial.Homogeneous.Direction",
+      "Lib.CommAlg.Submodule.Pow"
+    ]
+  },
+  "Lib.LinearAlgebra.BaseChange.MatrixSpan": {
+    "sha": "f3c892d97ea75fb9af0da2334a1a5ce7c2050fd7",
+    "lines": 116,
+    "deps": [
+      "Lib.LinearAlgebra.BaseChange.RealSpan"
+    ]
+  },
+  "Lib.LinearAlgebra.Spectrum.Real": {
+    "sha": "ecb64c02dd7b3b39ee1bf08512cc2dfbabdf68da",
+    "lines": 70,
+    "deps": [
+      "Lib.LinearAlgebra.Spectrum.Semisimple",
+      "Lib.LinearAlgebra.Nilpotent.MatrixExponential",
+      "Lib.LinearAlgebra.PositiveForm.IntegralVectors",
+      "Lib.LinearAlgebra.Spectrum.Diagonalizable",
+      "Lib.LinearAlgebra.PositiveForm.Basic"
+    ]
+  },
+  "Lib.LinearAlgebra.PositiveForm.WeaklyReduced": {
+    "sha": "c64c51e92d76a691181a741f1836b7483a5e0ad9",
+    "lines": 323,
+    "deps": [
+      "Lib.Elimination.Tactic",
+      "Lib.GeometryOfNumbers.SmallKernel",
+      "Lib.LinearAlgebra.Determinant.Pivoting",
+      "Lib.LinearAlgebra.PositiveForm.IntegralVectors",
+      "Lib.LinearAlgebra.Small.Matrix"
+    ]
+  },
+  "Lib.LinearAlgebra.Spectrum.Diagonalizable": {
+    "sha": "c48a648763b6446c09445ea0e9a7acd90b76e43e",
+    "lines": 348,
+    "deps": [
+      "Lib.LinearAlgebra.Determinant.BestBasis",
+      "Lib.LinearAlgebra.Aeval",
+      "Lib.LinearAlgebra.Rank.Basic"
+    ]
+  },
+  "Lib.LinearAlgebra.Spectrum.Semisimple": {
+    "sha": "1394b292c24af448f9b13e09fdf87989f4124958",
+    "lines": 39,
+    "deps": [
+      "Lib.LinearAlgebra.Nilpotent.MatrixExponential",
+      "Lib.LinearAlgebra.Nilpotent.Basic"
+    ]
+  },
+  "Lib.LinearAlgebra.Nilpotent.Basic": {
+    "sha": "ed4c189ce9b8bacc5ea0ffdc547968b0917a3a1a",
+    "lines": 72,
+    "deps": [
+      "Lib.Field.Automorphism.Complex",
+      "Lib.LinearAlgebra.Aeval",
+      "Lib.LinearAlgebra.Rank.Basic"
+    ]
+  },
+  "Lib.LinearAlgebra.BaseChange.RealSpan": {
+    "sha": "c455f74fcde2607e6b18d634f928866daf46393d",
+    "lines": 161,
+    "deps": [
+      "Lib.LinearAlgebra.BaseChange.Basic"
+    ]
+  },
+  "Lib.LinearAlgebra.PositiveForm.IntegralVectors": {
+    "sha": "dd24880776e5681449cf57dde68e56fac421a4fa",
+    "lines": 138,
+    "deps": [
+      "Lib.LinearAlgebra.Denominator.Basic",
+      "Lib.LinearAlgebra.Integral.IntegerMatrix",
+      "Lib.LinearAlgebra.PositiveForm.Determinant"
+    ]
+  },
+  "Lib.GeometryOfNumbers.SmallKernel": {
+    "sha": "5a6fe14fb186f5731efb22b3324b62ebb981bcb8",
+    "lines": 214,
+    "deps": [
+      "Lib.Elimination.Tactic",
+      "Lib.LinearAlgebra.Small.Span",
+      "Lib.LinearAlgebra.Subspace.Avoidance",
+      "Lib.Field.Transcendence.Derivation"
+    ]
+  },
+  "Lib.LinearAlgebra.Small.Matrix": {
+    "sha": "3962f57a340e90b96e75970c181e59012dc10124",
+    "lines": 101,
+    "deps": [
+      "Lib.Combinatorics.CardBound",
+      "Lib.LinearAlgebra.Small.EntryBound",
+      "Lib.LinearAlgebra.Determinant.MaximalMinors",
+      "Lib.LinearAlgebra.Integral.IntegerMatrix",
+      "Lib.LinearAlgebra.Rank.Basic",
+      "Lib.LinearAlgebra.Determinant.Bounds",
+      "Lib.Elimination.Tactic"
+    ]
+  },
+  "Lib.LinearAlgebra.Small.Span": {
+    "sha": "82c4d4d4f699ecd545ff11e4576cea743bd698f0",
+    "lines": 327,
+    "deps": [
+      "Lib.Height.Linear",
+      "Lib.LinearAlgebra.Integral.Projection",
+      "Lib.LinearAlgebra.BaseChange.RealSpan",
+      "Lib.LinearAlgebra.Small.Matrix"
+    ]
+  },
+  "Lib.LinearAlgebra.Integral.Projection": {
+    "sha": "f5bc20b006e4d8d4539d13a70cc72f294e30ed02",
+    "lines": 52,
+    "deps": [
+      "Lib.LinearAlgebra.Denominator.Basic",
+      "Lib.LinearAlgebra.Integral.IntegerMatrix"
+    ]
+  }
+}
