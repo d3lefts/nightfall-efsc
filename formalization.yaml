@@ -38,7 +38,7 @@ status:
     powered closure and dichotomy. The catalogue family is existentially
     quantified and its solution witness is the original executable producer;
     Comparator does not directly compare the producer's algorithm identity.
-    The module-system conversion and wrappers await clean target preflight.
+    The complete local target build passed; official registry preflight remains pending.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Classical.choice", "Quot.sound"]
@@ -63,20 +63,20 @@ fidelity:
     executable producer. No theorem on algorithm efficiency or global priority
     is claimed. The full frozen modules remain included unchanged mathematically.
 review:
-  status: "self-assessed; historical successful frozen replay; target port pending"
+  status: "self-assessed; historical frozen replay and complete local target build passed; official preflight pending"
   reviewers: ["NIGHTFALL AI-assisted internal verification"]
-  notes: "The historical 45-module proof passed the pinned Lean 4.36.0 CI job. The new module-system source and wrapper have not yet been independently rebuilt or compared."
+  notes: "The historical 45-module proof passed the pinned Lean 4.36.0 CI job. The module-system source and wrappers also built locally on the exact Lean 4.36.0/Mathlib pin (19,547 jobs). Official Comparator and full registry preflight remain pending."
 alignment:
   namespace: "Nightfall.Flagship"
   statements:
     - source: "FrozenCollisionEndpoint.polynomial_injectivity_dichotomy"
       lean: "Nightfall.Flagship.publication_collision_dichotomy"
       module: "PublicationBounds"
-      status: "adapted statement; frozen proof verified; wrapper build pending"
+      status: "adapted statement; frozen proof verified; local target wrapper build passed"
       note: "Exact cutoff given by the proved explicit formula for the original growth-scale value."
     - source: "FrozenFlagship.frozen_flagship"
       lean: "Nightfall.Flagship.publication_finite_catalogue"
       module: "PublicationBounds"
-      status: "adapted statement; frozen proof verified; wrapper build pending"
+      status: "adapted statement; frozen proof verified; local target wrapper build passed"
       note: "All geometric and finite structural clauses retained, finite catalogue existential with executable original witness; no claim of comparing algorithm identity."
 acknowledgements: "Devin J. Wright, NIGHTFALL Research, ABC upstream contributors and their Apache-2.0 attribution, Lean and Mathlib developers, and AI-assisted proof development and verification."

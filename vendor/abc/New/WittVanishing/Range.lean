@@ -148,7 +148,8 @@ def magnitudes : Magnitudes ![256, 1] where
   var := ![Y, H]
   le_var
     | 0 => show (256 : ℝ) ≤ Y from mod_cast by linarith [range.mul_depth_le, range.depth_pos]
-    | 1 => show (1 : ℝ) ≤ H by linarith [range.add_one_le, range.coeffSize_nonneg]
+    | 1 => by
+      simpa using (show (1 : ℝ) ≤ H by linarith [range.add_one_le, range.coeffSize_nonneg])
 
 /-- The bound `Y` is the first magnitude. -/
 instance : range.magnitudes.IsMonomial Y 1 (Pi.single 0 1) := range.magnitudes.isMonomial_var 0

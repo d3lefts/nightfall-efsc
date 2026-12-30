@@ -552,8 +552,10 @@ theorem ForcesLocalParabolicDegree.mul_le_localParabolicDegree
   obtain ⟨C', D, rfl, gaps, rises, le⟩ := touches
   have inside (x) : IsInRange p 𝔥 n (C' x) := (hC x).of_le (by simp)
   -- Multiply the conditions on `C'` and `D` by `𝔥`.
-  have drops : P.IsChain (· ≤ · + 𝐦) (𝔥 • C') := fun i =>
-    (smul_le_smul_of_nonneg_left ((inside _).le_add (gaps i)) zero_le).trans_eq (smul_add ..)
+  have drops : P.IsChain (· ≤ · + 𝐦) (𝔥 • C') := by
+    intro i
+    simpa only [Pi.smul_apply, smul_add] using
+      (smul_le_smul_of_nonneg_left ((inside _).le_add (gaps i)) (show 0 ≤ 𝔥 from zero_le))
   have grows : P.IsChain (· ≤ ·) (𝔥 • D) := fun i j μ => mul_le_mul_right (rises i j μ) _
   calc _ ≤ 𝔥 * (⟪ζ A, ζ C'⟫ + ⟪ζ A, ζ D⟫) := by
         grw [le, inner_piFiltration_eq hA, inner_piFiltration_eq hA]

@@ -260,12 +260,12 @@ variable (ι φ) in
 `clearing i` is the integer `u i` whose `B`-th power clears the `i`-th side
 (`exists_pow_clearing_side`), `near c` is the approximation `β c`, and `entry l a` is an entry of
 the basis. -/
-private inductive Coord
+inductive Coord
   | clearing (i : ι)
   | near (c : φ)
   | entry (l a : ι)
 
-private instance : Fintype (Coord ι φ) := .ofEquiv _ (proxy_equiv% (Coord ι φ))
+instance : Fintype (Coord ι φ) := .ofEquiv _ (proxy_equiv% (Coord ι φ))
 
 open Coord AuxiliaryParameters
 
@@ -276,12 +276,12 @@ variable {q invMargin : ℕ} (par : AuxiliaryParameters (Fintype.card ι) q invM
   (j o : ι) (t : ι → ℝ) (γ J : ℝ)
 
 include hq in
-private theorem natDegree_le : 𝓑.g.natDegree ≤ q :=
+theorem natDegree_le : 𝓑.g.natDegree ≤ q :=
   have : Nonempty φ := ⟨𝓑.chart (.infinite (Classical.arbitrary _))⟩
   (Nat.le_mul_of_pos_left _ Fintype.card_pos).trans hq
 
 /-- The matrix of the coordinates `entry l a` of `x`; its columns are the vectors of the basis. -/
-private abbrev basis (x : Coord ι φ → R) : Matrix ι ι R := .of fun l a ↦ x (entry l a)
+abbrev basis (x : Coord ι φ → R) : Matrix ι ι R := .of fun l a ↦ x (entry l a)
 
 /-- The statement that the basis lies in the box, as a family of charts (`ChartFamily`): one list of
 polynomials for each frame `c`, whose values are integral at the primes that use the frame. Each is
@@ -299,7 +299,7 @@ so the mean of `log |λ|` over the places is `0`. The gain comes from the negati
 polynomial of weight at most `-J` in the coordinates. The sides are cleared by `B`-th powers because
 in `m + 1` Witt coordinates a division by `u i ^ B` costs the exponent `B + m`, which is hardly more
 than `B`. The first of the two uses (rounds) of the Witt vanishing theorem is for this family. -/
-private abbrev boxChartFamily : ChartFamily (𝓞 F) (Coord ι φ ⊕ Fin 2) where
+abbrev boxChartFamily : ChartFamily (𝓞 F) (Coord ι φ ⊕ Fin 2) where
   ChartIndex := φ
   CoordIndex := Option ι ⊕ Bool × ι × ι
   coord c
@@ -319,14 +319,14 @@ lies in the box (`boxChartFamily`), on the open set of affine space where two po
 are invertible. One is the determinant of the basis. The other is a nonzero entry of the short
 column `j`, in the row `o`; the slopes are the entries of this column divided by it. The field `J`
 is the index set of the families, not the real number `J`. -/
-private abbrev atlas : Atlas (𝓞 F) (Coord ι φ) (Fin 2) where
+abbrev atlas : Atlas (𝓞 F) (Coord ι φ) (Fin 2) where
   J := Unit
   den := ![(basis X).det, X (entry o j)]
   chartFamily _ := 𝓑.boxChartFamily par t J
 
 variable (F φ) in
 /-- The `l`-th slope of the column `j`: its `l`-th entry times the inverse of the inverted entry. -/
-private abbrev slope (l : ι) : MvPolynomial (Coord ι φ ⊕ Fin 2) (𝓞 F) :=
+abbrev slope (l : ι) : MvPolynomial (Coord ι φ ⊕ Fin 2) (𝓞 F) :=
   X (.inl (entry l j)) * X (.inr 1)
 
 section Eval
@@ -334,11 +334,11 @@ variable (σ : 𝓞 F →+* R) (x : Coord ι φ ⊕ Fin 2 → R)
 
 /-- At a point of the atlas the last two coordinates are the inverses of the determinant and of the
 entry. -/
-private theorem isPoint_atlas_iff : (atlas 𝓑 par j o t J).IsPoint σ x ↔
+theorem isPoint_atlas_iff : (atlas 𝓑 par j o t J).IsPoint σ x ↔
     (basis (x ∘ .inl)).det * x (.inr 0) = 1 ∧ x (.inl (entry o j)) * x (.inr 1) = 1 := by
   simp [Atlas.IsPoint, basis, eval₂_det_X]
 
-private theorem eval₂_coord_inr (c : φ) (b : Bool) (i a : ι) :
+theorem eval₂_coord_inr (c : φ) (b : Bool) (i a : ι) :
     eval₂ σ x ((𝓑.boxChartFamily par t J).coord c (.inr (b, i, a))) =
       x (.inl (clearing i)) ^ par.degreeUnit *
         (𝓑.forms σ c (x (.inl (near c))) b * basis (x ∘ .inl)) i a := by
@@ -353,7 +353,7 @@ end Eval
 omit [Fintype φ] in
 /-- The log size of the multiplier `∏ u i ^ ((B + m) B)`, with the margin `Λ` on the log house of
 each `u i`, is at most `(B + m) V + 3 chartSize Λ`, for the log volume `V`. -/
-private theorem clearingExponent_mul_sum_le :
+theorem clearingExponent_mul_sum_le :
     par.clearingExponent * ∑ i, (𝓑.clearingLogSize par.degreeUnit i + Λ) ≤
       (par.degreeUnit + par.lastCoord) * logSize 𝓑.side + 3 * (par.chartSize * Λ) := by
   -- The sum is `V / B + 3 N Λ`, and `N (B + m) B ≤ chartSize`.
@@ -371,7 +371,7 @@ variable {𝓑 j o t J} {p : ℕ} [Fact p.Prime] {S : Type} [CommRing S] [Algebr
 
 variable (𝓑) in
 /-- The box has good reduction in each field of large characteristic. -/
-private theorem eventually_hasGoodReduction : ∀ᶠ p in Filter.atTop,
+theorem eventually_hasGoodReduction : ∀ᶠ p in Filter.atTop,
     ∀ (K : Type) [Field K] [CharP K p] (ψ : 𝓞 F →+* K), 𝓑.HasGoodReduction ψ := by
   -- For large `p` the map `ψ` kills none of the leading coefficient of `g`, a constant
   -- `δ = u g + v g'` and the `det (A c)`, which are not zero.
@@ -409,7 +409,7 @@ in `K` (`good`), and let `β` have size at most `s ≥ 0`.
 For some root `α` of `g` in `W(K)`, whenever an entry of `(A c + β E c) Y` and that of
 `g(β) E c Y`, times `u`, have size at most `r`, the entry of `(A c + α E c) Y` times `u` has size at
 most `r + m s deg g`. -/
-private theorem exists_wittSizeLE {v : Valuation S NNReal}
+theorem exists_wittSizeLE {v : Valuation S NNReal}
     (c : φ) {m : ℕ} {s : ℝ} (hs : 0 ≤ s)
     {β : WittVector p S} (hβ : v.WittSizeLE K (m + 1) s β) (Y : Matrix ι ι (WittVector p S)) :
     ∃ α : (𝓑.g.map σ).rootSet (WittVector p K), ∀ ⦃r u i a⦄,
@@ -448,7 +448,7 @@ like a polynomial of weight at most `-J` in the coordinates of each chart (`Clea
 * `light`: `Z ^ I` has weight at most `P p ^ m`, where coordinate `i` of `Z a` weighs `p ^ i t a`.
 * `gain`: `(B + m) V + 3 chartSize Λ + P ≤ -J`, with `V` the log volume. The first two terms bound
   the weight of `λ` in the coordinates `u i` and the cost of passing from `β c` to a root `α`. -/
-private theorem clearsPoles_coeff_frameExpansion {P : ℝ}
+theorem clearsPoles_coeff_frameExpansion {P : ℝ}
     (gain : (par.degreeUnit + par.lastCoord) * logSize 𝓑.side + 3 * (par.chartSize * Λ) + P ≤ -J)
     (balanced : ∀ c (α : (𝓑.g.map σ).rootSet (WittVector p K)),
       par.IsBalanced p (frameExpansion 0 (𝓑.forms σ c α false)⁻¹ Q))
@@ -533,7 +533,7 @@ the column `j` are integral. Here column `a` of the basis has the log length `t 
 has the log size `(B + m) V`, up to the error `3 chartSize Λ`. This size with the error, plus the
 bound `lightCutoff` for the weights of the terms of the auxiliary polynomial that decide its order
 along the column, is at most `-J` (`gain`). -/
-private theorem exists_forall_slope_le_one (hγ : 0 ≤ γ) (t_le : |t j| ≤ J)
+theorem exists_forall_slope_le_one (hγ : 0 ≤ γ) (t_le : |t j| ≤ J)
     (gap : ∀ b ≠ j, t j + γ ≤ t b)
     (gain : (par.degreeUnit + par.lastCoord) * logSize 𝓑.side + 3 * (par.chartSize * Λ) +
       par.lightCutoff (∑ a, t a) γ J ≤ -J) :
@@ -595,7 +595,7 @@ omit [Fintype φ] in
 /-- The entries of `A + β E` and `g(β) E` are obtained from integer polynomials of degree at most
 `s = 1 + 2 deg g + 2` and `l¹`-norm at most `2 ^ s` by substituting the variable `β` and integers of
 house at most `exp Λ` (`smallPolysOver`). -/
-private theorem forms_mem {σ : Type} (c : φ) (β : σ) (b : Bool) (i l : ι) :
+theorem forms_mem {σ : Type} (c : φ) (β : σ) (b : Bool) (i l : ι) :
     𝓑.forms C c (X β) b i l ∈ smallPolysOver (1 + 2 * 𝓑.g.natDegree + 2) (logHouseBall ⊤ Λ) σ := by
   -- A constant has every positive size. Sizes add in a product, and grow by one in a sum.
   have const {a} (ha : a ∈ logHouseBall (⊤ : Subring (𝓞 F)) Λ) (s) :
@@ -617,7 +617,7 @@ private theorem forms_mem {σ : Type} (c : φ) (β : σ) (b : Bool) (i l : ι) :
 /-- The count `Atlas.width` of the variables, coordinates and denominators that encode the box is
 within `widthBound`. It leaves room for `2 N + 3` more, the width of the family that
 `Atlas.affineAbsLogHeight_lt` adds to bound the height of `N` functions, here the slopes. -/
-private theorem width_atlas_add_le [Nontrivial ι] :
+theorem width_atlas_add_le [Nontrivial ι] :
     (atlas 𝓑 par j o t J).width + 2 * Fintype.card ι + 3 ≤
       widthBound (Fintype.card ι) (Fintype.card φ) := by
   -- There are `N + f + N ^ 2` variables, and `1 + N + 2 N ^ 2` coordinates in each of `f` charts.
@@ -635,7 +635,7 @@ include hq in
 vanishing theorem requires (`Atlas.SizeLE`). Each arises from an integer polynomial of degree at
 most `s = chartSize` and `l¹`-norm at most `2 ^ s` by substituting variables and algebraic integers
 of house at most `exp Λ`. -/
-private theorem sizeLE_atlas :
+theorem sizeLE_atlas :
     (atlas 𝓑 par j o t J).SizeLE par.chartSize (logHouseBall ⊤ Λ) := by
   -- Each polynomial of the atlas is a short product or a determinant of variables and coefficients.
   -- We list them with their sizes. All but the multiplier have size at most `B ^ 2`.
@@ -675,7 +675,7 @@ private theorem sizeLE_atlas :
 variable {𝓑 t J} in
 /-- The weights of the chart coordinates are at most `8 J` in absolute value, if `J` bounds the
 `|t a|`, `B Λ` and half the log volume of the box. -/
-private theorem abs_coordWeight_le (t_le : ∀ a, |t a| ≤ J) (Λ_le : par.degreeUnit * Λ ≤ J)
+theorem abs_coordWeight_le (t_le : ∀ a, |t a| ≤ J) (Λ_le : par.degreeUnit * Λ ≤ J)
     (side_le : logSize 𝓑.side ≤ 2 * J) (l) :
     |(𝓑.boxChartFamily par t J).coordWeight l| ≤ 8 * J := by
   -- The weights are `Λ`, `θ i` and `B θ i + t a`, where `0 ≤ θ i ≤ B θ i ≤ 4 J`.
@@ -714,7 +714,7 @@ nonzero, and let `B = degreeUnit`. Then `atlas` has a point with the basis `Y`, 
 other hypotheses say that `J` is the largest scale: it bounds `|t a|` and `B Λ`, `2 J` bounds the
 log volume of the box, and `8 J` the heights of the approximations `β c` and of the entries of
 `Y`. -/
-private theorem exists_hasLargeMultipliers_atlas (ho : Y o j ≠ 0)
+theorem exists_hasLargeMultipliers_atlas (ho : Y o j ≠ 0)
     (t_le : ∀ a, |t a| ≤ J) (Λ_le : par.degreeUnit * Λ ≤ J)
     (side_le : logSize 𝓑.side ≤ 2 * J) :
     ∃ x, basis (x ∘ .inl) = Y ∧ (atlas 𝓑 par j o t J).HasLargeMultipliers (.top F) (8 * J) J x := by

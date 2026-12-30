@@ -1,0 +1,208 @@
+module
+import Solution
+import Lean
+open Lean Elab Command
+partial def clean : Expr → Expr
+  | .lam _ t b i => .lam Name.anonymous (clean t) (clean b) i
+  | .forallE _ t b i => .forallE Name.anonymous (clean t) (clean b) i
+  | .letE _ t v b n => .letE Name.anonymous (clean t) (clean v) (clean b) n
+  | .mdata _ e => clean e
+  | .app a b => .app (clean a) (clean b)
+  | .proj n i e => .proj n i (clean e)
+  | e => e
+def canon (e : Expr) (ps : List Name) : Expr :=
+  clean (e.instantiateLevelParams ps ((List.range ps.length).map fun i => Level.param (Name.num Name.anonymous i)))
+run_cmd do
+  let env ← getEnv
+  let some ci := env.find? `Nightfall.Flagship.publication_collision_dichotomy | throwError "missing Nightfall.Flagship.publication_collision_dichotomy"
+  liftIO <| IO.println ("LEVELS Nightfall.Flagship.publication_collision_dichotomy " ++ toString ci.levelParams.length)
+  liftIO <| IO.println ("TYPE Nightfall.Flagship.publication_collision_dichotomy " ++ (repr (canon ci.type ci.levelParams)).pretty)
+  let some ci := env.find? `Nightfall.Flagship.publication_finite_catalogue | throwError "missing Nightfall.Flagship.publication_finite_catalogue"
+  liftIO <| IO.println ("LEVELS Nightfall.Flagship.publication_finite_catalogue " ++ toString ci.levelParams.length)
+  liftIO <| IO.println ("TYPE Nightfall.Flagship.publication_finite_catalogue " ++ (repr (canon ci.type ci.levelParams)).pretty)
+  let some ci := env.find? `Nightfall.PoweredClosure.param | throwError "missing Nightfall.PoweredClosure.param"
+  liftIO <| IO.println ("LEVELS Nightfall.PoweredClosure.param " ++ toString ci.levelParams.length)
+  liftIO <| IO.println ("TYPE Nightfall.PoweredClosure.param " ++ (repr (canon ci.type ci.levelParams)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.PoweredClosure.param " ++ (repr (canon d.value ci.levelParams)).pretty)
+  | _ => throwError "not definition Nightfall.PoweredClosure.param"
+  let some ci := env.find? `Nightfall.PoweredClosure.affineClosure | throwError "missing Nightfall.PoweredClosure.affineClosure"
+  liftIO <| IO.println ("LEVELS Nightfall.PoweredClosure.affineClosure " ++ toString ci.levelParams.length)
+  liftIO <| IO.println ("TYPE Nightfall.PoweredClosure.affineClosure " ++ (repr (canon ci.type ci.levelParams)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.PoweredClosure.affineClosure " ++ (repr (canon d.value ci.levelParams)).pretty)
+  | _ => throwError "not definition Nightfall.PoweredClosure.affineClosure"
+  let some ci := env.find? `Nightfall.PoweredClosure.admissible | throwError "missing Nightfall.PoweredClosure.admissible"
+  liftIO <| IO.println ("LEVELS Nightfall.PoweredClosure.admissible " ++ toString ci.levelParams.length)
+  liftIO <| IO.println ("TYPE Nightfall.PoweredClosure.admissible " ++ (repr (canon ci.type ci.levelParams)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.PoweredClosure.admissible " ++ (repr (canon d.value ci.levelParams)).pretty)
+  | _ => throwError "not definition Nightfall.PoweredClosure.admissible"
+  let some ci := env.find? `Nightfall.PoweredClosure.polynomialCollisionSystem | throwError "missing Nightfall.PoweredClosure.polynomialCollisionSystem"
+  liftIO <| IO.println ("LEVELS Nightfall.PoweredClosure.polynomialCollisionSystem " ++ toString ci.levelParams.length)
+  liftIO <| IO.println ("TYPE Nightfall.PoweredClosure.polynomialCollisionSystem " ++ (repr (canon ci.type ci.levelParams)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.PoweredClosure.polynomialCollisionSystem " ++ (repr (canon d.value ci.levelParams)).pretty)
+  | _ => throwError "not definition Nightfall.PoweredClosure.polynomialCollisionSystem"
+  let some ci := env.find? `Nightfall.FiniteClassification.assembleSupport | throwError "missing Nightfall.FiniteClassification.assembleSupport"
+  liftIO <| IO.println ("LEVELS Nightfall.FiniteClassification.assembleSupport " ++ toString ci.levelParams.length)
+  liftIO <| IO.println ("TYPE Nightfall.FiniteClassification.assembleSupport " ++ (repr (canon ci.type ci.levelParams)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.FiniteClassification.assembleSupport " ++ (repr (canon d.value ci.levelParams)).pretty)
+  | _ => throwError "not definition Nightfall.FiniteClassification.assembleSupport"
+  let some ci := env.find? `Nightfall.FiniteClassification.LaurentPiece.points | throwError "missing Nightfall.FiniteClassification.LaurentPiece.points"
+  liftIO <| IO.println ("LEVELS Nightfall.FiniteClassification.LaurentPiece.points " ++ toString ci.levelParams.length)
+  liftIO <| IO.println ("TYPE Nightfall.FiniteClassification.LaurentPiece.points " ++ (repr (canon ci.type ci.levelParams)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.FiniteClassification.LaurentPiece.points " ++ (repr (canon d.value ci.levelParams)).pretty)
+  | _ => throwError "not definition Nightfall.FiniteClassification.LaurentPiece.points"
+  let some ci := env.find? `Nightfall.Flagship.TorusCharacterPoint | throwError "missing Nightfall.Flagship.TorusCharacterPoint"
+  liftIO <| IO.println ("LEVELS Nightfall.Flagship.TorusCharacterPoint " ++ toString ci.levelParams.length)
+  liftIO <| IO.println ("TYPE Nightfall.Flagship.TorusCharacterPoint " ++ (repr (canon ci.type ci.levelParams)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.Flagship.TorusCharacterPoint " ++ (repr (canon d.value ci.levelParams)).pretty)
+  | _ => throwError "not definition Nightfall.Flagship.TorusCharacterPoint"
+  let some ci := env.find? `Nightfall.Flagship.torusPoint | throwError "missing Nightfall.Flagship.torusPoint"
+  liftIO <| IO.println ("LEVELS Nightfall.Flagship.torusPoint " ++ toString ci.levelParams.length)
+  liftIO <| IO.println ("TYPE Nightfall.Flagship.torusPoint " ++ (repr (canon ci.type ci.levelParams)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.Flagship.torusPoint " ++ (repr (canon d.value ci.levelParams)).pretty)
+  | _ => throwError "not definition Nightfall.Flagship.torusPoint"
+  let some ci := env.find? `Nightfall.Flagship.SplitCoset.Holds | throwError "missing Nightfall.Flagship.SplitCoset.Holds"
+  liftIO <| IO.println ("LEVELS Nightfall.Flagship.SplitCoset.Holds " ++ toString ci.levelParams.length)
+  liftIO <| IO.println ("TYPE Nightfall.Flagship.SplitCoset.Holds " ++ (repr (canon ci.type ci.levelParams)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.Flagship.SplitCoset.Holds " ++ (repr (canon d.value ci.levelParams)).pretty)
+  | _ => throwError "not definition Nightfall.Flagship.SplitCoset.Holds"
+  let some ci := env.find? `Nightfall.Flagship.systemTerms | throwError "missing Nightfall.Flagship.systemTerms"
+  liftIO <| IO.println ("LEVELS Nightfall.Flagship.systemTerms " ++ toString ci.levelParams.length)
+  liftIO <| IO.println ("TYPE Nightfall.Flagship.systemTerms " ++ (repr (canon ci.type ci.levelParams)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.Flagship.systemTerms " ++ (repr (canon d.value ci.levelParams)).pretty)
+  | _ => throwError "not definition Nightfall.Flagship.systemTerms"
+  let some ci := env.find? `Nightfall.Flagship.systemCoefficient | throwError "missing Nightfall.Flagship.systemCoefficient"
+  liftIO <| IO.println ("LEVELS Nightfall.Flagship.systemCoefficient " ++ toString ci.levelParams.length)
+  liftIO <| IO.println ("TYPE Nightfall.Flagship.systemCoefficient " ++ (repr (canon ci.type ci.levelParams)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.Flagship.systemCoefficient " ++ (repr (canon d.value ci.levelParams)).pretty)
+  | _ => throwError "not definition Nightfall.Flagship.systemCoefficient"
+  let some ci := env.find? `Nightfall.Flagship.coefficientCoordinates | throwError "missing Nightfall.Flagship.coefficientCoordinates"
+  liftIO <| IO.println ("LEVELS Nightfall.Flagship.coefficientCoordinates " ++ toString ci.levelParams.length)
+  liftIO <| IO.println ("TYPE Nightfall.Flagship.coefficientCoordinates " ++ (repr (canon ci.type ci.levelParams)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.Flagship.coefficientCoordinates " ++ (repr (canon d.value ci.levelParams)).pretty)
+  | _ => throwError "not definition Nightfall.Flagship.coefficientCoordinates"
+  let some ci := env.find? `Nightfall.Flagship.coordinateSupport | throwError "missing Nightfall.Flagship.coordinateSupport"
+  liftIO <| IO.println ("LEVELS Nightfall.Flagship.coordinateSupport " ++ toString ci.levelParams.length)
+  liftIO <| IO.println ("TYPE Nightfall.Flagship.coordinateSupport " ++ (repr (canon ci.type ci.levelParams)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.Flagship.coordinateSupport " ++ (repr (canon d.value ci.levelParams)).pretty)
+  | _ => throwError "not definition Nightfall.Flagship.coordinateSupport"
+  let some ci := env.find? `Nightfall.Flagship.supportedUnits | throwError "missing Nightfall.Flagship.supportedUnits"
+  liftIO <| IO.println ("LEVELS Nightfall.Flagship.supportedUnits " ++ toString ci.levelParams.length)
+  liftIO <| IO.println ("TYPE Nightfall.Flagship.supportedUnits " ++ (repr (canon ci.type ci.levelParams)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.Flagship.supportedUnits " ++ (repr (canon d.value ci.levelParams)).pretty)
+  | _ => throwError "not definition Nightfall.Flagship.supportedUnits"
+  let some ci := env.find? `Nightfall.Flagship.poweredPolynomialSolutions | throwError "missing Nightfall.Flagship.poweredPolynomialSolutions"
+  liftIO <| IO.println ("LEVELS Nightfall.Flagship.poweredPolynomialSolutions " ++ toString ci.levelParams.length)
+  liftIO <| IO.println ("TYPE Nightfall.Flagship.poweredPolynomialSolutions " ++ (repr (canon ci.type ci.levelParams)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.Flagship.poweredPolynomialSolutions " ++ (repr (canon d.value ci.levelParams)).pretty)
+  | _ => throwError "not definition Nightfall.Flagship.poweredPolynomialSolutions"
+  let some ci := env.find? `Nightfall.Flagship.SplitCoset.paramPhase | throwError "missing Nightfall.Flagship.SplitCoset.paramPhase"
+  liftIO <| IO.println ("LEVELS Nightfall.Flagship.SplitCoset.paramPhase " ++ toString ci.levelParams.length)
+  liftIO <| IO.println ("TYPE Nightfall.Flagship.SplitCoset.paramPhase " ++ (repr (canon ci.type ci.levelParams)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.Flagship.SplitCoset.paramPhase " ++ (repr (canon d.value ci.levelParams)).pretty)
+  | _ => throwError "not definition Nightfall.Flagship.SplitCoset.paramPhase"
+  let some ci := env.find? `Nightfall.Flagship.SplitCoset.paramExponent | throwError "missing Nightfall.Flagship.SplitCoset.paramExponent"
+  liftIO <| IO.println ("LEVELS Nightfall.Flagship.SplitCoset.paramExponent " ++ toString ci.levelParams.length)
+  liftIO <| IO.println ("TYPE Nightfall.Flagship.SplitCoset.paramExponent " ++ (repr (canon ci.type ci.levelParams)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.Flagship.SplitCoset.paramExponent " ++ (repr (canon d.value ci.levelParams)).pretty)
+  | _ => throwError "not definition Nightfall.Flagship.SplitCoset.paramExponent"
+  let some ci := env.find? `Nightfall.Flagship.SplitCoset.fixedPhase | throwError "missing Nightfall.Flagship.SplitCoset.fixedPhase"
+  liftIO <| IO.println ("LEVELS Nightfall.Flagship.SplitCoset.fixedPhase " ++ toString ci.levelParams.length)
+  liftIO <| IO.println ("TYPE Nightfall.Flagship.SplitCoset.fixedPhase " ++ (repr (canon ci.type ci.levelParams)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.Flagship.SplitCoset.fixedPhase " ++ (repr (canon d.value ci.levelParams)).pretty)
+  | _ => throwError "not definition Nightfall.Flagship.SplitCoset.fixedPhase"
+  let some ci := env.find? `Nightfall.Flagship.affinePad | throwError "missing Nightfall.Flagship.affinePad"
+  liftIO <| IO.println ("LEVELS Nightfall.Flagship.affinePad " ++ toString ci.levelParams.length)
+  liftIO <| IO.println ("TYPE Nightfall.Flagship.affinePad " ++ (repr (canon ci.type ci.levelParams)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.Flagship.affinePad " ++ (repr (canon d.value ci.levelParams)).pretty)
+  | _ => throwError "not definition Nightfall.Flagship.affinePad"
+  let some ci := env.find? `Nightfall.Flagship.cauchyB | throwError "missing Nightfall.Flagship.cauchyB"
+  liftIO <| IO.println ("LEVELS Nightfall.Flagship.cauchyB " ++ toString ci.levelParams.length)
+  liftIO <| IO.println ("TYPE Nightfall.Flagship.cauchyB " ++ (repr (canon ci.type ci.levelParams)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.Flagship.cauchyB " ++ (repr (canon d.value ci.levelParams)).pretty)
+  | _ => throwError "not definition Nightfall.Flagship.cauchyB"
+  let some ci := env.find? `Nightfall.Flagship.coordinateHeight | throwError "missing Nightfall.Flagship.coordinateHeight"
+  liftIO <| IO.println ("LEVELS Nightfall.Flagship.coordinateHeight " ++ toString ci.levelParams.length)
+  liftIO <| IO.println ("TYPE Nightfall.Flagship.coordinateHeight " ++ (repr (canon ci.type ci.levelParams)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.Flagship.coordinateHeight " ++ (repr (canon d.value ci.levelParams)).pretty)
+  | _ => throwError "not definition Nightfall.Flagship.coordinateHeight"
+  let some ci := env.find? `Nightfall.Flagship.discMajorant | throwError "missing Nightfall.Flagship.discMajorant"
+  liftIO <| IO.println ("LEVELS Nightfall.Flagship.discMajorant " ++ toString ci.levelParams.length)
+  liftIO <| IO.println ("TYPE Nightfall.Flagship.discMajorant " ++ (repr (canon ci.type ci.levelParams)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.Flagship.discMajorant " ++ (repr (canon d.value ci.levelParams)).pretty)
+  | _ => throwError "not definition Nightfall.Flagship.discMajorant"
+  let some ci := env.find? `Nightfall.Flagship.presentationCoefficient | throwError "missing Nightfall.Flagship.presentationCoefficient"
+  liftIO <| IO.println ("LEVELS Nightfall.Flagship.presentationCoefficient " ++ toString ci.levelParams.length)
+  liftIO <| IO.println ("TYPE Nightfall.Flagship.presentationCoefficient " ++ (repr (canon ci.type ci.levelParams)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.Flagship.presentationCoefficient " ++ (repr (canon d.value ci.levelParams)).pretty)
+  | _ => throwError "not definition Nightfall.Flagship.presentationCoefficient"
+  let some ci := env.find? `Nightfall.Flagship.plainMonomial | throwError "missing Nightfall.Flagship.plainMonomial"
+  liftIO <| IO.println ("LEVELS Nightfall.Flagship.plainMonomial " ++ toString ci.levelParams.length)
+  liftIO <| IO.println ("TYPE Nightfall.Flagship.plainMonomial " ++ (repr (canon ci.type ci.levelParams)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.Flagship.plainMonomial " ++ (repr (canon d.value ci.levelParams)).pretty)
+  | _ => throwError "not definition Nightfall.Flagship.plainMonomial"
+  let some ci := env.find? `Nightfall.Flagship.presentationPolynomial | throwError "missing Nightfall.Flagship.presentationPolynomial"
+  liftIO <| IO.println ("LEVELS Nightfall.Flagship.presentationPolynomial " ++ toString ci.levelParams.length)
+  liftIO <| IO.println ("TYPE Nightfall.Flagship.presentationPolynomial " ++ (repr (canon ci.type ci.levelParams)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.Flagship.presentationPolynomial " ++ (repr (canon d.value ci.levelParams)).pretty)
+  | _ => throwError "not definition Nightfall.Flagship.presentationPolynomial"
+  let some ci := env.find? `Nightfall.Flagship.indexOf | throwError "missing Nightfall.Flagship.indexOf"
+  liftIO <| IO.println ("LEVELS Nightfall.Flagship.indexOf " ++ toString ci.levelParams.length)
+  liftIO <| IO.println ("TYPE Nightfall.Flagship.indexOf " ++ (repr (canon ci.type ci.levelParams)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.Flagship.indexOf " ++ (repr (canon d.value ci.levelParams)).pretty)
+  | _ => throwError "not definition Nightfall.Flagship.indexOf"
+  let some ci := env.find? `Nightfall.Flagship.publicationEffectiveThreshold | throwError "missing Nightfall.Flagship.publicationEffectiveThreshold"
+  liftIO <| IO.println ("LEVELS Nightfall.Flagship.publicationEffectiveThreshold " ++ toString ci.levelParams.length)
+  liftIO <| IO.println ("TYPE Nightfall.Flagship.publicationEffectiveThreshold " ++ (repr (canon ci.type ci.levelParams)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.Flagship.publicationEffectiveThreshold " ++ (repr (canon d.value ci.levelParams)).pretty)
+  | _ => throwError "not definition Nightfall.Flagship.publicationEffectiveThreshold"
+  let some ci := env.find? `Nightfall.Flagship.publicationPolynomialThreshold | throwError "missing Nightfall.Flagship.publicationPolynomialThreshold"
+  liftIO <| IO.println ("LEVELS Nightfall.Flagship.publicationPolynomialThreshold " ++ toString ci.levelParams.length)
+  liftIO <| IO.println ("TYPE Nightfall.Flagship.publicationPolynomialThreshold " ++ (repr (canon ci.type ci.levelParams)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.Flagship.publicationPolynomialThreshold " ++ (repr (canon d.value ci.levelParams)).pretty)
+  | _ => throwError "not definition Nightfall.Flagship.publicationPolynomialThreshold"
+  let some ci := env.find? `Nightfall.Flagship.publicationPresentationThreshold | throwError "missing Nightfall.Flagship.publicationPresentationThreshold"
+  liftIO <| IO.println ("LEVELS Nightfall.Flagship.publicationPresentationThreshold " ++ toString ci.levelParams.length)
+  liftIO <| IO.println ("TYPE Nightfall.Flagship.publicationPresentationThreshold " ++ (repr (canon ci.type ci.levelParams)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.Flagship.publicationPresentationThreshold " ++ (repr (canon d.value ci.levelParams)).pretty)
+  | _ => throwError "not definition Nightfall.Flagship.publicationPresentationThreshold"
+  let some ci := env.find? `Nightfall.Flagship.SplitCoset | throwError "missing Nightfall.Flagship.SplitCoset"
+  liftIO <| IO.println ("LEVELS Nightfall.Flagship.SplitCoset " ++ toString ci.levelParams.length)
+  liftIO <| IO.println ("TYPE Nightfall.Flagship.SplitCoset " ++ (repr (canon ci.type ci.levelParams)).pretty)
+  let some ci := env.find? `Nightfall.Flagship.SplitCoset.mk | throwError "missing Nightfall.Flagship.SplitCoset.mk"
+  liftIO <| IO.println ("LEVELS Nightfall.Flagship.SplitCoset.mk " ++ toString ci.levelParams.length)
+  liftIO <| IO.println ("TYPE Nightfall.Flagship.SplitCoset.mk " ++ (repr (canon ci.type ci.levelParams)).pretty)
+  let some ci := env.find? `Nightfall.FiniteClassification.LaurentPiece | throwError "missing Nightfall.FiniteClassification.LaurentPiece"
+  liftIO <| IO.println ("LEVELS Nightfall.FiniteClassification.LaurentPiece " ++ toString ci.levelParams.length)
+  liftIO <| IO.println ("TYPE Nightfall.FiniteClassification.LaurentPiece " ++ (repr (canon ci.type ci.levelParams)).pretty)
+  let some ci := env.find? `Nightfall.FiniteClassification.LaurentPiece.mk | throwError "missing Nightfall.FiniteClassification.LaurentPiece.mk"
+  liftIO <| IO.println ("LEVELS Nightfall.FiniteClassification.LaurentPiece.mk " ++ toString ci.levelParams.length)
+  liftIO <| IO.println ("TYPE Nightfall.FiniteClassification.LaurentPiece.mk " ++ (repr (canon ci.type ci.levelParams)).pretty)

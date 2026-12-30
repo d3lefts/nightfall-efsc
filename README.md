@@ -61,14 +61,18 @@ this preparation includes the exact minimal transitive source closure and
 converts imports and declarations to the new module system, via a reproducible
 mechanical transformation (including original Lake options and five local
 search helpers' visibility). Original Git blob identity is independently
-recoverable for all 648 archived proof files. No mathematical proof text
-was altered during that conversion.
+recoverable for all 648 archived proof files. Additional target-port repairs in seven ABC modules make the same mathematical
+arguments explicit under Lean 4.36.0 visibility and elaboration rules.
+Every repair is recorded reversibly in the provenance ledger. No original
+EFSC proof source was changed.
 
-**Status:** The historical replay passed; this 651-module preparation
-copy, including new wrappers, has not yet passed a clean target release
-build, exact compiled statement/definition comparison, or official
-Comparator. Source conversion is not a certification. Target preflight
-must pass before intake. The pinned reusable workflow is manually triggered
+**Status:** The historical replay passed. On Lean 4.36.0 and the exact pinned
+Mathlib, the complete local Solution and Challenge dependency build passed
+(19,547 Lake jobs), with the frozen flagship and both publication endpoints
+depending only on propext, Classical.choice and Quot.sound. The original
+648 proof source Git blob identities are still recovered exactly. This is
+local evidence, not an official Palomar certificate; official Comparator
+and registry preflight must pass before intake. The pinned reusable workflow is manually triggered
 and does not register or submit anything. The registration site is
 https://submit.palomar-registry.org/.
 

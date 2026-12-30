@@ -279,7 +279,9 @@ theorem height_le (fits : B.Fits (·.arch * s) y) :
       placeAverage_arch_mul, placeAverage_arch_mul]
     linarith
   refine ⟨fun ne ↦ (absLogHeight_le_placeAverage ne local_le).trans average_le, fun nonneg ↦ ?_⟩
-  have β_nonneg (w) : 0 ≤ β w := by positivity [δ_nonneg w, Fintype.sum_nonneg (B.side_nonneg w)]
+  have β_nonneg (w) : 0 ≤ β w := by
+    have hs : 0 ≤ ∑ i, B.side w i := Finset.sum_nonneg (fun i _ => B.side_nonneg w i)
+    positivity [δ_nonneg w, hs]
   grw [affineAbsLogHeight_le_placeAverage β_nonneg local_le, average_le]
 
 /-- **Minkowski's second theorem**, the upper bound, for a box whose sides lie in the value groups

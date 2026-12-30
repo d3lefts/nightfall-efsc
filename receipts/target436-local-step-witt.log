@@ -1,0 +1,38 @@
+pted 9111/9117 = 99%, 98 KB/s][K
+Downloaded: 9117 file(s) [attempted 9117/9117 = 100%, 98 KB/s][K
+Still decompressing downloaded files...
+Decompressed 9117 file(s)
+Already decompressed 9117 file(s)
+
+Wed Dec 30 02:52:17 UTC 2026
+✔ [18250/18305] Built Lib.CommAlg.SubringNhds (29s)
+✔ [18252/18305] Built Lib.WittJet.Weight (35s)
+✔ [18253/18305] Built Lib.WittJet.Teichmuller (36s)
+✔ [18254/18305] Built Definitions.Variety.GeneralType (18s)
+✔ [18255/18305] Built Lib.CommAlg.Localization.UnitIn (11s)
+✔ [18256/18305] Built Lib.Valuation.Ball (13s)
+✔ [18257/18305] Built Lib.Analysis.TensorPowerTrick (22s)
+✔ [18264/18305] Built Lib.Analysis.Integral.Profile (25s)
+✔ [18266/18305] Built Lib.Derivation.Basic (30s)
+✔ [18268/18305] Built Lib.WittJet.Isobaric (13s)
+✔ [18270/18305] Built Lib.CommAlg.Generators (17s)
+✔ [18272/18305] Built Lib.WittJet.Basic (18s)
+✔ [18274/18305] Built Lib.Analysis.Integral.StepApproximation (33s)
+✔ [18275/18305] Built Lib.WittJet.Pullback (22s)
+✔ [18277/18305] Built Lib.Valuation.Congruence (30s)
+✔ [18279/18305] Built Lib.Valuation.AbsoluteValue.Basic (17s)
+✔ [18281/18305] Built Lib.Valuation.Polynomial.Basic (17s)
+✔ [18283/18305] Built Lib.WittJet.Hasse (20s)
+✔ [18285/18305] Built Lib.Valuation.Basic (11s)
+✔ [18287/18305] Built Lib.WittJet.Normalized (10s)
+✔ [18288/18305] Built Lib.LinearAlgebra.Determinant.Bounds (14s)
+✔ [18291/18305] Built Lib.Valuation.IntegralClosure.Basic (8.1s)
+✔ [18293/18305] Built Lib.Valuation.ZariskiRiemann.Compact (9.9s)
+✔ [18295/18305] Built Lib.LinearAlgebra.Integral.SubringGL (8.7s)
+✔ [18297/18305] Built Lib.CommAlg.Complete.Approximation (8.5s)
+✔ [18299/18305] Built Lib.Valuation.Extension.Basic (10s)
+✔ [18301/18305] Built Lib.Polynomial.Roots.Hensel (8.3s)
+✔ [18303/18305] Built Lib.Valuation.Gauss.Norm (18s)
+✔ [18305/18305] Built Lib.WittJet.Ball (20s)
+Build completed successfully (18305 jobs).
+STEP_WITT_EXIT=0 Wed Dec 30 02:56:19 UTC 2026

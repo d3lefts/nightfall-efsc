@@ -452,7 +452,8 @@ theorem WittJet.exists_root_wittSizeLE_sub_mul {p m d : ℕ} [Fact p.Prime] [Cha
   have one_le : 1 ≤ v (U.coeff 0) := coeff_eq ▸ nearest _ (by simp)
   have g_le : g.natDegree ≤ d := (natDegree_le_of_dvd (dvd_mul_left ..) ne_zero).trans degree_le
   have hU : v.WittSizeLE K (m + 1) (d * s) U := by
-    rw [U, Polynomial.eval₂_eq_sum, Polynomial.sum_def]
+    change v.WittSizeLE K (m + 1) (d * s) (g.eval₂ (WittVector.map (algebraMap K S)) β)
+    rw [Polynomial.eval₂_eq_sum, Polynomial.sum_def]
     refine IsIsobaricBelow.sum fun i hi => ?_
     -- The term `gᵢ β ^ i` has the size `i s`.
     refine WittSizeLE.mono ((IsIsobaricBelow.const _).mul (hβ.pow i)) ?_

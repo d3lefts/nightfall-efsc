@@ -756,7 +756,7 @@ theorem exchangedByNoise_limitDigitFiltration (N : Noise V)
     have at_V : m.restrict (k.residue ∘ u) (pattern I) = e k := by
       simp only [m, e, CenteredFamily.restrict_comap, residue_comp]
     simp only [δ, ← at_S, ← at_V, ← norm_eq]
-    exact below.dist_condProj_coneAdd_le (joint k)
+    exact below.dist_condProj_coneAdd_le (ψ := k.residue ∘ u) (joint k)
   have loss : Tendsto ε 𝒰 (𝓝 0) := by
     simpa [h.norm_limitDigitFiltration_sq] using
       (A.tendsto_norm_sq_sub (u := u) h.isCompactlySupported (uniform_pattern I)).sqrt

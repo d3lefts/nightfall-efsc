@@ -3,6 +3,10 @@
     [
       "    simpa [value] using (Nat.ceil_lt_add_one zero_le).le",
       "    simpa [value] using (Nat.ceil_lt_add_one (show 0 ≤ (N : ℝ≥0) * γ μ by positivity)).le"
+    ],
+    [
+      "    simpa [value] using (Nat.ceil_lt_add_one (show 0 ≤ (N : ℝ≥0) * γ μ by positivity)).le",
+      "    change s μ ≤ (N : ℝ≥0) * γ μ\n    rw [value μ]\n    exact tsub_le_iff_right.mpr\n      (Nat.ceil_lt_add_one (show 0 ≤ (N : ℝ≥0) * γ μ by positivity)).le"
     ]
   ],
   "vendor/abc/New/Foundations/Filtration/BusemannPairing.lean": [
@@ -21,6 +25,10 @@
     [
       "  have hU : v.WittSizeLE K (m + 1) (d * s) U := .sum fun i hi ↦ by\n    -- The term `gᵢ β ^ i` has the size `i s`.\n    refine WittSizeLE.mono ((IsIsobaricBelow.const _).mul (hβ.pow i)) ?_\n    grw [zero_add, nsmul_eq_mul, le_natDegree_of_mem_supp i hi, g_le]",
       "  have hU : v.WittSizeLE K (m + 1) (d * s) U := by\n    rw [U, Polynomial.eval₂_eq_sum, Polynomial.sum_def]\n    refine IsIsobaricBelow.sum fun i hi => ?_\n    -- The term `gᵢ β ^ i` has the size `i s`.\n    refine WittSizeLE.mono ((IsIsobaricBelow.const _).mul (hβ.pow i)) ?_\n    grw [zero_add, nsmul_eq_mul, le_natDegree_of_mem_supp i hi, g_le]"
+    ],
+    [
+      "    rw [U, Polynomial.eval₂_eq_sum, Polynomial.sum_def]",
+      "    change v.WittSizeLE K (m + 1) (d * s) (g.eval₂ (WittVector.map (algebraMap K S)) β)\n    rw [Polynomial.eval₂_eq_sum, Polynomial.sum_def]"
     ]
   ],
   "vendor/abc/Lib/Height/Linear.lean": [
@@ -39,6 +47,108 @@
     [
       "public import New.Seed.Diagonalization.PatchEvaluation\n",
       "public import New.Seed.Diagonalization.PatchEvaluation\nimport all Init.Data.Nat.Power2.Basic\n"
+    ]
+  ],
+  "vendor/abc/Lib/Approximation/AdelicBox.lean": [
+    [
+      "  have β_nonneg (w) : 0 ≤ β w := by positivity [δ_nonneg w, Fintype.sum_nonneg (B.side_nonneg w)]",
+      "  have β_nonneg (w) : 0 ≤ β w := by\n    have hs : 0 ≤ ∑ i, B.side w i := Finset.sum_nonneg (fun i _ => B.side_nonneg w i)\n    positivity [δ_nonneg w, hs]"
+    ]
+  ],
+  "vendor/abc/New/ModP/SpectralMeasure/OsculatingCurve.lean": [
+    [
+      "  have drops : P.IsChain (· ≤ · + 𝐦) (𝔥 • C') := fun i =>\n    (smul_le_smul_of_nonneg_left ((inside _).le_add (gaps i)) zero_le).trans_eq (smul_add ..)",
+      "  have drops : P.IsChain (· ≤ · + 𝐦) (𝔥 • C') := by\n    intro i\n    simpa only [Pi.smul_apply, smul_add] using\n      (smul_le_smul_of_nonneg_left ((inside _).le_add (gaps i)) (show 0 ≤ 𝔥 from zero_le))"
+    ]
+  ],
+  "vendor/abc/New/Lift/DigitPoint/DigitFiltration.lean": [
+    [
+      "    exact below.dist_condProj_coneAdd_le (joint k)",
+      "    exact below.dist_condProj_coneAdd_le (ψ := k.residue ∘ u) (joint k)"
+    ]
+  ],
+  "vendor/abc/New/WittVanishing/Range.lean": [
+    [
+      "    | 1 => show (1 : ℝ) ≤ H by linarith [range.add_one_le, range.coeffSize_nonneg]",
+      "    | 1 => by\n      simpa using (show (1 : ℝ) ≤ H by linarith [range.add_one_le, range.coeffSize_nonneg])"
+    ]
+  ],
+  "vendor/abc/New/Corollaries/Subspace/BoxInequality.lean": [
+    [
+      "private inductive Coord",
+      "inductive Coord"
+    ],
+    [
+      "private instance : Fintype (Coord ι φ) := .ofEquiv _ (proxy_equiv% (Coord ι φ))",
+      "instance : Fintype (Coord ι φ) := .ofEquiv _ (proxy_equiv% (Coord ι φ))"
+    ],
+    [
+      "private theorem natDegree_le : 𝓑.g.natDegree ≤ q :=",
+      "theorem natDegree_le : 𝓑.g.natDegree ≤ q :="
+    ],
+    [
+      "private abbrev basis (x : Coord ι φ → R) : Matrix ι ι R := .of fun l a ↦ x (entry l a)",
+      "abbrev basis (x : Coord ι φ → R) : Matrix ι ι R := .of fun l a ↦ x (entry l a)"
+    ],
+    [
+      "private abbrev boxChartFamily : ChartFamily (𝓞 F) (Coord ι φ ⊕ Fin 2) where",
+      "abbrev boxChartFamily : ChartFamily (𝓞 F) (Coord ι φ ⊕ Fin 2) where"
+    ],
+    [
+      "private abbrev atlas : Atlas (𝓞 F) (Coord ι φ) (Fin 2) where",
+      "abbrev atlas : Atlas (𝓞 F) (Coord ι φ) (Fin 2) where"
+    ],
+    [
+      "private abbrev slope (l : ι) : MvPolynomial (Coord ι φ ⊕ Fin 2) (𝓞 F) :=",
+      "abbrev slope (l : ι) : MvPolynomial (Coord ι φ ⊕ Fin 2) (𝓞 F) :="
+    ],
+    [
+      "private theorem isPoint_atlas_iff : (atlas 𝓑 par j o t J).IsPoint σ x ↔",
+      "theorem isPoint_atlas_iff : (atlas 𝓑 par j o t J).IsPoint σ x ↔"
+    ],
+    [
+      "private theorem eval₂_coord_inr (c : φ) (b : Bool) (i a : ι) :",
+      "theorem eval₂_coord_inr (c : φ) (b : Bool) (i a : ι) :"
+    ],
+    [
+      "private theorem clearingExponent_mul_sum_le :",
+      "theorem clearingExponent_mul_sum_le :"
+    ],
+    [
+      "private theorem eventually_hasGoodReduction : ∀ᶠ p in Filter.atTop,",
+      "theorem eventually_hasGoodReduction : ∀ᶠ p in Filter.atTop,"
+    ],
+    [
+      "private theorem exists_wittSizeLE {v : Valuation S NNReal}",
+      "theorem exists_wittSizeLE {v : Valuation S NNReal}"
+    ],
+    [
+      "private theorem clearsPoles_coeff_frameExpansion {P : ℝ}",
+      "theorem clearsPoles_coeff_frameExpansion {P : ℝ}"
+    ],
+    [
+      "private theorem exists_forall_slope_le_one (hγ : 0 ≤ γ) (t_le : |t j| ≤ J)",
+      "theorem exists_forall_slope_le_one (hγ : 0 ≤ γ) (t_le : |t j| ≤ J)"
+    ],
+    [
+      "private theorem forms_mem {σ : Type} (c : φ) (β : σ) (b : Bool) (i l : ι) :",
+      "theorem forms_mem {σ : Type} (c : φ) (β : σ) (b : Bool) (i l : ι) :"
+    ],
+    [
+      "private theorem width_atlas_add_le [Nontrivial ι] :",
+      "theorem width_atlas_add_le [Nontrivial ι] :"
+    ],
+    [
+      "private theorem sizeLE_atlas :",
+      "theorem sizeLE_atlas :"
+    ],
+    [
+      "private theorem abs_coordWeight_le (t_le : ∀ a, |t a| ≤ J) (Λ_le : par.degreeUnit * Λ ≤ J)",
+      "theorem abs_coordWeight_le (t_le : ∀ a, |t a| ≤ J) (Λ_le : par.degreeUnit * Λ ≤ J)"
+    ],
+    [
+      "private theorem exists_hasLargeMultipliers_atlas (ho : Y o j ≠ 0)",
+      "theorem exists_hasLargeMultipliers_atlas (ho : Y o j ≠ 0)"
     ]
   ]
 }
