@@ -210,7 +210,7 @@ section
 variable {K D J : Type} [Field K] [NumberField K] [DecidableEq K]
   [Fintype D] [DecidableEq D] [Fintype J]
 
-def publicationPolynomialThreshold (pb : PowerBasis ℚ K) (c : Fin pb.dim → ℤ)
+noncomputable def publicationPolynomialThreshold (pb : PowerBasis ℚ K) (c : Fin pb.dim → ℤ)
     (P : J → MvPolynomial D K) : ℕ :=
   publicationEffectiveThreshold pb.dim (systemTerms P).card (discMajorant pb.dim (cauchyB c))
     (fun j i => coordinateHeight (cauchyB c) (coefficientCoordinates pb P j i))
