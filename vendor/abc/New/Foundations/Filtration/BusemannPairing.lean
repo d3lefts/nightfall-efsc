@@ -265,7 +265,7 @@ variable {I : Type*} {𝒰 : Ultrafilter I} {Z : I → Type*} [∀ i, CatZeroCon
 
 /-- The pairings converge along the ultrafilter, to the same limit for all bounded families that
 represent `η` and `ξ`. -/
-private theorem tendsto_limUnder_pair (hv : Represents v η) (hu : Represents u ξ) :
+theorem tendsto_limUnder_pair (hv : Represents v η) (hu : Represents u ξ) :
     Tendsto (fun i => (Q i).pair (v i) (u i)) 𝒰
       (𝓝 (limUnder 𝒰 fun i => (Q i).pair (η.out i) (ξ.out i))) := by
   -- The pairings of the chosen representatives are bounded, so they converge.

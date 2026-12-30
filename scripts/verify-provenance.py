@@ -6,6 +6,10 @@ for name,vendor in [('source-blobs.json',False),('abc-source-blobs.json',True)]:
  for n,v in d.items():
   p=(root/'vendor'/'abc' if vendor else root)/(n.replace('.','/')+'.lean')
   s=p.read_text()
+  repairs=json.loads((root/'receipts/target-module-repairs.json').read_text())
+  for old,new in reversed(repairs.get(p.relative_to(root).as_posix(), [])):
+   assert s.count(new)==1,(n,new)
+   s=s.replace(new,old,1)
   assert s.startswith('module\n\n')
   s=s[len('module\n\n'):]
   block='\n\n@[expose] public section\n'+('set_option autoImplicit false\nset_option maxSynthPendingDepth 3\nset_option linter.concreteInstances false\n' if vendor else '')

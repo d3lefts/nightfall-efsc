@@ -58,7 +58,9 @@ theorem absLogHeight_det_le [Fintype m] [DecidableEq m] {M : σ → Matrix m m K
   calc _ ≤ ∑ i, absLogHeight (x i) + log (Fintype.card m).factorial := by
         obtain zero | ne := eq_or_ne (fun s ↦ (M s).det) 0
         · rw [zero, absLogHeight_zero]
-          positivity [Fintype.sum_nonneg fun i ↦ absLogHeight_nonneg (x i)]
+          have hsum : 0 ≤ ∑ i, absLogHeight (x i) := Finset.sum_nonneg (fun i _ => absLogHeight_nonneg (x i))
+          have hfac : 1 ≤ (Fintype.card m).factorial := Nat.factorial_pos _
+          exact add_nonneg hsum (Real.log_nonneg (by exact_mod_cast hfac))
         · grw [absLogHeight_le_placeAverage ne det_le, placeAverage_add, placeAverage_sum,
             placeAverage_arch_mul]
           simp only [a, absLogHeight_eq_placeAverage, le_rfl]

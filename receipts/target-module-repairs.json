@@ -1,0 +1,44 @@
+{
+  "vendor/abc/Lib/Analysis/Integral/StepApproximation.lean": [
+    [
+      "    simpa [value] using (Nat.ceil_lt_add_one zero_le).le",
+      "    simpa [value] using (Nat.ceil_lt_add_one (show 0 ≤ (N : ℝ≥0) * γ μ by positivity)).le"
+    ]
+  ],
+  "vendor/abc/New/Foundations/Filtration/BusemannPairing.lean": [
+    [
+      "private theorem tendsto_limUnder_pair",
+      "theorem tendsto_limUnder_pair"
+    ]
+  ],
+  "vendor/abc/Lib/CommAlg/Etale/Coordinates.lean": [
+    [
+      "private theorem exists_basis",
+      "theorem exists_basis"
+    ]
+  ],
+  "vendor/abc/Lib/WittJet/Ball.lean": [
+    [
+      "  have hU : v.WittSizeLE K (m + 1) (d * s) U := .sum fun i hi ↦ by\n    -- The term `gᵢ β ^ i` has the size `i s`.\n    refine WittSizeLE.mono ((IsIsobaricBelow.const _).mul (hβ.pow i)) ?_\n    grw [zero_add, nsmul_eq_mul, le_natDegree_of_mem_supp i hi, g_le]",
+      "  have hU : v.WittSizeLE K (m + 1) (d * s) U := by\n    rw [U, Polynomial.eval₂_eq_sum, Polynomial.sum_def]\n    refine IsIsobaricBelow.sum fun i hi => ?_\n    -- The term `gᵢ β ^ i` has the size `i s`.\n    refine WittSizeLE.mono ((IsIsobaricBelow.const _).mul (hβ.pow i)) ?_\n    grw [zero_add, nsmul_eq_mul, le_natDegree_of_mem_supp i hi, g_le]"
+    ]
+  ],
+  "vendor/abc/Lib/Height/Linear.lean": [
+    [
+      "          positivity [Fintype.sum_nonneg fun i ↦ absLogHeight_nonneg (x i)]",
+      "          have hsum : 0 ≤ ∑ i, absLogHeight (x i) := Finset.sum_nonneg (fun i _ => absLogHeight_nonneg (x i))\n          have hfac : 1 ≤ (Fintype.card m).factorial := Nat.factorial_pos _\n          exact add_nonneg hsum (Real.log_nonneg (by exact_mod_cast hfac))"
+    ]
+  ],
+  "vendor/abc/New/Model/Gaussian/Rank/Tails.lean": [
+    [
+      "  exact N.rank_submatrix_le b a _ e f rows columns",
+      "  have hs : (Matrix.of (fun _ : κ => fun _ : ι => (1 : O))).submatrix e f =\n      Matrix.of (fun _ : κ' => fun _ : ι' => (1 : O)) := by\n    ext i j\n    simp only [Matrix.submatrix_apply, Matrix.of_apply]\n  simpa only [rankAllOnes, hs] using\n    N.rank_submatrix_le b a (Matrix.of fun _ _ => (1 : O)) e f rows columns"
+    ]
+  ],
+  "vendor/abc/New/Seed/Diagonalization/NoVertexReduction.lean": [
+    [
+      "public import New.Seed.Diagonalization.PatchEvaluation\n",
+      "public import New.Seed.Diagonalization.PatchEvaluation\nimport all Init.Data.Nat.Power2.Basic\n"
+    ]
+  ]
+}

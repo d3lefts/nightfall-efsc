@@ -207,7 +207,7 @@ theorem isTranscendenceBasis [IsDomain A] [IsDomain S] : IsTranscendenceBasis A 
   exact coord_eq ▸ (IsTranscendenceBasis.mvPolynomial ι A).algebraMap_comp
 
 /-- The differentials of étale coordinates form a basis. -/
-private theorem exists_basis :
+theorem exists_basis :
     ∃ b : Module.Basis ι S Ω[S⁄A], ∀ i, b i = KaehlerDifferential.D A S (u i) := by
   algebraize [(aeval (R := A) u).toRingHom]
   have : Etale (MvPolynomial ι A) S := hu

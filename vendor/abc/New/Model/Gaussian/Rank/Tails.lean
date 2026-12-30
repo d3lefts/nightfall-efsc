@@ -50,7 +50,12 @@ theorem rankAllOnes_mono {b' : κ' → _} {a' : ι' → _} (rows : ∀ k', ∃ k
     (columns : ∀ i', ∃ i, a' i' ≤ a i) : N.rankAllOnes b' a' ≤ N.rankAllOnes b a := by
   choose e rows using rows
   choose f columns using columns
-  exact N.rank_submatrix_le b a _ e f rows columns
+  have hs : (Matrix.of (fun _ : κ => fun _ : ι => (1 : O))).submatrix e f =
+      Matrix.of (fun _ : κ' => fun _ : ι' => (1 : O)) := by
+    ext i j
+    simp only [Matrix.submatrix_apply, Matrix.of_apply]
+  simpa only [rankAllOnes, hs] using
+    N.rank_submatrix_le b a (Matrix.of fun _ _ => (1 : O)) e f rows columns
 
 /-- One row or column with the label `(0, 0)`. -/
 local notation "o" => (0 : Unit → Label)

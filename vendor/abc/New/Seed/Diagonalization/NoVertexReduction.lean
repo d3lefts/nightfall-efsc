@@ -4,6 +4,7 @@ public import Lib.Growth.Exponential
 public import New.Seed.Diagonalization.NodeSurface
 public import New.Seed.Diagonalization.Evaluator
 public import New.Seed.Diagonalization.PatchEvaluation
+import all Init.Data.Nat.Power2.Basic
 
 @[expose] public section
 set_option autoImplicit false

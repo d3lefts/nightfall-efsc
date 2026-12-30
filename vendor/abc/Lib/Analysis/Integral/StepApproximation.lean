@@ -49,7 +49,7 @@ theorem le_mul_of_superlevel {p : Profile → ℝ} (add : ∀ γ δ, p (γ + δ)
       congr((Finset.card $count : ℝ≥0))
   let r := (N : ℝ≥0) • γ - s
   have split : (N : ℝ≥0) • γ = s + r := ext fun μ => .symm <| add_tsub_cancel_of_le <| by
-    simpa [value] using (Nat.ceil_lt_add_one zero_le).le
+    simpa [value] using (Nat.ceil_lt_add_one (show 0 ≤ (N : ℝ≥0) * γ μ by positivity)).le
   have rest : r ≤ 1 := fun μ => by
     simpa [r, value] using (Nat.le_ceil _).trans le_add_tsub
   calc N * p γ ≤ p s + p r := by grw [← add, ← split, smul, NNReal.coe_natCast]
